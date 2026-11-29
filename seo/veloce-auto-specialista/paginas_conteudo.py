@@ -1802,4 +1802,176 @@ for _a in ARTIGOS:
     if _a["slug"] in _SERV:
         _a["secoes"][0]["servico"] = _SERV[_a["slug"]]
 
+# ------------------------------------------------------------------ PDK, DUPLA EMBREAGEM E REVISÃO BMW (preparado em 29/11/2026)
+# Ubersuggest BR: "cambio pdk" 390 (SD 23); "câmbio dupla embreagem" 260 (SD 18); "revisão bmw" 210 (SD 8, comercial;
+# a /oficina-bmw/revisao/ está na posição ~70 para "revisão bmw"). Regras: sem conserto de câmbio, sem ajuste/adaptação
+# pelo scanner, sem preços. Fazemos troca de óleo do câmbio, diagnóstico e remap de câmbio.
+L_PDK = ("Câmbio PDK da Porsche: como funciona e cuidados", "/blog/cambio-pdk-porsche/", "O câmbio de dupla embreagem da Porsche e a manutenção que ele pede.")
+L_DCT = ("Câmbio de dupla embreagem: como funciona", "/blog/cambio-dupla-embreagem/", "Como funciona, vantagens, cuidados e quais carros usam.")
+
+ARTIGOS.append(art(
+    "cambio-pdk-porsche", "Câmbio PDK da Porsche: Como Funciona e Cuidados",
+    "O PDK é o câmbio de dupla embreagem da Porsche. Veja como funciona, em quais modelos está, os sinais de alerta e a manutenção que ele pede.",
+    "Câmbio PDK da Porsche: como funciona e quais cuidados ele pede",
+    "O PDK é um dos câmbios mais rápidos do mundo e está na maior parte dos Porsche atuais. Neste guia você entende como "
+    "ele funciona, em quais modelos aparece e o que fazer para ele durar.",
+    "Blog · Porsche", 6, FOTO_911,
+    [
+        {"h2": "O que é o câmbio PDK", "p": [
+            "<strong>PDK</strong> (Porsche Doppelkupplung) é o câmbio de dupla embreagem da Porsche. Ele funciona como dois "
+            "câmbios em um: enquanto uma marcha está engatada, a próxima já fica pré-selecionada, e a troca acontece em "
+            "milissegundos, sem interromper a força.",
+            "É por isso que o PDK é tão rápido nas trocas e, ao mesmo tempo, confortável no dia a dia.",
+        ]},
+        {"h2": "Como o PDK funciona", "steps": [
+            ("Duas embreagens.", "Uma embreagem cuida das marchas ímpares (1ª, 3ª, 5ª…) e a outra das pares (2ª, 4ª, 6ª…)."),
+            ("Próxima marcha pronta.", "A central do câmbio antecipa a próxima troca e deixa a marcha pré-engatada."),
+            ("Troca sem corte.", "Uma embreagem abre enquanto a outra fecha, e a força chega às rodas sem pausa."),
+            ("Tudo controlado pela central.", "A central do câmbio conversa com a do motor e com os modos de condução."),
+        ]},
+        {"h2": "Quais Porsche usam PDK", "table": [
+            ["Modelo", "Câmbio", "Observação"],
+            ["911 (992)", "PDK de 8 marchas", "Também com opção manual em algumas versões"],
+            ["718 Boxster e Cayman", "PDK de 7 marchas", "Opção manual em algumas versões"],
+            ["Macan a combustão", "PDK de 7 marchas", "Da mesma família do S tronic da Audi"],
+            ["Panamera", "PDK de 8 marchas", "Inclusive nas versões híbridas"],
+            ["Cayenne", "Tiptronic S de 8 marchas", "Não é PDK: é um automático convencional"],
+        ], "p_depois": ["Na avaliação confirmamos o câmbio do seu Porsche pelo modelo e pelo ano. Para as versões híbridas, fale com a equipe antes de agendar."]},
+        {"h2": "Vantagens do PDK", "cards": [
+            ("Trocas muito rápidas", "As marchas trocam em milissegundos, sem perder força nas acelerações."),
+            ("Conforto no dia a dia", "No modo normal, as trocas são suaves e o carro anda como um automático comum."),
+            ("Eficiência", "Sem conversor de torque, há menos perda entre motor e rodas."),
+            ("Modos de condução", "Sport e Sport Plus mudam a lógica das trocas para uma condução mais esportiva."),
+        ]},
+        {"h2": "Sinais de alerta no PDK", "check": [
+            "Trancos ao sair com o carro parado ou em manobras",
+            "Trocas hesitantes ou ruidosas em baixa velocidade",
+            "Mensagem de falha do câmbio no painel",
+            "Cheiro de queimado depois de muito anda e para",
+            "Vazamento de óleo embaixo do carro, na região do câmbio",
+        ], "p_depois": ["Qualquer um desses sinais pede uma leitura da central do câmbio antes de qualquer conclusão. O diagnóstico mostra se é óleo, software ou desgaste."]},
+        {"h2": "A manutenção do PDK", "steps": [
+            ("Óleo do PDK no prazo.", 'O plano da Porsche prevê a troca do óleo do PDK. Em uso severo, como trânsito pesado ou pista, vale antecipar. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+            ("Óleo da especificação Porsche.", "O PDK usa óleo específico. Óleo errado muda o comportamento das embreagens e das trocas."),
+            ("Leitura da central.", "A cada revisão, a leitura da central do câmbio mostra falhas antes de virarem defeito."),
+            ("Cuidado no trânsito.", "Em subida, segure o carro no freio, e não no acelerador. Isso poupa as embreagens."),
+            ("Launch control com moderação.", "Usar a largada controlada com frequência aumenta o desgaste do conjunto."),
+        ]},
+        {"h2": "PDK e remap", "p": [
+            "Com mais torque depois de um remap de motor, o PDK também precisa dar conta. Em vários projetos avaliamos o câmbio "
+            'junto e, quando faz sentido, fazemos o <a href="/remap/cambio/">remap de câmbio</a>. Tudo conferido no nosso <a href="/dinamometro/">dinamômetro</a>.',
+        ]},
+        {"h2": "O seu Porsche na Veloce", "p": [
+            "Na Veloce o seu Porsche passa por leitura completa das centrais, revisão pelo plano da Porsche com peças "
+            "genuínas, troca do óleo do PDK com o óleo da especificação e relatório técnico de tudo o que foi feito.",
+            'Veja a <a href="/oficina-porsche/">oficina Porsche da Veloce</a>.',
+        ]},
+        leia(L_DCT, L_STRONIC, L_QUANDO),
+    ],
+    [("O que significa PDK?", "Porsche Doppelkupplung, ou seja, câmbio de dupla embreagem da Porsche."),
+     ("O PDK é um câmbio automático?", "Ele funciona como um automático no dia a dia, mas por dentro é um câmbio de dupla embreagem, diferente do automático convencional com conversor de torque."),
+     ("O Porsche Cayenne tem PDK?", "Não. O Cayenne atual usa o Tiptronic S, um automático convencional de 8 marchas."),
+     ("De quanto em quanto tempo trocar o óleo do PDK?", "O plano da Porsche define o intervalo para cada modelo. Em uso severo, vale antecipar. Confirmamos o prazo do seu carro na avaliação."),
+     ("A Veloce faz a troca de óleo do PDK?", 'Sim, com o óleo da especificação Porsche e leitura da central do câmbio. Veja a <a href="/oficina-porsche/">oficina Porsche</a>.')],
+    "Tem um Porsche com PDK?", "/oficina-porsche/", "Ver a oficina Porsche",
+    "Olá, li o artigo sobre o câmbio PDK e quero avaliar o meu Porsche. Modelo/ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-11-29"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "Quer revisar o PDK do seu Porsche?", "texto": "Mande o modelo, o ano e a quilometragem. Dizemos se está na hora da troca do óleo do PDK.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre o câmbio PDK e quero revisar o meu Porsche. Modelo/ano/km: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Oficina Porsche na Zona Norte de SP", "Revisão pelo plano da Porsche, troca do óleo do PDK com a especificação correta, peças genuínas e relatório técnico.", "/oficina-porsche/", "Ver a oficina Porsche")
+
+ARTIGOS.append(art(
+    "cambio-dupla-embreagem", "Câmbio de Dupla Embreagem: Como Funciona e Cuidados",
+    "Câmbio de dupla embreagem: veja como funciona, as vantagens e desvantagens, quais carros usam (S tronic, PDK, DCT) e os cuidados que ele pede.",
+    "Câmbio de dupla embreagem: como funciona e quais cuidados ele pede",
+    "O câmbio de dupla embreagem está em boa parte dos carros premium atuais, com nomes como S tronic, PDK e DCT. Neste "
+    "guia você entende como ele funciona, as vantagens, os cuidados e quais carros usam.",
+    "Blog · Câmbio automático", 6, FOTO_GTI,
+    [
+        {"h2": "O que é câmbio de dupla embreagem", "p": [
+            "<strong>Câmbio de dupla embreagem</strong> é um câmbio com duas embreagens controladas por computador: uma para as "
+            "marchas ímpares e outra para as pares. A próxima marcha fica pré-selecionada, e a troca acontece quase sem "
+            "interromper a força.",
+            "Para quem dirige, ele funciona como um automático. Por dentro, é bem diferente do automático convencional com conversor de torque.",
+        ]},
+        {"h2": "Dupla embreagem x automático convencional", "table": [
+            ["", "Dupla embreagem", "Automático convencional"],
+            ["Como passa a força", "Por duas embreagens", "Por um conversor de torque"],
+            ["Trocas", "Muito rápidas", "Suaves, um pouco mais lentas"],
+            ["Anda e para", "Pode dar pequenos trancos em baixa velocidade", "Mais suave no trânsito"],
+            ["Eficiência", "Menos perda de força", "Um pouco mais de perda"],
+        ]},
+        {"h2": "Embreagem seca e banhada a óleo", "cards": [
+            ("Seca", "Usada em versões de menor torque. Mais leve e eficiente, mas sente mais o anda e para e o calor."),
+            ("Banhada a óleo", "Usada nos motores mais fortes. Aguenta mais torque e calor, e o óleo do câmbio é parte essencial da manutenção."),
+        ], "p_depois": ["O tipo muda conforme o modelo e o motor. Na avaliação confirmamos qual é o do seu carro."]},
+        {"h2": "Quais carros usam dupla embreagem", "table": [
+            ["Marca", "Nome do câmbio", "Exemplos"],
+            ["Audi", "S tronic", 'Vários modelos, como Q3 e A3. Veja o <a href="/blog/cambio-s-tronic/">guia do S tronic</a>'],
+            ["Porsche", "PDK", '911, 718 e Macan. Veja o <a href="/blog/cambio-pdk-porsche/">guia do PDK</a>'],
+            ["BMW", "Steptronic de dupla embreagem", "Modelos recentes de tração dianteira, como o X1 atual"],
+            ["Mercedes-Benz", "7G-DCT e 8G-DCT", "Modelos compactos, como Classe A, CLA e GLA"],
+        ]},
+        {"h2": "Sinais de alerta", "check": [
+            "Trancos ao sair com o carro parado ou em manobras",
+            "Trocas hesitantes da 1ª para a 2ª",
+            "Ruído ou vibração em baixa velocidade",
+            "Mensagem de falha ou de superaquecimento do câmbio no painel",
+            "Cheiro de queimado depois de muito anda e para",
+        ], "p_depois": ['O primeiro passo é a leitura da central do câmbio. Veja também <a href="/blog/cambio-automatico-dando-tranco/">o que pode causar o tranco</a>.']},
+        {"h2": "Como cuidar do câmbio de dupla embreagem", "steps": [
+            ("Óleo no prazo.", 'Nos câmbios banhados a óleo, a troca do óleo é a manutenção mais importante. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+            ("Óleo da especificação.", 'Cada câmbio usa um óleo específico. Veja <a href="/blog/oleo-de-cambio-automatico/">qual o óleo certo</a>.'),
+            ("Não segure o carro no acelerador.", "Na subida, use o freio. Segurar no acelerador esquenta as embreagens."),
+            ("No trânsito, deixe o carro andar.", "Ficar avançando poucos centímetros várias vezes cansa mais o câmbio do que esperar e andar de uma vez."),
+            ("Leitura da central.", "A cada revisão, a leitura com scanner mostra falhas antes de virarem defeito."),
+        ]},
+        {"h2": "Dupla embreagem na Veloce", "p": [
+            "Na Veloce fazemos a troca do óleo do câmbio com o óleo da especificação da montadora, a leitura da central antes "
+            'e depois e, em projetos de performance, o <a href="/remap/cambio/">remap de câmbio</a>.',
+            'Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio automático</a>.',
+        ]},
+        leia(L_PDK, L_STRONIC, L_TRANCO),
+    ],
+    [("Câmbio de dupla embreagem é bom?", "É muito eficiente e rápido. Pede atenção ao uso no anda e para e à troca do óleo no prazo, nos modelos banhados a óleo."),
+     ("Qual a diferença entre dupla embreagem e automático?", "O automático convencional usa um conversor de torque; o de dupla embreagem usa duas embreagens controladas por computador, com trocas mais rápidas."),
+     ("Câmbio de dupla embreagem dá tranco?", "Pode dar pequenos trancos em baixa velocidade, o que é parte do funcionamento. Trancos fortes ou que pioram pedem diagnóstico."),
+     ("Precisa trocar o óleo do câmbio de dupla embreagem?", "Nos modelos banhados a óleo, sim, no prazo da montadora. É a principal manutenção desse câmbio."),
+     ("A Veloce faz a troca de óleo do câmbio de dupla embreagem?", 'Sim, com o óleo da especificação da montadora e leitura da central. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.')],
+    "Quer cuidar do câmbio do seu carro?", "/troca-de-oleo-cambio-automatico/", "Ver a troca de óleo do câmbio",
+    "Olá, li o artigo sobre câmbio de dupla embreagem e quero avaliar o meu carro. Modelo/ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-11-29"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "O câmbio do seu carro está dando sinais?", "texto": "Mande o modelo, o ano e o que está acontecendo. A leitura da central mostra a causa antes de qualquer serviço.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre câmbio de dupla embreagem. Meu carro (modelo/ano/km) e o que está acontecendo: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Troca de óleo do câmbio na Zona Norte de SP", "Óleo da especificação da montadora, peças genuínas e leitura da central do câmbio antes e depois.", "/troca-de-oleo-cambio-automatico/", "Ver a troca de óleo do câmbio")
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Câmbio automático":
+        _s["cards"] += [(L_PDK[0], f'{L_PDK[2]} <a href="{L_PDK[1]}">Ler o artigo</a>.'), (L_DCT[0], f'{L_DCT[2]} <a href="{L_DCT[1]}">Ler o artigo</a>.')]
+
+# --- Revisão BMW (/oficina-bmw/revisao/): reforço para "revisão bmw" (210/mês)
+_rb = next(s for s in SUBPAGINAS if s.get("arquivo") == "oficina-bmw-revisao")
+_rb["title"] = "Revisão BMW em São Paulo: Plano CBS e Peças Genuínas"
+_rb["description"] = "Revisão BMW em São Paulo, na Zona Norte: plano CBS da montadora, óleo BMW Longlife, peças genuínas, reset do aviso no painel e relatório técnico."
+_i = next(i for i, x in enumerate(_rb["secoes"]) if x.get("h2", "").startswith("O que entra na revisão"))
+_rb["secoes"].insert(_i + 1, {"h2": "O que o CBS costuma pedir em cada item", "table": [
+    ["Item", "Quando costuma entrar", "Por quê"],
+    ["Óleo e filtro do motor", "Quando o CBS indicar, em geral uma vez por ano", "Proteger o motor turbo e a corrente de comando"],
+    ["Fluido de freio", "A cada 2 anos", "O fluido absorve umidade com o tempo e perde eficiência"],
+    ["Filtro de ar da cabine", "Na revisão, conforme o uso", "Qualidade do ar e funcionamento do ar-condicionado"],
+    ["Filtro de ar do motor e velas", "Conforme o CBS e a quilometragem", "Consumo, resposta e prevenção de falhas de ignição"],
+    ["Óleo do câmbio", "Fora do CBS: avaliamos pelo uso e pela quilometragem", "Trocas suaves e vida longa do câmbio"],
+], "p_depois": ['O painel mostra o que está pendente. Na revisão lemos as centrais e conferimos item por item. Veja quando vale <a href="/blog/quando-trocar-oleo-cambio-automatico/">trocar o óleo do câmbio</a>.']})
+_i = next(i for i, x in enumerate(_rb["secoes"]) if x.get("h2", "").startswith("Revisão por modelo"))
+_rb["secoes"].insert(_i + 1, {"h2": "Revisão BMW fora da concessionária", "p": [
+    "A revisão da BMW pode ser feita em oficina especializada, desde que siga o plano da montadora, com peças e óleo da "
+    "especificação correta e registro do que foi feito. É assim que trabalhamos: plano CBS, peças genuínas, reset do "
+    "aviso no painel e relatório técnico de cada item.",
+    'Para os modelos mais comuns, veja também os guias do <a href="/blog/bmw-x1-problemas-comuns/">BMW X1</a> e do <a href="/blog/bmw-320i-problemas-comuns/">BMW 320i</a>.',
+]})
+_rb["faq"] += [
+    ("O que é o CBS da BMW?", "CBS (Condition Based Service) é o sistema da BMW que calcula, item por item, quando cada manutenção vence, e mostra no painel o que está pendente."),
+    ("Qual óleo usar na revisão da BMW?", "O óleo com a especificação BMW Longlife indicada para o motor do seu carro. Usamos sempre a especificação correta."),
+    ("Vocês fazem revisão de BMW 320i, X1 e X3?", 'Sim, dos modelos atuais da BMW. Para as versões híbridas e elétricas, fale com a equipe antes de agendar. Veja a <a href="/oficina-bmw/">oficina BMW</a>.'),
+]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS
