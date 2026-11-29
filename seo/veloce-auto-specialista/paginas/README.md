@@ -38,6 +38,8 @@ palavra-chave preenchidos no Rank Math. Publicadas em 06/10/2026.
 | 645 | [/blog/o-que-e-intercooler/](https://veloceautospecialista.com.br/blog/o-que-e-intercooler/) | o que é intercooler |
 | 646 | [/blog/mercedes-c180-problemas-comuns/](https://veloceautospecialista.com.br/blog/mercedes-c180-problemas-comuns/) | mercedes c180 problemas |
 | 653 | [/blog/volvo-xc40-problemas-comuns/](https://veloceautospecialista.com.br/blog/volvo-xc40-problemas-comuns/) | volvo xc40 problemas |
+| 671 | [/blog/cambio-pdk-porsche/](https://veloceautospecialista.com.br/blog/cambio-pdk-porsche/) | cambio pdk |
+| 672 | [/blog/cambio-dupla-embreagem/](https://veloceautospecialista.com.br/blog/cambio-dupla-embreagem/) | câmbio dupla embreagem |
 | 554 | [/blog/](https://veloceautospecialista.com.br/blog/) | (página que reúne os artigos) |
 | 555 | [/blog/o-que-e-remap/](https://veloceautospecialista.com.br/blog/o-que-e-remap/) | o que é remap |
 | 556 | [/blog/vistoria-cautelar-ou-inspecao-pre-compra/](https://veloceautospecialista.com.br/blog/vistoria-cautelar-ou-inspecao-pre-compra/) | vistoria cautelar |
@@ -110,4 +112,4 @@ palavra-chave preenchidos no Rank Math. Publicadas em 06/10/2026.
 - 26/11/2026: conversões (contact_link_click) 20–25/11 = 6: Paid Search /oficina-volvo/ 3, Organic /oficina-lamborghini/ 1, Organic /remap/ 1, AI Assistant / 1. Antes (06–19/11) = 15, quase todas "Unassigned". Blog ainda sem conversão. Cliques no botão flutuante (api.whatsapp, msg "preciso realizar um agendamento"): 6.
 - 26/11/2026: caixa "ver o serviço" (chave "servico" no gerador, classe .cta-meio.servico) no fim da 1ª seção de 12 artigos: 5 de remap + intercooler → /remap/; C180 → Mercedes; XC40/XC60 → Volvo; X1/320i → BMW; Q3 → Audi. Publicado em 26/11/2026.
 - 29/11/2026: pauta (Ubersuggest BR). Modelos recentes têm busca baixa para "problemas" (GLC, A200, X3, Macan, XC90, Velar ~10; Q5, 330e ~20). Melhores: "cambio pdk" 390 (SD 23); "pop and bang" 320 (SD 14; confirmar com o dono); "câmbio dupla embreagem" 260 (SD 18); "revisão bmw" 210 (SD 8, comercial; otimizar /oficina-bmw/revisao/, hoje posição ~19); "remap bmw 320i" 90 (SD 36). Sem volume: carbonização, ActiveFlex, remap golf gti.
-- 29/11/2026: preparados "cambio-pdk-porsche" e "cambio-dupla-embreagem" (caixa de serviço, CTA, hub "Câmbio automático") e reforço da /oficina-bmw/revisao/ (title/description, tabela "O que o CBS costuma pedir", seção "Revisão BMW fora da concessionária", +3 FAQs). Prévia; publicar com o "pode".
+- 29/11/2026: preparados "cambio-pdk-porsche" e "cambio-dupla-embreagem" (caixa de serviço, CTA, hub "Câmbio automático") e reforço da /oficina-bmw/revisao/ (title/description, tabela "O que o CBS costuma pedir", seção "Revisão BMW fora da concessionária", +3 FAQs). Publicado em 29/11/2026: 671 (PDK), 672 (dupla embreagem), 561 (revisão BMW), blog 554; Rank Math e Bing.
