@@ -1974,4 +1974,182 @@ _rb["faq"] += [
     ("Vocês fazem revisão de BMW 320i, X1 e X3?", 'Sim, dos modelos atuais da BMW. Para as versões híbridas e elétricas, fale com a equipe antes de agendar. Veja a <a href="/oficina-bmw/">oficina BMW</a>.'),
 ]
 
+# ------------------------------------------------------------------ DOWNPIPE, STAGE 3 E POP AND BANG (preparado em 29/11/2026)
+# Ubersuggest BR: "o que é downpipe" 1.300 ("downpipe" 12.100, SD 55); "stage 3" 1.000 (SD 24); "pop and bang" 320 (SD 14).
+# Dono confirmou: fazem os três; downpipe com e sem catalisador (sem catalisador: só uso fora das vias públicas).
+L_DOWN = ("O que é downpipe?", "/blog/o-que-e-downpipe/", "Para que serve, com ou sem catalisador e o que muda no carro.")
+L_ST3 = ("O que é stage 3?", "/blog/stage-3/", "O que muda em relação ao stage 2 e o que o projeto exige.")
+L_POP = ("O que é pop and bang?", "/blog/pop-and-bang/", "Como funciona, os riscos e como fazer com responsabilidade.")
+_SERV_REMAP = ("Remap e preparação na Zona Norte de SP", "Stage 1, 2 e 3 na própria oficina: diagnóstico antes, backup do software original e ganho medido no nosso dinamômetro.", "/remap/", "Ver o serviço de remap")
+
+ARTIGOS.append(art(
+    "o-que-e-downpipe", "O que é Downpipe? Para que Serve e Com ou Sem Catalisador",
+    "Downpipe é o tubo que liga a saída do turbo ao escapamento. Veja para que serve, com ou sem catalisador, o ganho no stage 2 e os cuidados.",
+    "O que é downpipe e para que serve",
+    "O downpipe é uma das peças mais procuradas por quem prepara um carro turbo. Neste guia você entende o que ele é, "
+    "para que serve, a diferença entre com e sem catalisador e quando faz sentido instalar.",
+    "Blog · Remap", 6, FOTO_GTI,
+    [
+        {"h2": "O que é downpipe, em uma frase", "p": [
+            "<strong>Downpipe</strong> é o tubo que liga a saída do turbo ao resto do escapamento. No carro original, ele "
+            "costuma ser estreito e levar o catalisador principal. O downpipe de performance tem diâmetro maior e um "
+            "catalisador esportivo, ou nenhum, e deixa os gases saírem com menos resistência.",
+        ]},
+        {"h2": "Para que serve o downpipe", "cards": [
+            ("Menos contrapressão", "Com os gases saindo mais livres, o turbo trabalha com menos esforço e enche mais rápido."),
+            ("Mais potência com remap", "Junto com o remap de stage 2, o downpipe permite mais pressão de turbo com segurança."),
+            ("Temperatura menor", "Menos restrição na saída ajuda a controlar a temperatura dos gases do escapamento."),
+            ("Som mais encorpado", "O ronco do escapamento fica mais presente, principalmente nas acelerações."),
+        ]},
+        {"h2": "Downpipe com ou sem catalisador", "table": [
+            ["", "Com catalisador esportivo", "Sem catalisador"],
+            ["Uso", "Rua, no dia a dia", "Só fora das vias públicas, como pista e competição"],
+            ["Emissões", "Mantém o tratamento dos gases", "Sem tratamento dos gases"],
+            ["Luz de injeção", "O remap ajusta a leitura da sonda", "Exige ajuste específico no software"],
+            ["Ganho", "Ótimo para stage 2", "Um pouco maior, só para uso em pista"],
+        ], "p_depois": ["Rodar na rua sem catalisador é proibido. Para o carro do dia a dia, o caminho certo é o downpipe com catalisador esportivo."]},
+        {"h2": "Downpipe precisa de remap?", "p": [
+            "Precisa. O downpipe muda o fluxo dos gases e a leitura das sondas, e a central precisa ser ajustada para isso. "
+            "Instalar downpipe sem remap costuma acender a luz de injeção e não traz o ganho esperado.",
+            'É por isso que o downpipe faz parte do <a href="/blog/remap-stage-1-e-stage-2/">stage 2</a>: peça e software trabalham juntos.',
+        ]},
+        {"h2": "O que considerar antes de instalar", "check": [
+            "Motor saudável e manutenção em dia",
+            "Downpipe de boa qualidade, feito para o seu motor",
+            "Catalisador esportivo para uso na rua",
+            "Remap feito para o downpipe instalado",
+            "Câmbio e embreagem avaliados para o novo torque",
+            "Conferência no dinamômetro antes e depois",
+        ]},
+        {"h2": "Downpipe na Veloce", "p": [
+            "Na Veloce o downpipe entra como parte de um projeto: avaliamos o carro, instalamos a peça, fazemos o software sob "
+            'medida e conferimos o resultado no nosso <a href="/dinamometro/">dinamômetro</a>.',
+            'Veja o <a href="/remap/">serviço de remap</a> e o guia do <a href="/blog/o-que-e-intercooler/">intercooler</a>, outra peça comum no stage 2.',
+        ]},
+        leia(L_STAGE, L_INTER, L_ST3),
+    ],
+    [("Para que serve o downpipe?", "Para deixar os gases do turbo saírem com menos restrição. Com o remap certo, o motor rende mais e trabalha com menos esforço."),
+     ("Downpipe sem catalisador pode andar na rua?", "Não. Sem catalisador, o uso é só fora das vias públicas, como em pista. Na rua, o certo é o downpipe com catalisador esportivo."),
+     ("Downpipe acende a luz de injeção?", "Sem o ajuste no software, costuma acender. Por isso o downpipe é instalado junto com o remap."),
+     ("Quanto o downpipe aumenta de potência?", "Depende do motor e do projeto. Sozinho o ganho é pequeno; junto com o remap de stage 2 ele faz diferença. Medimos no dinamômetro."),
+     ("A Veloce instala downpipe?", 'Sim, como parte do projeto de stage 2, com remap sob medida e conferência no dinamômetro. Veja o <a href="/remap/">remap</a>.')],
+    "Quer instalar downpipe no seu carro?", "/remap/", "Ver o serviço de remap",
+    "Olá, li o artigo sobre downpipe e quero avaliar o meu carro. Modelo/ano/motor: "))
+ARTIGOS[-1]["publicado"] = "2026-11-29"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "Pensando em stage 2 com downpipe?", "texto": "Mande o modelo, o ano e o motor. Avaliamos o carro e indicamos o projeto mais seguro.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre downpipe e quero avaliar o meu carro. Modelo/ano/motor: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = _SERV_REMAP
+
+ARTIGOS.append(art(
+    "stage-3", "Stage 3: O que É no Carro e o que o Projeto Exige",
+    "Stage 3 é o nível de preparação acima do stage 2, com turbo maior e mais peças. Veja o que muda, o que o projeto exige e para quem faz sentido.",
+    "Stage 3: o que é e o que o projeto exige",
+    "Depois do stage 1 e do stage 2, vem o stage 3: o nível em que o carro deixa de ser só reprogramado e passa a ser um "
+    "projeto de preparação. Veja o que muda e o que ele exige.",
+    "Blog · Remap", 6, FOTO_911,
+    [
+        {"h2": "O que é stage 3", "p": [
+            "<strong>Stage 3</strong> é o nível de preparação acima do stage 2. Além do software e das peças de apoio, ele "
+            "troca componentes principais, como o turbo por um maior, e ajusta o sistema de combustível para alimentar "
+            "esse novo turbo. O software é feito sob medida para o conjunto.",
+            "É um projeto de performance, e não um ajuste para o dia a dia.",
+        ]},
+        {"h2": "Stage 1, stage 2 e stage 3", "table": [
+            ["Nível", "O que muda", "Para quem"],
+            ["Stage 1", "Só o software. Câmbio normalmente dá conta", "Dia a dia"],
+            ["Stage 2", "Software + downpipe, admissão e intercooler. Câmbio pode precisar de remap", "Dia a dia esportivo"],
+            ["Stage 3", "Turbo maior, injetores e bomba, às vezes internos do motor. Câmbio quase sempre precisa de atenção", "Projeto de performance"],
+        ]},
+        {"h2": "O que o stage 3 exige", "cards": [
+            ("Turbo maior", "Mais ar e mais potência, principalmente em alta rotação."),
+            ("Sistema de combustível", "Injetores e bomba à altura do novo turbo, para o motor não trabalhar pobre."),
+            ("Motor avaliado", "Em muitos casos, pistões e bielas precisam ser avaliados ou trocados para aguentar o torque."),
+            ("Câmbio e embreagem", 'O torque extra chega ao câmbio. <a href="/remap/cambio/">Remap de câmbio</a> e embreagem reforçada costumam entrar.'),
+            ("Freios e pneus", "Mais potência pede mais capacidade de parar e de transmitir força ao chão."),
+            ("Software sob medida", "Não existe arquivo pronto: o ajuste é feito para o conjunto e conferido no dinamômetro."),
+        ]},
+        {"h2": "Para quem o stage 3 faz sentido", "check": [
+            "Quem já tem stage 2 e quer ir além",
+            "Projetos de pista ou de alta performance",
+            "Quem aceita mais manutenção e cuidados",
+            "Carro com motor saudável e base boa",
+        ], "p_depois": ['Para o uso no dia a dia, o stage 1 ou o stage 2 costumam ser a melhor escolha. Veja <a href="/blog/remap-stage-1-e-stage-2/">a diferença</a>.']},
+        {"h2": "Stage 3 na Veloce", "p": [
+            "Na Veloce o stage 3 é um projeto sob medida: avaliamos o carro, definimos as peças com você, fazemos o software "
+            'para o conjunto e conferimos tudo no nosso <a href="/dinamometro/">dinamômetro</a>.',
+            'Veja o <a href="/remap/">serviço de remap</a>.',
+        ]},
+        leia(L_STAGE, L_DOWN, L_INTER),
+    ],
+    [("O que é stage 3 no carro?", "É o nível de preparação acima do stage 2, com turbo maior, sistema de combustível reforçado e software sob medida."),
+     ("Qual a diferença entre stage 2 e stage 3?", "No stage 2 o turbo original continua, com peças de apoio. No stage 3 o turbo é trocado por um maior, e o motor e o câmbio são avaliados para o novo torque."),
+     ("Stage 3 pode ser usado no dia a dia?", "Pode, mas pede mais cuidados e manutenção. Para o uso diário, o stage 1 ou 2 costumam fazer mais sentido."),
+     ("Stage 3 estraga o motor?", "Um projeto completo, com as peças certas e o motor avaliado, não. O risco está no stage 3 feito pela metade."),
+     ("A Veloce faz stage 3?", 'Sim, como projeto sob medida, com conferência no dinamômetro. Fale com a equipe pelo WhatsApp ou veja o <a href="/remap/">remap</a>.')],
+    "Quer montar um projeto stage 3?", "/remap/", "Ver o serviço de remap",
+    "Olá, li o artigo sobre stage 3 e quero conversar sobre um projeto. Modelo/ano/motor: "))
+ARTIGOS[-1]["publicado"] = "2026-11-29"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "Quer saber até onde o seu carro pode ir?", "texto": "Mande o modelo, o ano e o motor. Um especialista indica o caminho entre stage 1, 2 e 3.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre stage 3 e quero conversar sobre um projeto. Modelo/ano/motor: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = _SERV_REMAP
+
+ARTIGOS.append(art(
+    "pop-and-bang", "Pop and Bang: O que É, Como Funciona e os Riscos",
+    "Pop and bang é o ajuste no remap que faz o escapamento estourar ao tirar o pé. Veja como funciona, os riscos e como fazer com responsabilidade.",
+    "Pop and bang: o que é e como funciona",
+    "O pop and bang é aquele estouro no escapamento quando o motorista tira o pé do acelerador. Neste guia você entende "
+    "como ele é feito, o que muda no carro, os riscos e como fazer do jeito certo.",
+    "Blog · Remap", 5, FOTO_GTI,
+    [
+        {"h2": "O que é pop and bang", "p": [
+            "<strong>Pop and bang</strong> (também chamado de crackle ou burble) é um ajuste no software do motor que provoca "
+            "pequenos estouros no escapamento na desaceleração. Parte do combustível queima no escapamento, e não na câmara, "
+            "e é isso que gera o som.",
+        ]},
+        {"h2": "Como o pop and bang é feito", "steps": [
+            ("No remap.", "O ajuste é feito no software da central, normalmente junto com o remap."),
+            ("Na desaceleração.", "Quando você tira o pé, a central injeta um pouco de combustível e atrasa a ignição."),
+            ("Queima no escapamento.", "O combustível queima no escapamento quente e gera os estouros."),
+            ("Intensidade ajustável.", "Dá para deixar mais discreto, mais forte ou só em certos modos e rotações."),
+        ]},
+        {"h2": "Os riscos do pop and bang", "cards": [
+            ("Catalisador", "A queima no escapamento aumenta a temperatura e pode desgastar o catalisador mais rápido."),
+            ("Escapamento e turbo", "Estouros muito fortes e frequentes esquentam o escapamento e exigem mais do turbo."),
+            ("Consumo", "Há um pequeno gasto extra de combustível nas desacelerações."),
+            ("Barulho e vizinhança", "Estouros altos chamam atenção e podem gerar problema com fiscalização de ruído e com a vizinhança."),
+        ]},
+        {"h2": "Como fazer pop and bang com responsabilidade", "check": [
+            "Ajuste moderado, sem exagero na intensidade",
+            "Ativo só em certos modos ou faixas de rotação",
+            "Motor, escapamento e catalisador em bom estado",
+            "Software feito para o seu motor, e não um arquivo genérico",
+            "Bom senso no uso em áreas residenciais",
+        ]},
+        {"h2": "Pop and bang na Veloce", "p": [
+            "Na Veloce o pop and bang é feito junto com o remap, com intensidade combinada com você e conferência do "
+            'comportamento do motor no nosso <a href="/dinamometro/">dinamômetro</a>. Se quiser, ele pode ficar ativo só em alguns modos.',
+            'Veja o <a href="/remap/">serviço de remap</a>.',
+        ]},
+        leia(L_OQUE, L_STAGE, L_DOWN),
+    ],
+    [("O que é pop and bang?", "É um ajuste no software do motor que faz o escapamento estourar quando você tira o pé do acelerador."),
+     ("Pop and bang estraga o carro?", "Feito com moderação e com o software certo, o risco é baixo. Exagero aumenta o desgaste do catalisador, do escapamento e do turbo."),
+     ("Pop and bang aumenta a potência?", "Não. É um ajuste de som. O ganho de potência vem do remap."),
+     ("Dá para desligar o pop and bang?", "Dá para deixar ativo só em certos modos ou rotações, ou voltar ao software sem ele."),
+     ("A Veloce faz pop and bang?", 'Sim, junto com o remap e com intensidade combinada com você. Veja o <a href="/remap/">remap</a>.')],
+    "Quer pop and bang no seu carro?", "/remap/", "Ver o serviço de remap",
+    "Olá, li o artigo sobre pop and bang e quero fazer no meu carro. Modelo/ano/motor: "))
+ARTIGOS[-1]["publicado"] = "2026-11-29"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "Quer pop and bang feito do jeito certo?", "texto": "Mande o modelo, o ano e o motor. Combinamos a intensidade e fazemos junto com o remap.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre pop and bang e quero fazer no meu carro. Modelo/ano/motor: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = _SERV_REMAP
+
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Remap":
+        _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_DOWN, L_ST3, L_POP)]
+# o artigo de stage 1/2 passa a apontar para o stage 3 e o downpipe
+_st = next(a for a in ARTIGOS if a["slug"] == "remap-stage-1-e-stage-2")
+_st["faq"] = [(q, 'Existe: é o nível com turbo maior e sistema de combustível reforçado. Veja <a href="/blog/stage-3/">o que é stage 3</a>.') if q == "Existe stage 3?" else (q, r) for q, r in _st["faq"]]
+_st["faq"] = [(q, r + ' Veja <a href="/blog/o-que-e-downpipe/">o que é downpipe</a>.') if q == "Stage 2 precisa de downpipe?" else (q, r) for q, r in _st["faq"]]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS
