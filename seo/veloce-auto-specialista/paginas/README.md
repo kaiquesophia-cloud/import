@@ -40,6 +40,9 @@ palavra-chave preenchidos no Rank Math. Publicadas em 06/10/2026.
 | 653 | [/blog/volvo-xc40-problemas-comuns/](https://veloceautospecialista.com.br/blog/volvo-xc40-problemas-comuns/) | volvo xc40 problemas |
 | 671 | [/blog/cambio-pdk-porsche/](https://veloceautospecialista.com.br/blog/cambio-pdk-porsche/) | cambio pdk |
 | 672 | [/blog/cambio-dupla-embreagem/](https://veloceautospecialista.com.br/blog/cambio-dupla-embreagem/) | câmbio dupla embreagem |
+| 676 | [/blog/o-que-e-downpipe/](https://veloceautospecialista.com.br/blog/o-que-e-downpipe/) | o que é downpipe |
+| 677 | [/blog/stage-3/](https://veloceautospecialista.com.br/blog/stage-3/) | stage 3 |
+| 678 | [/blog/pop-and-bang/](https://veloceautospecialista.com.br/blog/pop-and-bang/) | pop and bang |
 | 554 | [/blog/](https://veloceautospecialista.com.br/blog/) | (página que reúne os artigos) |
 | 555 | [/blog/o-que-e-remap/](https://veloceautospecialista.com.br/blog/o-que-e-remap/) | o que é remap |
 | 556 | [/blog/vistoria-cautelar-ou-inspecao-pre-compra/](https://veloceautospecialista.com.br/blog/vistoria-cautelar-ou-inspecao-pre-compra/) | vistoria cautelar |
@@ -114,4 +117,4 @@ palavra-chave preenchidos no Rank Math. Publicadas em 06/10/2026.
 - 29/11/2026: pauta (Ubersuggest BR). Modelos recentes têm busca baixa para "problemas" (GLC, A200, X3, Macan, XC90, Velar ~10; Q5, 330e ~20). Melhores: "cambio pdk" 390 (SD 23); "pop and bang" 320 (SD 14; confirmar com o dono); "câmbio dupla embreagem" 260 (SD 18); "revisão bmw" 210 (SD 8, comercial; otimizar /oficina-bmw/revisao/, hoje posição ~19); "remap bmw 320i" 90 (SD 36). Sem volume: carbonização, ActiveFlex, remap golf gti.
 - 29/11/2026: preparados "cambio-pdk-porsche" e "cambio-dupla-embreagem" (caixa de serviço, CTA, hub "Câmbio automático") e reforço da /oficina-bmw/revisao/ (title/description, tabela "O que o CBS costuma pedir", seção "Revisão BMW fora da concessionária", +3 FAQs). Publicado em 29/11/2026: 671 (PDK), 672 (dupla embreagem), 561 (revisão BMW), blog 554; Rank Math e Bing.
 - 29/11/2026: /oficina-porsche/ (467) publicada com link para o PDK (671), card PDK sem "reparo maior", card IMS trocado por "Eletrônica e bateria". Dono escolheu manter as menções de atendimento a gerações anteriores (opção A).
-- 29/11/2026: dono confirmou downpipe (com e sem catalisador; sem catalisador só fora das vias públicas), stage 3 e pop and bang. Preparados "o-que-e-downpipe", "stage-3", "pop-and-bang" (caixa → /remap/, CTA, hub Remap); FAQs do artigo de stage apontam para stage 3 e downpipe. Prévia; publicar com o "pode".
+- 29/11/2026: dono confirmou downpipe (com e sem catalisador; sem catalisador só fora das vias públicas), stage 3 e pop and bang. Preparados "o-que-e-downpipe", "stage-3", "pop-and-bang" (caixa → /remap/, CTA, hub Remap); FAQs do artigo de stage apontam para stage 3 e downpipe. Publicado em 29/11/2026: 676 (downpipe), 677 (stage 3), 678 (pop and bang), 558 e 554 atualizados; Rank Math e Bing.
