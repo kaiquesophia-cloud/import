@@ -30,6 +30,7 @@
 .vlc .card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:6px;padding:24px}
 .vlc .card p{font-size:16px;margin:0}
 .vlc .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 16px;list-style:none}
+.vlc .grid+.chips{margin-top:24px}
 .vlc .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;margin:0}
 .vlc .chips li a{text-decoration:none}
 .vlc .steps{counter-reset:s;list-style:none;padding:0;margin:0}
@@ -191,14 +192,15 @@
       <div class="card"><h3>Suspensão a ar</h3>
         <p>Cayenne, Panamera e Macan com suspensão a ar podem perder altura por vazamentos nas bolsas ou nas linhas. Tratar cedo protege o compressor.</p></div>
       <div class="card"><h3>Fluido do PDK</h3>
-        <p>O PDK é robusto, mas o fluido tem prazo de troca. Trancos em manobra e trocas hesitantes pedem diagnóstico antes de qualquer reparo maior.</p></div>
-      <div class="card"><h3>Rolamento IMS (911 e Boxster antigos)</h3>
-        <p>Nos 911 (996/997) e Boxster com motores M96/M97, o rolamento do eixo intermediário é um ponto conhecido. A inspeção e a avaliação de troca preventiva valem a pena.</p></div>
+        <p>O PDK é robusto, mas o fluido tem prazo de troca. Trancos em manobra e trocas hesitantes pedem leitura da central do câmbio. Veja o <a href="/blog/cambio-pdk-porsche/">guia do câmbio PDK</a>.</p></div>
+      <div class="card"><h3>Eletrônica e bateria</h3>
+        <p>Os Porsche atuais têm dezenas de módulos. Bateria fraca gera avisos em vários sistemas ao mesmo tempo, e o diagnóstico separa defeito real de tensão baixa.</p></div>
       <div class="card"><h3>Vazamentos de óleo</h3>
         <p>Retentores e juntas de tampa de válvulas ressecam com o calor. Gotejamento no chão da garagem é o primeiro aviso.</p></div>
       <div class="card"><h3>Freios</h3>
         <p>Discos e pastilhas de alto desempenho se desgastam de forma diferente. Peças genuínas e sensores de desgaste corretos mantêm a frenagem como saiu de fábrica.</p></div>
     </div>
+    <ul class="chips"><li><a href="/blog/cambio-pdk-porsche/">Guia: câmbio PDK da Porsche →</a></li></ul>
   </div>
 </section>
 
@@ -252,7 +254,7 @@
     <details><summary>Onde tem oficina Porsche em São Paulo?</summary>
       <p>A Veloce fica na Av. Casa Verde, 3010, na Zona Norte de São Paulo, perto da Marginal Tietê e de Santana. Atendemos Porsche de toda a cidade.</p></details>
     <details><summary>Vocês fazem a troca de óleo do câmbio PDK?</summary>
-      <p>Sim. Trocamos o fluido do PDK na especificação da Porsche e lemos a central do câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.</p></details>
+      <p>Sim. Trocamos o fluido do PDK na especificação da Porsche e lemos a central do câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>. Entenda o <a href="/blog/cambio-pdk-porsche/">câmbio PDK</a>.</p></details>
     <details><summary>Vocês fazem remap em Porsche?</summary>
       <p>Sim, na própria oficina, com backup do software original e ganho medido no nosso dinamômetro. Veja o <a href="/remap/">remap</a>.</p></details>
   </div>
@@ -429,7 +431,7 @@ el.classList.add('rv');el.style.transitionDelay=Math.min(i,6)*70+'ms';io.observe
           "name": "Vocês fazem a troca de óleo do câmbio PDK?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Trocamos o fluido do PDK na especificação da Porsche e lemos a central do câmbio. Veja a troca de óleo do câmbio."
+            "text": "Sim. Trocamos o fluido do PDK na especificação da Porsche e lemos a central do câmbio. Veja a troca de óleo do câmbio. Entenda o câmbio PDK."
           }
         },
         {

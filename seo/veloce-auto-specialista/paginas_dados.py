@@ -556,3 +556,20 @@ _sec["chips"] = _sec.get("chips", []) + ['<a href="/blog/mercedes-c180-problemas
 _pg["faq"].append(("Quais os problemas mais comuns do Mercedes C180?",
     'No 1.6 turbo, o óleo nos ímãs do comando variável, vazamentos de óleo e peças do arrefecimento. Veja o '
     '<a href="/blog/mercedes-c180-problemas-comuns/">guia do C180</a>.'))
+
+# Liga a /oficina-porsche/ ao artigo 671 (PDK) e tira o card de carro antigo (IMS) — 29/11/2026.
+_pg = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
+_sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
+_cards = []
+for _t, _d in _sec["cards"]:
+    if _t == "Fluido do PDK":
+        _d = ('O PDK é robusto, mas o fluido tem prazo de troca. Trancos em manobra e trocas hesitantes pedem leitura da '
+              'central do câmbio. Veja o <a href="/blog/cambio-pdk-porsche/">guia do câmbio PDK</a>.')
+    if _t.startswith("Rolamento IMS"):
+        _t, _d = ("Eletrônica e bateria", "Os Porsche atuais têm dezenas de módulos. Bateria fraca gera avisos em vários "
+                  "sistemas ao mesmo tempo, e o diagnóstico separa defeito real de tensão baixa.")
+    _cards.append((_t, _d))
+_sec["cards"] = _cards
+_sec["chips"] = _sec.get("chips", []) + ['<a href="/blog/cambio-pdk-porsche/">Guia: câmbio PDK da Porsche →</a>']
+_pg["faq"] = [(q, r + ' Entenda o <a href="/blog/cambio-pdk-porsche/">câmbio PDK</a>.') if q == "Vocês fazem a troca de óleo do câmbio PDK?" else (q, r)
+              for q, r in _pg["faq"]]
