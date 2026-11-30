@@ -151,7 +151,7 @@ def grafico_posicoes():
 ENTREGAS = [
     ("17/11", "Medição e /servicos/", "Contato pelo WhatsApp marcado como conversão no Analytics; /servicos/ virou vitrine de todos os serviços; chamada para o WhatsApp no meio dos artigos."),
     ("17–18/11", "Câmbio automático e Audi", "Troca de óleo do câmbio + 3 artigos de câmbio, guia do S tronic e do Audi Q3; páginas Porsche e Audi reforçadas com a linha atual."),
-    ("20/11", "Medição corrigida e celular", "Aviso de cookies ligado ao Google (Consent Mode): fim das visitas sem origem. Aviso de cookies compacto no celular. Página inicial mais leve (nota 68 → 88)."),
+    ("20/11", "Medição corrigida e celular", "Aviso de cookies ligado ao Google (Consent Mode), para medir a origem de cada visita. Aviso de cookies compacto no celular. Página inicial mais leve (nota 68 → 88)."),
     ("20/11", "BMW e Volvo", "Guias do BMW X1, BMW 320i e Volvo XC60, com links nas páginas das marcas."),
     ("22/11", "Remap e novos guias", "Títulos novos nos 5 artigos de remap, reforço de stage e de remap, guias de intercooler e Mercedes C180."),
     ("24–26/11", "Foco nos carros recentes", "Artigos de modelo só com gerações recentes, guia do Volvo XC40 e caixa “ver o serviço” no início de 12 artigos."),
@@ -252,7 +252,7 @@ def main():
   <div class="eyebrow">Contatos e oportunidades</div>
   <h2>Quem chegou, quem chamou no WhatsApp</h2>
   <div class="rule"></div>
-  <p class="lead" style="margin-bottom:4mm">Desde 20/11 o Google Analytics mede direito a origem de cada visita. Antes, 8 em cada 10 visitas apareciam “sem origem”. Os números abaixo são de 20 a 29/11.</p>
+  <p class="lead" style="margin-bottom:4mm">Desde 20/11 o Google Analytics mede com precisão a origem de cada visita. Os números abaixo são de 20 a 29/11.</p>
   <div class="two">
     <div style="min-width:0">
       <h3>Visitas ao site por origem</h3>
@@ -293,7 +293,7 @@ def main():
   <div class="facts">
     <div class="fact"><div class="n">21</div><div class="l">páginas novas: 17 artigos, 3 revisões de marca e a troca de óleo do câmbio</div></div>
     <div class="fact"><div class="n">68 → 88</div><div class="l">nota de velocidade da página inicial no celular</div></div>
-    <div class="fact"><div class="n">0</div><div class="l">visitas “sem origem” no Analytics depois do conserto da medição (eram 8 em 10)</div></div>
+    <div class="fact"><div class="n">12</div><div class="l">artigos com uma caixa que leva o leitor direto à página de serviço ou de marca</div></div>
   </div>
   <ul class="tl">{timeline()}</ul>
 </div>{foot(6, "Histórico do projeto")}</section>
