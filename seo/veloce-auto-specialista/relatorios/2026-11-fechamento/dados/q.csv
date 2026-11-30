@@ -1,0 +1,602 @@
+query,cliques,impressoes,ctr,posicao
+veloce auto specialista,11,93,11.83,1.2
+remap automotivo,4,113,3.54,8.5
+veloce,2,100,2.0,2.9
+veloce performance,2,8,25.0,4.4
+auto veloce,1,10,10.0,6.7
+oficina porsche sao paulo,1,4,25.0,26.2
+quanto custa passar o carro no dinamometro,1,2,50.0,1
+remap,1,666,0.15,8.8
+remaps,1,7,14.29,6
+stage 1 ou 2,1,3,33.33,2
+stage 2,1,715,0.14,8.4
+veloce pneus,1,205,0.49,5.1
+volvo xc40 2019 problemas,1,4,25.0,9
+"""veloce""",0,1,0,29
+1 stage,0,1,0,10
+1.6,0,1,0,2
+1.8,0,1,0,3
+2012,0,1,0,6
+2013 modelo 14,0,1,0,7
+2015,0,2,0,4
+2015 t5,0,1,0,4
+2016 a 2018,0,1,0,6
+2018 a gasolina,0,1,0,5
+2020,0,1,0,3
+a mercedes c180,0,1,0,10
+agencia lamborghini,0,1,0,11
+ar condicionado carro perto de mim,0,1,0,8
+atage 2,0,1,0,10
+audi norte,0,1,0,8
+audi oficina,0,1,0,5
+audi revisao,0,1,0,32
+auto elétrico perto de mim,0,2,0,1
+auto elétrico próximo de mim,0,1,0,6
+auto mecânica jaguar,0,2,0,8
+auto remap,0,2,0,8
+auto stage 1,0,1,0,8
+autorizada bmw,0,4,0,22.8
+autoveloce,0,1,0,3
+baratas,0,1,0,1
+bill remap,0,1,0,6
+bmw oficina,0,1,0,12
+bmw zn,0,1,0,1
+busque por favor,0,1,0,2
+c 180 2019,0,1,0,2
+c180,0,2,0,4.5
+c180 mercedes 2012 problemas,0,5,0,5.4
+c180 mercedes 2015 problemas cronicos,0,5,0,3
+car workshop,0,1,0,1
+carro com stage 2,0,13,0,9.1
+carro mini cooper,0,1,0,1
+carro remapeado,0,2,0,10.5
+carro remapeado o que significa,0,7,0,9.6
+carro stage,0,20,0,10.3
+carro stage 1,0,3,0,7.7
+carro stage 2,0,36,0,8.4
+carro veloce,0,2,0,7.5
+casa verde,0,1,0,3
+cautelar carro,0,2,0,46
+cautelar vistoria,0,1,0,69
+centro de servico autorizado classys veloce,0,3,0,3
+chipar o carro perde a garantia,0,1,0,10
+classic,0,1,0,5
+com remap,0,3,0,5.3
+com tudo incluído,0,1,0,2
+common problems with volvo xc40,0,1,0,8
+como fazer remap,0,17,0,9.6
+como fazer remap em carros,0,8,0,8.8
+como fazer stage 2 no carro,0,2,0,8
+como fazer um remap no carro,0,1,0,9
+como funciona intercooler,0,1,0,9
+como funciona o intercooler,0,1,0,11
+como funciona o remap,0,18,0,8.5
+como funciona o remap de carro,0,15,0,7.2
+como gerenciar arquivos de remap,0,2,0,2
+como remapear um carro,0,1,0,7
+como se escreve intercooler,0,1,0,10
+como é feito o remap,0,1,0,6
+como é feito o remap no carro,0,12,0,8.3
+comparativo de serviços de vistoria automotiva para compra de carro usado,0,3,0,6
+comprar,0,1,0,10
+concessionária land rover sp,0,7,0,24.3
+conserto de painel automotivo perto de mim,0,4,0,22
+defeitos,0,1,0,3
+defeitos crônicos,0,1,0,1
+diferenca remap stage 1 e 2,0,3,0,4.3
+diferença de remap para o downpipe,0,8,0,9.8
+diferença stage 1 e 2,0,3,0,7.3
+dinamometro automotivo preço,0,1,0,3
+dinamometro carro,0,2,0,23
+dinamometro para carros,0,1,0,7
+dinamômetro automotivo,0,4,0,34
+dinamômetro carro,0,7,0,9.4
+dinamômetro para carros,0,3,0,25
+dtage 2,0,1,0,9
+e a 2014,0,1,0,2
+e o stage 2,0,1,0,6
+e remap,0,1,0,9
+e stage 2?,0,1,0,5
+ecu remap,0,9,0,10
+ecu stage,0,1,0,1
+ele tem algum problema cronico?,0,1,0,3
+em média,0,1,0,5
+empresa de servicios automotores especialzados,0,1,0,1
+especialista em carros,0,3,0,9.7
+especialista em land rover,0,1,0,1
+especialista em suspensão automotiva perto de mim,0,1,0,12
+especializada bmw,0,3,0,16
+especializada land rover,0,5,0,17.6
+estage 1,0,1,0,11
+estage 2,0,9,0,8.7
+ex40 volvo preço,0,1,0,3
+fazer remap,0,1,0,8
+fazer remap na moto perde a garantia,0,38,0,7.0
+fazer remap no carro estraga o motor,0,3,0,7
+fazer remap perde a garantia,0,16,0,7.1
+faça isso,0,1,0,2
+flafersa,0,3,0,15.7
+freios automotivos,0,1,0,8
+g stage 1,0,1,0,8
+gestão de arquivos remap,0,8,0,16.5
+gestão para empresas de remap e arquivos ecu,0,1,0,17
+gla 2017,0,1,0,6
+gostaria de verificar,0,1,0,1
+inspeção pré compra carro,0,2,0,91
+inspeção pré compra sp,0,5,0,64.4
+inter cooler,0,20,0,10.2
+intercolar,0,1,0,8
+intercoler,0,4,0,8.2
+intercoller,0,1,0,7
+intercoo,0,1,0,13
+intercoole,0,2,0,10.5
+intercooler,0,61,0,10.8
+intercooler como funciona,0,1,0,11
+intercooler e radiador,0,3,0,9.7
+intercooler em carro aspirado,0,4,0,8.5
+intercooler intercooler,0,2,0,9
+intercooler o que é,0,13,0,9.2
+intercooler para que serve,0,5,0,7.8
+intercooler radiador,0,1,0,30
+intercooler turbo,0,1,0,8
+intercular,0,1,0,11
+intercule,0,2,0,12
+interculer,0,2,0,10
+interooler,0,1,0,11
+jaguar mecanica,0,5,0,7.6
+jaguar oficina,0,1,0,2
+lamborghini centro automotivo,0,1,0,10
+lamborghini do brasil,0,1,0,1
+land rover oficina,0,1,0,7
+macan,0,1,0,7
+manutenção,0,1,0,2
+manutenção da land rover,0,2,0,16.5
+manutenção de ar condicionado automotivo perto de mim,0,1,0,7
+manutenção mercedes c180,0,13,0,6.5
+manutenção volvo xc40,0,3,0,10
+mecanica audi,0,2,0,11
+mecanica bmw,0,1,0,11
+mecanica jaguar,0,4,0,9.2
+mecanica mercedes,0,2,0,11
+mecanica mercedes benz,0,3,0,11.7
+mecanica mitsubishi sp,0,1,0,92
+mecanica near me,0,1,0,8
+mecanica volvo,0,3,0,26
+mecanico audi,0,1,0,12
+mecanico bmw,0,1,0,4
+mecanico near me,0,1,0,8
+mecanico suspensao,0,1,0,1
+mecânica aberta hoje perto de mim,0,1,0,16
+mecânica bmw,0,6,0,18.5
+mecânica land rover,0,2,0,23
+mecânica mercedes,0,4,0,32.2
+mecânica mercedes benz,0,3,0,4.7
+mecânica mercedez benz,0,3,0,17.7
+mecânica perto de mim,0,1,0,1
+mecânica volvo,0,2,0,14.5
+mercedes aeroporto oficina,0,1,0,7
+mercedes benz oficina,0,1,0,11
+mercedes c class reliability,0,7,0,1
+mercedes c180,0,1,0,15
+mercedes c180 2011,0,1,0,2
+mercedes c180 2012,0,1,0,5
+mercedes c180 2012 preço,0,1,0,3
+mercedes c180 2013,0,1,0,3
+mercedes c180 gasolina problemas,0,3,0,6.3
+mercedes c180 manutenção,0,2,0,9
+mercedes c180 problemas crônicos,0,13,0,2.4
+mercedes cla 180,0,1,0,3
+mini engine repair near me,0,1,0,3
+motor remap,0,1,0,10
+motor remapeado,0,2,0,9
+motor stage 1,0,2,0,6.5
+motor stage 2,0,4,0,8.8
+média de preço,0,1,0,1
+na zona norte,0,1,0,2
+na zona norte de sp,0,1,0,1
+ngm stage 1,0,1,0,9
+no stage 1,0,1,0,8
+não tenho oficina,0,1,0,1
+o que e remap,0,51,0,9.5
+o que e remap carro,0,41,0,8.8
+o que e remapear carro,0,30,0,8.8
+o que e stage,0,1,0,11
+o que e stage 2,0,18,0,8.9
+o que o remap faz no carro,0,8,0,5.6
+o que remap no carro,0,17,0,9.6
+o que significa carro remapeado,0,6,0,8.8
+o que significa fazer remap no carro,0,1,0,7
+o que significa remap,0,25,0,8.4
+o que significa remap no carro,0,16,0,8.9
+o que significa stage,0,4,0,9.5
+o que significa stage 2,0,5,0,9.6
+o que significa stage 2 no carro,0,26,0,7.9
+o que significa vistoria cautelar,0,3,0,76.7
+o que é carro remapeado,0,18,0,9.3
+o que é fazer mapa no carro,0,3,0,8
+o que é fazer remap no carro,0,27,0,8.1
+o que é intercooler,0,5,0,8.6
+o que é intercooler?,0,1,0,11
+o que é o remap,0,3,0,9.3
+o que é o remap no carro,0,18,0,9.4
+o que é o stage 1,0,5,0,9.2
+o que é o stage 2,0,15,0,8.1
+o que é remap,0,224,0,9.9
+o que é remap de carro,0,15,0,9.1
+o que é remap em carro,0,4,0,9
+o que é remap em moto,0,1,0,30
+o que é remap no carro,0,245,0,8.9
+o que é remap stage 1,0,9,0,8.8
+o que é remap stage 2,0,43,0,7.8
+o que é remap?,0,50,0,9.6
+o que é remape,0,10,0,9.5
+o que é remapear um carro,0,24,0,9.5
+o que é stage,0,3,0,7.3
+o que é stage 1,0,21,0,9.8
+o que é stage 2,0,60,0,8.1
+o que é stage 2 no carro,0,133,0,7.7
+o que é stage no carro,0,8,0,10.9
+o que é um carro remapeado,0,11,0,9.7
+o que é um intercooler,0,2,0,11
+o que é um remap,0,26,0,7.8
+o que é um remap no carro,0,19,0,9.3
+o que é uma cautelar de carro,0,1,0,23
+o que é vistoria cautelar,0,1,0,14
+o'que e remap,0,13,0,9.2
+o'que e stage 2 no carro,0,10,0,8.9
+o'que remap no carro,0,14,0,8.9
+o'que é intercooler,0,1,0,13
+o'que é remap,0,15,0,9.5
+o'que é remap carro,0,4,0,7.5
+o'que é remap de carro,0,36,0,10.0
+o'que é stage 1,0,8,0,9.5
+o'que é stage 2,0,48,0,8.6
+o'que é stage no carro,0,2,0,10
+oficina 911,0,1,0,10
+oficina audi,0,23,0,30.1
+oficina autorizada bmw,0,6,0,10.5
+oficina autorizada volvo,0,1,0,6
+oficina bmw,0,39,0,34.7
+oficina casa verde,0,6,0,4.3
+oficina da mercedes,0,3,0,37.7
+oficina de audi,0,2,0,6
+oficina de performance,0,2,0,10
+oficina de preparação de carros,0,1,0,1
+oficina de remap,0,5,0,9
+oficina de suspensão automotiva perto de mim,0,1,0,1
+oficina especializada,0,23,0,32.5
+oficina especializada bmw,0,21,0,57.3
+oficina especializada em audi,0,4,0,10.8
+oficina especializada em bmw,0,5,0,53.8
+oficina especializada em bmw sp,0,1,0,12
+oficina especializada em câmbio,0,1,0,17
+oficina especializada em land rover,0,7,0,43.3
+oficina especializada em land rover em sp,0,4,0,35.2
+oficina especializada em mercedes,0,20,0,25.8
+oficina especializada em mercedes benz,0,4,0,8
+oficina especializada em mercedes classe a,0,1,0,10
+oficina especializada em mercedes perto de mim,0,2,0,6.5
+oficina especializada em suspensao,0,1,0,1
+oficina especializada em volvo,0,7,0,40.4
+oficina especializada em volvo xc60,0,1,0,1
+oficina especializada jaguar,0,4,0,33.8
+oficina especializada land rover,0,10,0,47.2
+oficina especializada mercedes,0,13,0,47.7
+oficina especializada porsche,0,4,0,32.8
+oficina especializada subaru sp,0,21,0,64.2
+oficina especializada suspensão automotiva,0,1,0,3
+oficina f,0,1,0,5
+oficina jaguar,0,9,0,9.8
+oficina lamborghini,0,14,0,5.6
+oficina land rover,0,19,0,20.3
+oficina land rover sao paulo,0,3,0,21.3
+oficina mecânica em são paulo,0,1,0,43
+oficina mercedes,0,16,0,22.3
+oficina mercedes benz,0,11,0,24.1
+oficina mercedes-benz,0,5,0,33.8
+oficina mini cooper,0,6,0,5.3
+oficina perto da minha localização,0,3,0,9.3
+oficina porsche,0,15,0,23.4
+oficina reparo automotivo,0,1,0,1
+oficina subaru sp,0,11,0,62.5
+oficina volvo sp,0,4,0,53.2
+oficina zona norte,0,4,0,32.8
+oficinas autorizadas audi,0,2,0,12
+oficinas cars classe a são paulo,0,5,0,7.8
+oficinas especializadas,0,1,0,4
+oficinas especializadas em bmw,0,4,0,33
+oficinas independentes,0,1,0,1
+oficinas land rover,0,3,0,24
+oficinas mercedes,0,3,0,5
+oficinas mercedes benz,0,1,0,22
+oficinas próximas a mim,0,1,0,28
+oil change near me prices,0,2,0,1
+oleo cambio automatico,0,2,0,11
+oleo de cambio automatico,0,4,0,9.5
+onde fazer,0,1,0,3
+oq e remap,0,39,0,9.3
+oq e stage,0,1,0,11
+oq é remap,0,37,0,9.4
+oq é stage 2,0,19,0,10.2
+oque e remap,0,29,0,9.8
+oque é remap,0,36,0,9.3
+oque é stage 2,0,13,0,9.2
+os 2,0,1,0,8
+pace auto service,0,1,0,25
+para que serve intercooler,0,2,0,8.5
+para que serve o intercooler,0,4,0,11
+para que serve o intercooler no carro,0,1,0,1
+para que serve o remap no carro,0,9,0,9.8
+para que serve remap no carro,0,8,0,10.1
+para saan ang remap sa motor,0,1,0,6
+perde a garantia?,0,1,0,5
+polo stage 2,0,1,0,4
+pontos de atenção,0,1,0,5
+porsche,0,1,0,4
+porsche norte,0,1,0,11
+preco medio,0,1,0,4
+preço,0,1,0,4
+problemas cronicos,0,2,0,4
+problemas cronicos mercedes c180 2015,0,3,0,2
+problemas cronicos?,0,1,0,4
+problemas crônicos,0,4,0,2.5
+problemas volvo xc40,0,1,0,28
+pré compra carro são paulo,0,3,0,79.3
+quais os problemas crônicos dele,0,1,0,7
+quais problemas cronicos,0,1,0,6
+quais sao os stages do carro,0,4,0,10
+qual a estimativa de preço?,0,1,0,5
+qual o valor de um remap,0,4,0,9.5
+qual o valor de um remap stage 2,0,11,0,8.2
+qual o valor do remap,0,3,0,9.3
+qual o valor para isso?,0,1,0,4
+qual o valor pra fazer isso,0,1,0,2
+qual o valor?,0,1,0,1
+qual valor de um remap,0,1,0,11
+quanto custa,0,2,0,4.5
+quanto custa fazer remap no carro,0,21,0,8.8
+quanto custa fazer stage 1 no carro,0,8,0,8.1
+quanto custa fazer um remap,0,11,0,7.9
+quanto custa fazer um remap no carro,0,35,0,8.7
+quanto custa o remap,0,2,0,8
+quanto custa o remap?,0,1,0,10
+quanto custa para fazer remap no carro,0,19,0,9.1
+quanto custa para fazer stage 2,0,1,0,11
+quanto custa para fazer um remap no carro,0,24,0,8.8
+quanto custa para remapear um carro,0,11,0,9
+quanto custa pra fazer um remap,0,10,0,8.9
+quanto custa remap,0,18,0,7.3
+quanto custa remapear um carro,0,15,0,7.2
+quanto custa um remap,0,118,0,10.3
+quanto custa um remap de carro,0,26,0,8.8
+quanto custa um remap stage 1,0,66,0,8.4
+quanto custa um remap stage 2,0,51,0,8.4
+quanto custa um remap stage 3,0,1,0,10
+quanto custa um remap?,0,10,0,8.7
+quanto custa um stage 1,0,2,0,12
+quanto custa um stage 2,0,3,0,6.3
+quanto fica um serviço desse,0,1,0,2
+quantos stages existem,0,12,0,8.9
+quero,0,1,0,3
+quero comprar,0,1,0,4
+range rover service,0,2,0,4.5
+reamap,0,1,0,10
+remaep,0,1,0,9
+remao,0,22,0,9.3
+remap 1,0,7,0,6
+remap 2,0,11,0,8.4
+remap automotivo o que é,0,1,0,11
+remap automotivo perto de mim,0,21,0,9.2
+remap automotivo valor,0,14,0,9.1
+remap cambio,0,1,0,8
+remap carro,0,47,0,15.6
+remap carro o que é,0,16,0,9.2
+remap carro perto de mim,0,3,0,9.3
+remap carro preço,0,11,0,7.3
+remap carros,0,6,0,9.8
+remap de cambio,0,1,0,6
+remap de cambio funciona,0,1,0,8
+remap de carros,0,1,0,11
+remap de ecu,0,9,0,8.8
+remap e stage é a mesma coisa,0,26,0,5.6
+remap ecu,0,18,0,17.8
+remap em carro,0,1,0,11
+remap estraga o carro,0,2,0,9
+remap estraga o motor,0,75,0,10.0
+remap estágio 2,0,22,0,8.6
+remap injeção eletronica,0,1,0,21
+remap moto o que é,0,1,0,21
+remap motor,0,3,0,8.3
+remap no carro,0,2,0,5.5
+remap o que significa,0,15,0,9.9
+remap o que é,0,173,0,9.7
+remap o'que é,0,6,0,9.7
+remap oq é,0,3,0,8
+remap perde a garantia do carro,0,22,0,6.4
+remap perde garantia,0,30,0,13.0
+remap perto de mim,0,4,0,8.5
+remap prejudica o motor,0,7,0,9.6
+remap preço,0,20,0,9.1
+remap quanto custa,0,12,0,6.8
+remap significado,0,6,0,24
+remap sp,0,8,0,32.8
+remap stage,0,8,0,6.5
+remap stage 1,0,95,0,8.7
+remap stage 1 o que é,0,23,0,5.6
+remap stage 1 preço,0,5,0,8.8
+remap stage 1 vale a pena,0,11,0,9.9
+remap stage 2,0,185,0,8.5
+remap stage 2 preço,0,5,0,10.2
+remap stage 2 vale a pena,0,12,0,4.2
+remap stages,0,1,0,8
+remap valor,0,17,0,8.3
+remap?,0,3,0,7.7
+remape,0,60,0,9.9
+remapeado carro,0,2,0,9.5
+remapeamento,0,4,0,40.5
+remapeamento de carro,0,23,0,10.8
+remapeamento de ecu,0,2,0,10
+remapeamento para ecu,0,1,0,16
+remapear,0,3,0,15
+remapear carro,0,7,0,8.9
+remaped,0,1,0,13
+remapeei,0,1,0,30
+remaping,0,3,0,8.3
+remapp,0,1,0,1
+remcop,0,2,0,7
+remmap,0,26,0,8.3
+remmaping,0,1,0,10
+rempap,0,1,0,13
+remsp,0,1,0,6
+remup,0,1,0,6
+renmap,0,1,0,9
+reparo automotivo,0,1,0,1
+reparo classys veloce no brasil,0,1,0,9
+repmap,0,2,0,10
+repro stage 2,0,3,0,7.7
+reprogramacao,0,2,0,7.5
+reprogramada,0,2,0,29
+reprogramar carro,0,1,0,11
+reprogramação,0,2,0,11.5
+reprogramação automotiva,0,2,0,8
+reprogramação de injeção eletronica,0,1,0,26
+reprogramação ecu,0,1,0,11
+revisao audi,0,4,0,47.8
+revisao land rover,0,1,0,23
+revisao mercedes,0,1,0,20
+revisoes land rover,0,3,0,9.3
+revisão audi,0,2,0,49.5
+revisão bmw,0,6,0,72.8
+revisão bmw 320i,0,6,0,39.2
+revisão land rover,0,6,0,37.3
+revisões land rover,0,3,0,12.3
+rrmap,0,2,0,5.5
+rwmap,0,3,0,10.7
+sa stage 1,0,1,0,10
+sao paulo zona norte,0,1,0,1
+satage 1,0,1,0,8
+satge 2,0,1,0,11
+servicio técnico automotriz,0,11,0,8.1
+sim,0,7,0,2.7
+sim por favor,0,1,0,4
+software remap,0,2,0,7
+specialista,0,2,0,6
+stafe 2,0,2,0,10.5
+stag 1,0,3,0,5
+stag 2,0,1,0,10
+stag1,0,1,0,1
+stage 02,0,3,0,8.7
+stage 1,0,141,0,8.0
+stage 1 carro,0,21,0,7.8
+stage 1 e 2,0,9,0,5.4
+stage 1 e stage 2,0,2,0,6
+stage 1 motor,0,1,0,1
+stage 1 o que é,0,81,0,9.9
+stage 1 perde garantia,0,2,0,9
+stage 1 preço,0,2,0,10
+stage 1 remap,0,10,0,8.6
+stage 1 stage 2,0,2,0,7.5
+stage 1 valor,0,1,0,16
+stage 1 vs stage 2,0,4,0,3.5
+stage 1?,0,1,0,9
+stage 1s,0,1,0,9
+stage 2 carro,0,112,0,8.6
+stage 2 coma,0,1,0,10
+stage 2 em carro aspirado,0,4,0,1
+stage 2 estraga o carro,0,17,0,7.5
+stage 2 mercedes,0,1,0,1
+stage 2 no carro,0,1,0,8
+stage 2 o que é,0,467,0,8.3
+stage 2 performance,0,1,0,5
+stage 2 plus,0,1,0,12
+stage 2 remap,0,10,0,6
+stage 2 repro,0,1,0,9
+stage 2 significado,0,1,0,11
+stage 2 stage,0,1,0,11
+stage 2 vs stage 1,0,2,0,3.5
+stage 2+,0,1,0,11
+stage 2.,0,2,0,6.5
+stage 2.0,0,8,0,23
+stage 2?,0,1,0,7
+stage automotive,0,1,0,9
+stage carro,0,42,0,9.4
+stage carros,0,2,0,13
+stage de carro,0,13,0,10.2
+stage dois,0,8,0,7.5
+stage ii,0,2,0,5.5
+stage no carro,0,8,0,10.6
+stage o que é,0,4,0,9.2
+stage performance,0,2,0,6.5
+stage remap,0,4,0,4.2
+stage turbo,0,4,0,8.5
+stage v,0,1,0,8
+stage1,0,7,0,10.1
+stage2,0,18,0,9.2
+stageperformance,0,1,0,9
+stages de carro,0,1,0,7
+staging 1,0,5,0,8.8
+stahe 1,0,1,0,10
+stahe 2,0,2,0,7
+stange 2,0,1,0,1
+steg 2,0,10,0,9
+steg 2 optimering,0,1,0,6
+stege 2,0,28,0,8.8
+stge 2,0,2,0,10.5
+stsge 1,0,1,0,11
+stsge 2,0,1,0,8
+sum,0,1,0,3
+super veloce,0,3,0,7.3
+swift garage near me,0,1,0,8
+só em são paulo,0,1,0,4
+tabela de revisão volvo xc60,0,1,0,15
+tabela revisao volvo,0,1,0,30
+taller bmw,0,1,0,7
+tem na zona norte?,0,1,0,2
+tem oficina,0,1,0,11
+troca de freio perto de mim,0,1,0,1
+troca de oleo de cambio,0,1,0,3
+troca de óleo câmbio automático,0,1,0,10
+turbo stage 2,0,6,0,8.5
+valor aproximado?,0,1,0,4
+valor para fazer remap no carro,0,3,0,10
+valor remap,0,13,0,10.2
+valor remap stage 1,0,7,0,7.7
+velocce,0,1,0,1
+velocd,0,1,0,3
+veloce auto,0,3,0,1
+veloce auto center,0,1,0,1
+veloce automotive,0,23,0,30.2
+veloce car,0,1,0,62
+veloce carro,0,8,0,3
+veloce motors,0,4,0,7
+veloce motos,0,1,0,1
+veloce parts,0,1,0,16
+veloce pneu,0,6,0,2.7
+veloce pneus é confiável,0,11,0,4.6
+veloce veiculos,0,10,0,7
+veloci motors,0,1,0,2
+velocr,0,2,0,3
+veoce,0,1,0,6
+vistoria cautelar,0,7,0,51.1
+vistoria cautelar o que é,0,2,0,38.5
+vistoria cautelar o'que é,0,1,0,54
+vistoria cautelar veiculo,0,1,0,77
+vistoria mecanica pre compra,0,1,0,18
+vistoria pre compra,0,2,0,5.5
+vistoria pré compra,0,2,0,17.5
+vistoria pré compra carro,0,1,0,7
+vistoria pré-compra completa: o que é essencial verificar?,0,1,0,4
+volvo problemas,0,2,0,9.5
+volvo xc40 b3 problemas,0,2,0,8
+volvo xc40 problemas,0,4,0,15.5
+volvo xc40 problemas cronicos,0,2,0,6
+volvo xc40 t2 problemas,0,1,0,9
+volvo xc40 t3 - problemas,0,1,0,9
+what is a stage 2,0,1,0,10
+xc40 t4 2019,0,1,0,3
+zona norte,0,1,0,6
+zona norte de são paulo,0,1,0,2
+zona norte sp,0,1,0,1
+é legalizado?,0,1,0,10
+óleo de câmbio automático,0,1,0,8
+óleo do câmbio automático,0,1,0,13
