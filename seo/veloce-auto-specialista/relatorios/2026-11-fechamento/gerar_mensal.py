@@ -12,7 +12,7 @@ import gerar as base
 e, fmt = base.e, base.fmt
 SAIDA = os.path.join(AQUI, "relatorio-mensal.html")
 PDF = os.path.join(AQUI, "Relatorio-SEO-Veloce-Novembro-2026-Fechamento.pdf")
-TOTAL_PAGS = 7
+TOTAL_PAGS = 6
 URL = "https://veloceautospecialista.com.br"
 
 def br(x, casas=1):
@@ -298,27 +298,6 @@ def main():
   <ul class="tl">{timeline()}</ul>
 </div>{foot(6, "Histórico do projeto")}</section>
 
-<section class="page">{head(7)}<div class="in">
-  <div class="eyebrow">Próximos passos</div>
-  <h2>O que vem em dezembro</h2>
-  <div class="rule"></div>
-  <p class="lead">Dois passos ficam com a Veloce e três com a nossa equipe.</p>
-  <ol class="steps">
-    <li><div><b>Pedir avaliação no Google a todo cliente</b><span class="owner">Veloce</span><p>A mensagem pronta já está com a equipe. É o que mais pesa para a oficina aparecer no mapa nas buscas de marca.</p></div></li>
-    <li><div><b>Anotar de onde veio cada contato no WhatsApp</b><span class="owner">Veloce</span><p>As mensagens dos artigos começam com “li o artigo sobre…”. Contar quantos viraram serviço mostra o retorno real do SEO.</p></div></li>
-    <li><div><b>Medir os títulos novos dos artigos de remap</b><span class="owner">Equipe de SEO</span><p>Comparar os cliques de dezembro com as {fmt(imp_remap)} aparições de novembro.</p></div></li>
-    <li><div><b>Fortalecer a página de remap</b><span class="owner">Equipe de SEO</span><p>O Google passou a mostrar a página de serviço em “remap carro” e “remap automotivo” (1.000 buscas por mês cada). Reforçar essa página é o próximo passo de maior retorno.</p></div></li>
-    <li><div><b>Novos guias pelo que os dados mostrarem</b><span class="owner">Equipe de SEO</span><p>Os guias de modelo e de preparação são os que mais crescem. Os próximos serão escolhidos pelos números de dezembro.</p></div></li>
-  </ol>
-  <div class="eyebrow" style="margin-top:9mm">Como ler este relatório</div>
-  <ul class="notes">
-    <li><b>Impressão</b> é cada vez que o site aparece numa página de resultados do Google, mesmo que a pessoa não clique.</li>
-    <li><b>Clique</b> é cada vez que alguém clica no resultado e entra no site. É o número de visitas vindas do Google.</li>
-    <li><b>Conversão</b> é o clique num botão de WhatsApp do site. Mostra quem abriu a conversa, não quem agendou.</li>
-    <li><b>Posição média</b> é o lugar médio do site na lista de resultados. Até o 10º lugar é a primeira página.</li>
-    <li>Visitas e posição média vêm do Google Search Console, a ferramenta oficial do Google. Contatos vêm do Google Analytics. As posições semanais vêm do Ubersuggest, que mede no celular, uma vez por semana.</li>
-  </ul>
-</div>{foot(7, "Veloce Auto Specialista · Relatório de SEO")}</section>
 
 </body></html>"""
     with open(SAIDA, "w", encoding="utf-8") as f:
