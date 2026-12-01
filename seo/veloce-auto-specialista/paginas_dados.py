@@ -573,3 +573,34 @@ _sec["cards"] = _cards
 _sec["chips"] = _sec.get("chips", []) + ['<a href="/blog/cambio-pdk-porsche/">Guia: câmbio PDK da Porsche →</a>']
 _pg["faq"] = [(q, r + ' Entenda o <a href="/blog/cambio-pdk-porsche/">câmbio PDK</a>.') if q == "Vocês fazem a troca de óleo do câmbio PDK?" else (q, r)
               for q, r in _pg["faq"]]
+
+# ------------------------------------------------------------------ REFORÇO DA /remap/ (01/12/2026)
+# Ubersuggest 25/11: o Google passou a mostrar a /remap/ (e não o artigo) em "remap carro" (1.000/mês, 76º) e
+# "remap automotivo" (1.000/mês, 87º). A /remap/ vira o centro do conteúdo de remap e preparação.
+_rm = next(p for p in PAGINAS if p["slug"] == "remap")
+_rm["title"] = "Remap Automotivo em São Paulo: Stage 1, 2 e 3 | Veloce"
+_rm["description"] = ("Remap automotivo em São Paulo com dinamômetro próprio: stage 1, 2 e 3, downpipe, pop and bang e "
+                      "remap de câmbio. Ganho medido antes e depois.")
+_s = next(s for s in _rm["secoes"] if s["h2"].startswith("Stage 1 x Stage 2"))
+_s["h2"] = "Stage 1, stage 2 e stage 3: qual a diferença?"
+_s["table"] = [["Nível", "O que muda", "Para quem"],
+               ["Stage 1", "Só o software da central. O carro continua original", "Uso diário, com mais força nas retomadas"],
+               ["Stage 2", 'Software + peças de apoio, como <a href="/blog/o-que-e-downpipe/">downpipe</a>, admissão e <a href="/blog/o-que-e-intercooler/">intercooler</a>', "Quem quer mais desempenho e aceita modificar o carro"],
+               ["Stage 3", 'Turbo maior, sistema de combustível e software sob medida. <a href="/blog/stage-3/">Veja o que exige</a>', "Projetos de performance"]]
+_i = next(i for i, s in enumerate(_rm["secoes"]) if s["h2"].startswith("Stage 1, stage 2"))
+_rm["secoes"].insert(_i + 1, {"h2": "Preparação além do software", "cards": [
+    ("Downpipe", 'Com catalisador esportivo para a rua, ou sem catalisador só para pista. Sempre com o remap feito para ele. <a href="/blog/o-que-e-downpipe/">Entenda o downpipe</a>.'),
+    ("Intercooler", 'No stage 2, o intercooler maior mantém o ar frio e a potência estável. <a href="/blog/o-que-e-intercooler/">Para que serve</a>.'),
+    ("Pop and bang", 'Estouro no escapamento ao tirar o pé, com intensidade combinada com você. <a href="/blog/pop-and-bang/">Como funciona e os riscos</a>.'),
+    ("Remap de câmbio", 'Trocas mais rápidas e câmbio à altura do novo torque, inclusive em PDK e S tronic. <a href="/remap/cambio/">Ver o remap de câmbio</a>.'),
+]})
+_l = next(s for s in _rm["secoes"] if s["h2"] == "Leia também")
+_l["cards"] += [("Stage 3", 'O que muda em relação ao stage 2. <a href="/blog/stage-3/">Ler o artigo</a>.'),
+                ("O que é downpipe?", 'Com ou sem catalisador e o que muda. <a href="/blog/o-que-e-downpipe/">Ler o artigo</a>.'),
+                ("Pop and bang", 'Como funciona e os riscos. <a href="/blog/pop-and-bang/">Ler o artigo</a>.'),
+                ("Câmbio PDK", 'O câmbio da Porsche e o remap. <a href="/blog/cambio-pdk-porsche/">Ler o artigo</a>.')]
+_rm["faq"] = [("O que é remap automotivo?", 'É a reprogramação da central do motor para ganhar potência e torque, sem trocar peças no stage 1. Veja o guia <a href="/blog/o-que-e-remap/">o que é remap</a>.')] + _rm["faq"] + [
+    ("Vocês fazem stage 3?", 'Sim, como projeto sob medida, com conferência no dinamômetro. Veja <a href="/blog/stage-3/">o que é stage 3</a>.'),
+    ("Vocês instalam downpipe?", "Sim, como parte do stage 2 e sempre com o remap feito para ele. Para rodar na rua, só com catalisador esportivo."),
+    ("Vocês fazem pop and bang?", 'Sim, junto com o remap e com intensidade combinada com você. Veja <a href="/blog/pop-and-bang/">como funciona</a>.'),
+]
