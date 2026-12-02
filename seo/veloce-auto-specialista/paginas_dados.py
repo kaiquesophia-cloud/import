@@ -625,3 +625,21 @@ _mb["faq"] += [
     ("Vocês trocam o óleo do câmbio 7G-DCT do Classe A e do GLA?", 'Sim, com o óleo da especificação da Mercedes-Benz e leitura da central do câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
     ("Vocês atendem Mercedes GLA e GLC?", 'Sim, das gerações atuais. Veja o <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">guia do Classe A e GLA</a>.'),
 ]
+
+# ------------------------------------------------------------------ REFORÇO AUDI E LINKS PORSCHE (02/12/2026)
+_au = next(p for p in PAGINAS if p["slug"] == "oficina-audi")
+_ln = next(s for s in _au["secoes"] if s["h2"] == "A linha Audi atual")
+_ln["cards"] = [(t, d + (' Veja o <a href="/blog/audi-q5-problemas-comuns/">guia do Q5</a>.' if t.startswith("Q5") else "")) for t, d in _ln["cards"]]
+_pr = next(s for s in _au["secoes"] if s["h2"].startswith("Problemas comuns"))
+_pr["chips"] = _pr.get("chips", []) + ['<a href="/blog/audi-q3-problemas-comuns/">Guia: problemas do Q3 →</a>',
+    '<a href="/blog/audi-q5-problemas-comuns/">Guia: problemas do Q5 →</a>', '<a href="/blog/cambio-s-tronic/">Guia: câmbio S tronic →</a>']
+_au["faq"] += [
+    ("Vocês fazem a revisão da Audi pelo plano da montadora?", 'Sim, com peças genuínas, óleo na especificação VW/Audi e relatório técnico. Veja a <a href="/oficina-audi/revisao/">revisão Audi</a>.'),
+    ("Vocês atendem Audi Q5 e Q5 Sportback?", 'Sim. Veja o <a href="/blog/audi-q5-problemas-comuns/">guia do Q5</a>.'),
+    ("A tração quattro precisa de manutenção?", "Precisa de atenção: fluidos e componentes próprios e pneus iguais nas 4 rodas. Avaliamos na revisão."),
+]
+_po = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
+_lp = next(s for s in _po["secoes"] if s["h2"] == "A linha Porsche atual")
+_lp["cards"] = [(t, d + (' Veja o <a href="/blog/porsche-macan-cayenne-problemas-comuns/">guia do Macan e Cayenne</a>.' if t.startswith(("Cayenne", "Macan")) else "")) for t, d in _lp["cards"]]
+_pp = next(s for s in _po["secoes"] if s["h2"].startswith("Problemas comuns"))
+_pp["chips"] = _pp.get("chips", []) + ['<a href="/blog/porsche-macan-cayenne-problemas-comuns/">Guia: Macan e Cayenne →</a>']

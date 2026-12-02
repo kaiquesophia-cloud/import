@@ -2292,4 +2292,147 @@ for _s in BLOG_HUB["secoes"]:
     if _s["h2"] == "BMW, Mercedes e Volvo":
         _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_GLA, L_X3)]
 
+# ------------------------------------------------------------------ AUDI Q5 E PORSCHE MACAN/CAYENNE (preparado em 02/12/2026)
+# Guias de modelos recentes (estratégia de dezembro). Só gerações atuais. Sem conserto de câmbio nem ajuste pelo scanner.
+L_Q5 = ("Audi Q5: problemas mais comuns", "/blog/audi-q5-problemas-comuns/", "Os pontos de atenção do Q5 atual e como evitar cada um.")
+L_MACAN = ("Porsche Macan e Cayenne: problemas mais comuns", "/blog/porsche-macan-cayenne-problemas-comuns/", "Os pontos de atenção dos SUVs da Porsche atuais.")
+
+ARTIGOS.append(art(
+    "audi-q5-problemas-comuns", "Audi Q5: Problemas Mais Comuns e Como Evitar",
+    "Audi Q5 dá problema? Veja os pontos de atenção mais comuns do Q5 e do Q5 Sportback atuais, os sinais de alerta e como evitar cada um.",
+    "Audi Q5: problemas mais comuns e como evitar",
+    "O Audi Q5 é o SUV médio da Audi e um dos mais procurados entre os premium. Como todo carro, ele tem pontos que "
+    "pedem atenção. Neste guia você vê os mais comuns no Q5 atual, os sinais de alerta e como evitar cada um.",
+    "Blog · Audi", 6, FOTO_OFICINA,
+    [
+        {"h2": "O Audi Q5 dá muito problema?", "p": [
+            "Não. O Q5 é um carro robusto e recente. Os pontos de atenção mais citados estão no arrefecimento, no câmbio "
+            "S tronic no anda e para e na eletrônica, e quase sempre aparecem quando a revisão atrasa.",
+            "Conhecer esses pontos ajuda a cuidar do seu Q5 e também a avaliar um Q5 seminovo antes da compra.",
+        ]},
+        {"h2": "O Q5 atual no Brasil", "table": [
+            ["Versão", "Desde", "O que saber"],
+            ["Q5 (2ª geração)", "2018", "Motor 2.0 TFSI turbo, câmbio S tronic de 7 marchas e tração quattro"],
+            ["Q5 Sportback", "2021", "Mesma mecânica do Q5, com carroceria cupê"],
+            ["Nova geração", "2025", "Nova plataforma, muita eletrônica e sistema elétrico de apoio ao motor"],
+        ], "p_depois": ["O motor muda conforme a versão. Na avaliação confirmamos o do seu Q5. Para as versões híbridas, fale com a equipe antes de agendar."]},
+        {"h2": "Os problemas mais comuns do Q5", "cards": [
+            ("Vazamento de água", "A carcaça plástica da bomba d'água e do termostato pode trincar com o calor. Cheiro adocicado e nível de água baixando são os sinais."),
+            ("Câmbio S tronic", 'Pequenos trancos em baixa velocidade e trocas hesitantes no trânsito pesado. O óleo do S tronic tem prazo próprio. Veja o <a href="/blog/cambio-s-tronic/">guia do S tronic</a>.'),
+            ("Tração quattro", "O sistema quattro do Q5 tem componentes e fluido próprios. Ruídos ou trancos em manobras pedem avaliação."),
+            ("Respiro e vazamentos de óleo", "O separador de óleo e as juntas do motor 2.0 merecem atenção. Assobio no motor e manchas de óleo são sinais."),
+            ("Eletrônica e bateria", "Central multimídia e assistências dependem de muitos módulos. Bateria fraca gera avisos em vários sistemas ao mesmo tempo."),
+            ("Suspensão e freios", "Por ser pesado, o Q5 cansa buchas, bieletas e freios mais rápido nas ruas de São Paulo. Versões com suspensão a ar pedem atenção às bolsas."),
+        ]},
+        {"h2": "Sinais de alerta no seu Q5", "check": [
+            "Nível de água baixando ou cheiro adocicado depois de rodar",
+            "Trancos ao sair com o carro parado ou nas primeiras marchas",
+            "Ruído ou tranco em manobras com o volante virado",
+            "Assobio no motor ou manchas de óleo no chão",
+            "Vários avisos no painel ao mesmo tempo",
+            "Carro mais baixo de um lado (versões com suspensão a ar)",
+        ]},
+        {"h2": "Como evitar os problemas", "steps": [
+            ("Revisão no prazo.", "Siga o plano da Audi com peças genuínas e óleo na especificação VW/Audi para o seu motor."),
+            ("Óleo do S tronic no prazo.", 'É a principal manutenção do câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+            ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e trate qualquer vazamento cedo."),
+            ("Leitura das centrais.", "Uma leitura com scanner na revisão mostra falhas antes de virarem defeito."),
+            ("Pneus iguais nas 4 rodas.", "Na tração quattro, pneus com desgaste ou medida diferentes forçam o sistema."),
+        ]},
+        {"h2": "Vai comprar um Q5 seminovo?", "p": [
+            "Peça o histórico de revisões, confira a troca do óleo do S tronic e faça uma avaliação antes de fechar negócio. A "
+            "leitura das centrais mostra falhas que não aparecem no test drive.",
+            'A Veloce faz a <a href="/inspecao-pre-compra/">inspeção pré-compra</a> de carros importados, com relatório técnico.',
+        ]},
+        {"h2": "O seu Q5 na Veloce", "p": [
+            "Na Veloce o seu Q5 passa por leitura completa das centrais, revisão pelo plano da Audi com peças genuínas, troca "
+            "do óleo do S tronic e relatório técnico de tudo o que foi feito.",
+            'Veja a <a href="/oficina-audi/">oficina Audi da Veloce</a> e o guia do <a href="/blog/audi-q3-problemas-comuns/">Audi Q3</a>.',
+        ]},
+        leia(L_STRONIC, L_Q3, L_INSP),
+    ],
+    [("O Audi Q5 é um carro confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no arrefecimento, no S tronic no trânsito e na eletrônica."),
+     ("Qual o problema mais comum do Audi Q5?", "Entre os mais citados estão vazamentos no sistema de arrefecimento e trancos do S tronic em baixa velocidade."),
+     ("O Q5 Sportback tem os mesmos problemas?", "Sim, os cuidados são os mesmos, porque a mecânica é a mesma do Q5."),
+     ("Precisa trocar o óleo do S tronic do Q5?", 'Sim, no prazo do plano da Audi. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("A Veloce atende Audi Q5?", 'Sim, o Q5 e o Q5 Sportback. Veja a <a href="/oficina-audi/">oficina Audi</a>.')],
+    "Tem um Audi Q5?", "/oficina-audi/", "Ver a oficina Audi",
+    "Olá, li o artigo sobre problemas do Audi Q5 e quero avaliar o meu. Ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-12-02"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "O seu Q5 está dando algum desses sinais?", "texto": "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Audi responde pelo WhatsApp.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre problemas do Audi Q5 e quero avaliar o meu. Ano/km e o que está acontecendo: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Oficina Audi na Zona Norte de SP", "Revisão pelo plano da Audi, troca do óleo do S tronic, peças genuínas e relatório técnico.", "/oficina-audi/", "Ver a oficina Audi")
+
+ARTIGOS.append(art(
+    "porsche-macan-cayenne-problemas-comuns", "Porsche Macan e Cayenne: Problemas Mais Comuns",
+    "Porsche Macan e Cayenne dão problema? Veja os pontos de atenção mais comuns dos SUVs da Porsche atuais, os sinais de alerta e como evitar.",
+    "Porsche Macan e Cayenne: problemas mais comuns e como evitar",
+    "O Macan e o Cayenne são os Porsche mais vendidos no Brasil. São carros robustos, mas de alto desempenho, e pedem "
+    "manutenção à altura. Neste guia você vê os pontos de atenção mais comuns, os sinais de alerta e como evitar cada um.",
+    "Blog · Porsche", 6, FOTO_911,
+    [
+        {"h2": "O Macan e o Cayenne dão muito problema?", "p": [
+            "Não. São carros bem construídos. Os pontos de atenção mais citados estão no arrefecimento, nos freios, na "
+            "suspensão a ar e no câmbio, e aparecem principalmente quando a revisão atrasa ou o uso é severo.",
+            "Conhecer esses pontos ajuda a cuidar do seu Porsche e também a avaliar um seminovo antes da compra.",
+        ]},
+        {"h2": "As versões recentes", "table": [
+            ["Modelo", "Período", "O que saber"],
+            ["Macan (combustão)", "2019 a 2024", "Motores turbo de 4 e 6 cilindros e câmbio PDK de 7 marchas"],
+            ["Cayenne e Cayenne Coupé", "Desde 2018", "Motores V6 e V8 turbo e câmbio automático Tiptronic S de 8 marchas"],
+            ["Macan elétrico e Cayenne E-Hybrid", "Recentes", "Sistema elétrico com manutenção própria. Fale com a equipe antes de agendar"],
+        ], "p_depois": ['O Macan a combustão usa o <a href="/blog/cambio-pdk-porsche/">câmbio PDK</a>; o Cayenne usa um automático convencional. Na avaliação confirmamos o motor e o câmbio do seu carro.']},
+        {"h2": "Os problemas mais comuns", "cards": [
+            ("Arrefecimento", "Mangueiras, conexões e bomba d'água trabalham sob muito calor. Nível de água baixando e aviso de temperatura pedem avaliação imediata."),
+            ("Freios", "Os freios de um Porsche trabalham pesado e desgastam rápido no trânsito de São Paulo. Discos e pastilhas pedem acompanhamento a cada revisão."),
+            ("Suspensão a ar", "Nas versões com suspensão a ar, vazamentos nas bolsas ou nas linhas fazem o carro baixar. Tratar cedo protege o compressor."),
+            ("Câmbio", 'No Macan, o PDK pede óleo no prazo e cuidado no anda e para. No Cayenne, o Tiptronic também tem óleo com prazo. Veja o <a href="/blog/cambio-pdk-porsche/">guia do PDK</a>.'),
+            ("Vazamentos de óleo", "Juntas e retentores dos motores turbo ressecam com o calor. Manchas no chão e cheiro de queimado são sinais."),
+            ("Eletrônica e bateria", "Muitos módulos e assistências dependem de tensão estável. Bateria fraca gera avisos em vários sistemas ao mesmo tempo."),
+        ]},
+        {"h2": "Sinais de alerta", "check": [
+            "Nível de água baixando ou aviso de temperatura",
+            "Vibração ou chiado ao frear",
+            "Carro mais baixo de um lado ou aviso da suspensão",
+            "Trancos ao sair com o carro parado ou trocas hesitantes",
+            "Manchas de óleo onde o carro fica parado",
+            "Vários avisos no painel ao mesmo tempo",
+        ]},
+        {"h2": "Como evitar os problemas", "steps": [
+            ("Revisão pelo plano da Porsche.", "Com peças genuínas e óleo na especificação Porsche para o seu motor."),
+            ("Óleo do câmbio no prazo.", 'PDK e Tiptronic têm troca de óleo própria. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+            ("Freios acompanhados.", "Meça discos e pastilhas a cada revisão, principalmente no uso urbano."),
+            ("Suspensão a ar inspecionada.", "Confira bolsas e linhas na revisão, antes que o compressor sofra."),
+            ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito."),
+        ]},
+        {"h2": "Vai comprar um Macan ou Cayenne seminovo?", "p": [
+            "Peça o histórico de revisões, confira freios e suspensão e faça uma avaliação antes de fechar negócio. A leitura "
+            "das centrais mostra falhas que não aparecem no test drive.",
+            'A Veloce faz a <a href="/inspecao-pre-compra/">inspeção pré-compra</a> de carros importados, com relatório técnico.',
+        ]},
+        {"h2": "O seu Porsche na Veloce", "p": [
+            "Na Veloce o seu Macan ou Cayenne passa por leitura completa das centrais, revisão pelo plano da Porsche com peças "
+            "genuínas, troca do óleo do câmbio e relatório técnico de tudo o que foi feito.",
+            'Veja a <a href="/oficina-porsche/">oficina Porsche da Veloce</a>.',
+        ]},
+        leia(L_PDK, L_DCT, L_INSP),
+    ],
+    [("O Porsche Macan é confiável?", "É, com a revisão no prazo. Os pontos mais citados são arrefecimento, freios e os cuidados com o câmbio PDK no trânsito."),
+     ("Qual o problema mais comum do Porsche Cayenne?", "Entre os mais citados estão o arrefecimento, o desgaste de freios e, nas versões com suspensão a ar, vazamentos nas bolsas."),
+     ("O Cayenne tem câmbio PDK?", 'Não. O Cayenne atual usa o Tiptronic S, um automático convencional de 8 marchas. O PDK está no Macan a combustão. Veja o <a href="/blog/cambio-pdk-porsche/">guia do PDK</a>.'),
+     ("O Macan elétrico tem os mesmos problemas?", "Não tem motor a combustão nem câmbio PDK. A parte elétrica tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende Macan e Cayenne?", 'Sim, as versões a combustão. Veja a <a href="/oficina-porsche/">oficina Porsche</a>.')],
+    "Tem um Macan ou Cayenne?", "/oficina-porsche/", "Ver a oficina Porsche",
+    "Olá, li o artigo sobre Macan e Cayenne e quero avaliar o meu Porsche. Modelo/ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-12-02"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "O seu Macan ou Cayenne está dando algum desses sinais?", "texto": "Mande o modelo, o ano e o que está acontecendo. Um especialista Porsche responde pelo WhatsApp.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre Macan e Cayenne e quero avaliar o meu Porsche. Modelo/ano/km e o que está acontecendo: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Oficina Porsche na Zona Norte de SP", "Revisão pelo plano da Porsche, troca do óleo do câmbio, peças genuínas e relatório técnico.", "/oficina-porsche/", "Ver a oficina Porsche")
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Audi":
+        _s["cards"].append((L_Q5[0], f'{L_Q5[2]} <a href="{L_Q5[1]}">Ler o artigo</a>.'))
+    if _s["h2"] == "BMW, Mercedes e Volvo":
+        _s["h2"] = "Porsche, BMW, Mercedes e Volvo"
+        _s["cards"].insert(0, (L_MACAN[0], f'{L_MACAN[2]} <a href="{L_MACAN[1]}">Ler o artigo</a>.'))
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

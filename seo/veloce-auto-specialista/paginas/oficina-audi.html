@@ -30,6 +30,7 @@
 .vlc .card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:6px;padding:24px}
 .vlc .card p{font-size:16px;margin:0}
 .vlc .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 16px;list-style:none}
+.vlc .grid+.chips{margin-top:24px}
 .vlc .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;margin:0}
 .vlc .chips li a{text-decoration:none}
 .vlc .steps{counter-reset:s;list-style:none;padding:0;margin:0}
@@ -199,6 +200,7 @@
       <div class="card"><h3>Vazamentos de óleo</h3>
         <p>Juntas da tampa de válvulas, do cárter e do filtro de óleo ressecam com o tempo. Tratar cedo evita contaminar correias e coxins.</p></div>
     </div>
+    <ul class="chips"><li><a href="/blog/audi-q3-problemas-comuns/">Guia: problemas do Q3 →</a></li><li><a href="/blog/audi-q5-problemas-comuns/">Guia: problemas do Q5 →</a></li><li><a href="/blog/cambio-s-tronic/">Guia: câmbio S tronic →</a></li></ul>
   </div>
 </section>
 
@@ -212,7 +214,7 @@
       <div class="card"><h3>Q3 e Q3 Sportback</h3>
         <p>A 2ª geração, desde 2019. Um dos Audi mais vendidos no Brasil e muito usado na cidade. Veja os <a href="/blog/audi-q3-problemas-comuns/">problemas mais comuns do Q3</a>.</p></div>
       <div class="card"><h3>Q5 e Q5 Sportback</h3>
-        <p>Motor 2.0 TFSI, S tronic de 7 marchas e tração quattro. A revisão inclui a inspeção da tração e da suspensão.</p></div>
+        <p>Motor 2.0 TFSI, S tronic de 7 marchas e tração quattro. A revisão inclui a inspeção da tração e da suspensão. Veja o <a href="/blog/audi-q5-problemas-comuns/">guia do Q5</a>.</p></div>
       <div class="card"><h3>A4, A5 e A6</h3>
         <p>Sedãs e Sportback com S tronic ou tiptronic, conforme a versão. Atenção ao consumo de óleo e ao sistema de arrefecimento.</p></div>
       <div class="card"><h3>Q7 e Q8</h3>
@@ -255,6 +257,12 @@
       <p>Sim, com o óleo da especificação da Audi e leitura da central do câmbio. Entenda o <a href="/blog/cambio-s-tronic/">câmbio S tronic</a>.</p></details>
     <details><summary>Vocês fazem remap em Audi A3 e Q3?</summary>
       <p>Sim, na própria oficina, com backup do software original e ganho medido no nosso dinamômetro. Veja o <a href="/remap/">remap</a>.</p></details>
+    <details><summary>Vocês fazem a revisão da Audi pelo plano da montadora?</summary>
+      <p>Sim, com peças genuínas, óleo na especificação VW/Audi e relatório técnico. Veja a <a href="/oficina-audi/revisao/">revisão Audi</a>.</p></details>
+    <details><summary>Vocês atendem Audi Q5 e Q5 Sportback?</summary>
+      <p>Sim. Veja o <a href="/blog/audi-q5-problemas-comuns/">guia do Q5</a>.</p></details>
+    <details><summary>A tração quattro precisa de manutenção?</summary>
+      <p>Precisa de atenção: fluidos e componentes próprios e pneus iguais nas 4 rodas. Avaliamos na revisão.</p></details>
   </div>
 </section>
 
@@ -438,6 +446,30 @@ el.classList.add('rv');el.style.transitionDelay=Math.min(i,6)*70+'ms';io.observe
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sim, na própria oficina, com backup do software original e ganho medido no nosso dinamômetro. Veja o remap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês fazem a revisão da Audi pelo plano da montadora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, com peças genuínas, óleo na especificação VW/Audi e relatório técnico. Veja a revisão Audi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês atendem Audi Q5 e Q5 Sportback?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Veja o guia do Q5."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A tração quattro precisa de manutenção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Precisa de atenção: fluidos e componentes próprios e pneus iguais nas 4 rodas. Avaliamos na revisão."
           }
         }
       ]
