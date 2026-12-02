@@ -2435,4 +2435,161 @@ for _s in BLOG_HUB["secoes"]:
         _s["h2"] = "Porsche, BMW, Mercedes e Volvo"
         _s["cards"].insert(0, (L_MACAN[0], f'{L_MACAN[2]} <a href="{L_MACAN[1]}">Ler o artigo</a>.'))
 
+# ------------------------------------------------------------------ EVOQUE/VELAR, GLC E XC90 (preparado em 02/12/2026)
+# Guias de modelos recentes (estratégia de dezembro). Só gerações atuais. Híbridos/elétricos: fale com a equipe.
+L_EVOQUE = ("Range Rover Evoque e Velar: problemas mais comuns", "/blog/range-rover-evoque-velar-problemas-comuns/", "Os pontos de atenção do Evoque e do Velar atuais.")
+L_GLC = ("Mercedes GLC: problemas mais comuns", "/blog/mercedes-glc-problemas-comuns/", "Os pontos de atenção do GLC e do GLC Coupé recentes.")
+L_XC90 = ("Volvo XC90: problemas mais comuns", "/blog/volvo-xc90-problemas-comuns/", "Os pontos de atenção do XC90 atual e como evitar.")
+_SUSP_AR = ("Suspensão a ar", "Nas versões com suspensão a ar, vazamentos nas bolsas ou nas linhas fazem o carro baixar. Tratar cedo protege o compressor.")
+_BAT = ("Eletrônica e bateria", "Muitos módulos e assistências dependem de tensão estável. Bateria fraca gera avisos em vários sistemas ao mesmo tempo.")
+_SENS = ("Sensores e assistências", "Câmeras e radares precisam de calibração depois de troca de para-brisa, batida ou alinhamento.")
+
+def _guia(slug, titulo, desc, h1, lead, kicker, foto, tabela, nota, cards, check, evitar, usado, veloce, leia_, faq, cta_h2, href, txt, zap, cta_t, cta_x, serv):
+    a = art(slug, titulo, desc, h1, lead, kicker, 6, foto, [
+        {"h2": usado[3], "p": usado[0]},
+        {"h2": tabela[0], "table": tabela[1], "p_depois": [nota]},
+        {"h2": "Os problemas mais comuns", "cards": cards},
+        {"h2": "Sinais de alerta", "check": check},
+        {"h2": "Como evitar os problemas", "steps": evitar},
+        {"h2": usado[1], "p": usado[2]},
+        {"h2": veloce[0], "p": veloce[1]},
+        leia(*leia_)], faq, cta_h2, href, txt, zap)
+    a["publicado"] = "2026-12-02"
+    a["cta_meio"] = {"titulo": cta_t, "texto": cta_x, "botao": "Falar com um especialista", "msg": zap[:-1] + " e o que está acontecendo: "}
+    a["whatsapp_msg"] = zap + " "
+    a["secoes"][0]["servico"] = serv
+    ARTIGOS.append(a)
+
+_INSP_P = 'A Veloce faz a <a href="/inspecao-pre-compra/">inspeção pré-compra</a> de carros importados, com relatório técnico.'
+
+_guia("range-rover-evoque-velar-problemas-comuns", "Range Rover Evoque e Velar: Problemas Mais Comuns",
+    "Range Rover Evoque e Velar dão problema? Veja os pontos de atenção mais comuns das versões atuais, os sinais de alerta e como evitar cada um.",
+    "Range Rover Evoque e Velar: problemas mais comuns e como evitar",
+    "O Evoque e o Velar são os Range Rover mais procurados no Brasil. São carros sofisticados, com muita eletrônica, e pedem "
+    "manutenção à altura. Neste guia você vê os pontos de atenção mais comuns das versões atuais e como evitar cada um.",
+    "Blog · Land Rover", FOTO_EVOQUE,
+    ("As versões atuais", [["Modelo", "Desde", "O que saber"],
+        ["Evoque (2ª geração)", "2019", "Motor 2.0 turbo a gasolina e câmbio automático de 9 marchas"],
+        ["Velar", "2018", "Motor 2.0 turbo a gasolina e câmbio automático de 8 marchas; suspensão a ar em várias versões"],
+        ["Versões híbridas", "Recentes", "Sistema elétrico com manutenção própria. Fale com a equipe antes de agendar"]]),
+    "O motor e o câmbio mudam conforme o ano e a versão. Na avaliação confirmamos os do seu Range Rover.",
+    [("Arrefecimento", "Mangueiras, conexões plásticas e termostato sofrem com o calor do anda e para. Nível de água baixando e aviso de temperatura são os alertas."),
+     ("Multimídia e eletrônica", "Travamentos da central multimídia e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Bateria e start-stop", "Quando a bateria enfraquece, o start-stop para e aparecem avisos em vários sistemas ao mesmo tempo."),
+     ("Câmbio com trancos", 'Trocas duras e trancos em baixa velocidade costumam piorar com o óleo do câmbio velho. Veja <a href="/blog/cambio-automatico-dando-tranco/">o que pode causar o tranco</a>.'),
+     _SUSP_AR, ("Vazamentos de óleo", "Juntas e retentores do motor 2.0 ressecam com o calor. Manchas no chão e cheiro de queimado são sinais.")],
+    ["Nível de água baixando ou aviso de temperatura", "Central multimídia travando ou reiniciando", "Start-stop deixando de funcionar ou vários avisos no painel",
+     "Trancos ao sair com o carro parado", "Carro mais baixo de um lado (versões com suspensão a ar)", "Manchas de óleo onde o carro fica parado"],
+    [("Revisão no prazo.", 'Siga o plano da Land Rover com peças genuínas. Veja a <a href="/oficina-land-rover/revisao/">revisão Land Rover</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque conexões ressecadas antes de quebrarem."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos nos Range Rover."),
+     ("Óleo do câmbio.", 'O óleo do câmbio envelhece mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. São carros robustos, mas com muita eletrônica. Os pontos de atenção mais citados estão no arrefecimento, na "
+      "eletrônica e na bateria, e aparecem principalmente quando a revisão atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu Range Rover e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um Evoque ou Velar seminovo?",
+     ["Peça o histórico de revisões, teste a multimídia e a suspensão e faça uma avaliação antes de fechar negócio. A "
+      "leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Evoque e o Velar dão muito problema?"),
+    ("O seu Range Rover na Veloce", ["Na Veloce o seu Evoque ou Velar passa por leitura completa das centrais, revisão pelo plano da Land Rover "
+      "com peças genuínas e relatório técnico de tudo o que foi feito.", 'Veja a <a href="/oficina-land-rover/">oficina Land Rover da Veloce</a>.']),
+    (L_TRANCO, L_QUANDO, L_INSP),
+    [("O Range Rover Evoque é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no arrefecimento, na eletrônica e na bateria."),
+     ("Qual o problema mais comum do Velar?", "Entre os mais citados estão o arrefecimento, avisos eletrônicos ligados à bateria e, nas versões com suspensão a ar, vazamentos nas bolsas."),
+     ("O Evoque híbrido tem os mesmos problemas?", "A parte a combustão pede cuidados parecidos. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("Vale a pena comprar um Evoque seminovo?", "Pode valer, com histórico de revisões e uma avaliação antes da compra. A inspeção pré-compra mostra o estado real do carro."),
+     ("A Veloce atende Evoque e Velar?", 'Sim, as versões a gasolina. Veja a <a href="/oficina-land-rover/">oficina Land Rover</a>.')],
+    "Tem um Evoque ou Velar?", "/oficina-land-rover/", "Ver a oficina Land Rover",
+    "Olá, li o artigo sobre Evoque e Velar e quero avaliar o meu Range Rover. Modelo/ano/km:",
+    "O seu Range Rover está dando algum desses sinais?", "Mande o modelo, o ano e o que está acontecendo. Um especialista Land Rover responde pelo WhatsApp.",
+    ("Oficina Land Rover na Zona Norte de SP", "Revisão pelo plano da Land Rover, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-land-rover/", "Ver a oficina Land Rover"))
+
+_guia("mercedes-glc-problemas-comuns", "Mercedes GLC: Problemas Mais Comuns e Como Evitar",
+    "Mercedes GLC dá problema? Veja os pontos de atenção mais comuns do GLC e do GLC Coupé recentes, os sinais de alerta e como evitar cada um.",
+    "Mercedes GLC: problemas mais comuns e como evitar",
+    "O GLC é o SUV médio da Mercedes-Benz e um dos mais vendidos da marca no Brasil. Como todo carro, ele tem pontos que "
+    "pedem atenção. Neste guia você vê os mais comuns no GLC recente, os sinais de alerta e como evitar cada um.",
+    "Blog · Mercedes-Benz", FOTO_OFICINA,
+    ("As gerações recentes do GLC", [["Geração", "Período", "O que saber"],
+        ["1ª geração (GLC e GLC Coupé)", "2016 a 2022", "Motor 2.0 turbo e câmbio automático de 9 marchas (9G-Tronic)"],
+        ["2ª geração", "Desde 2023", "Motor 2.0 turbo com sistema elétrico de apoio (EQ Boost), muita eletrônica e assistências"]]),
+    "O motor muda conforme a versão. Na avaliação confirmamos o do seu GLC. Para os sistemas eletrificados e as versões híbridas, fale com a equipe antes de agendar.",
+    [("Óleo nos ímãs do comando", "No 2.0 turbo da 1ª geração, o óleo pode vazar pelos ímãs do comando variável e chegar ao chicote elétrico. Luz de injeção e óleo no conector são os sinais."),
+     ("Vazamentos e arrefecimento", "Juntas, termostato e mangueiras sofrem com o calor do trânsito. Manchas no chão e nível de água baixando são alertas."),
+     ("Câmbio com trancos", 'Trocas duras ou trancos em baixa velocidade costumam piorar com o óleo do câmbio velho. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     _SUSP_AR, ("Multimídia e eletrônica", "Travamentos do MBUX e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Suspensão e freios", "Por ser pesado, o GLC cansa buchas, coxins e freios mais rápido nas ruas de São Paulo.")],
+    ["Luz de injeção acesa ou óleo em conectores do motor", "Manchas de óleo ou nível de água baixando", "Trancos nas trocas de marcha",
+     "Carro mais baixo de um lado (versões com suspensão a ar)", "Multimídia travando ou vários avisos no painel", "Ruído seco na suspensão ou chiado nos freios"],
+    [("Revisão no prazo.", 'Siga o plano da Mercedes-Benz (Service A e B) com peças genuínas. Veja a <a href="/oficina-mercedes-benz/revisao/">revisão Mercedes</a>.'),
+     ("Óleo do câmbio.", 'O óleo do 9G-Tronic envelhece mesmo quando o manual não pede troca. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e trate qualquer vazamento cedo."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos."),
+     ("Leitura das centrais.", "Uma leitura com scanner mostra falhas antes de virarem defeito.")],
+    (["Não. O GLC é um carro robusto. Os pontos de atenção mais citados estão no motor 2.0 turbo, no arrefecimento e na "
+      "eletrônica, e quase sempre aparecem quando a revisão atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu GLC e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um GLC seminovo?",
+     ["Peça o histórico de revisões, confira conectores do motor e a suspensão e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Mercedes GLC dá muito problema?"),
+    ("O seu GLC na Veloce", ["Na Veloce o seu GLC passa por leitura completa das centrais, revisão pelo plano da Mercedes-Benz com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz da Veloce</a> e os guias do <a href="/blog/mercedes-c180-problemas-comuns/">C180</a> e do <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">Classe A e GLA</a>.']),
+    (L_C180, L_GLA, L_INSP),
+    [("O Mercedes GLC é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no motor 2.0 turbo da 1ª geração, no arrefecimento e na eletrônica."),
+     ("Qual o problema mais comum do GLC?", "Entre os mais citados estão o óleo nos ímãs do comando variável, vazamentos de óleo e peças do arrefecimento."),
+     ("O GLC Coupé tem os mesmos problemas?", "Sim, os cuidados são os mesmos, porque a mecânica é a mesma do GLC."),
+     ("O GLC novo (2023 em diante) tem os mesmos problemas?", "É uma geração nova e eletrificada. O principal é manter a revisão no prazo e ler as centrais a cada visita."),
+     ("A Veloce atende Mercedes GLC?", 'Sim. Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz</a>.')],
+    "Tem um Mercedes GLC?", "/oficina-mercedes-benz/", "Ver a oficina Mercedes",
+    "Olá, li o artigo sobre problemas do Mercedes GLC e quero avaliar o meu. Ano/km:",
+    "O seu GLC está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Mercedes responde pelo WhatsApp.",
+    ("Oficina Mercedes-Benz na Zona Norte de SP", "Revisão pelo plano da Mercedes, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-mercedes-benz/", "Ver a oficina Mercedes"))
+
+_guia("volvo-xc90-problemas-comuns", "Volvo XC90: Problemas Mais Comuns e Como Evitar",
+    "Volvo XC90 dá problema? Veja os pontos de atenção mais comuns do XC90 atual, os sinais de alerta e a manutenção que evita cada um.",
+    "Volvo XC90: problemas mais comuns e como evitar",
+    "O XC90 é o SUV grande da Volvo, com sete lugares e foco total em segurança. Como todo carro, ele tem pontos que pedem "
+    "atenção. Neste guia você vê os mais comuns no XC90 atual, os sinais de alerta e como evitar cada um.",
+    "Blog · Volvo", FOTO_OFICINA,
+    ("O XC90 atual", [["Versão", "Desde", "O que saber"],
+        ["2ª geração, motores 2.0 turbo", "2016", "Câmbio automático de 8 marchas, muita eletrônica e assistências; suspensão a ar em várias versões"],
+        ["Versões híbridas (B6, T8 Recharge)", "Recentes", "Sistema elétrico com manutenção própria. Fale com a equipe antes de agendar"]]),
+    "O motor e o câmbio mudam conforme o ano e a versão. Na avaliação confirmamos os do seu XC90.",
+    [("Respiro do motor", "O separador de óleo (sistema de respiro) pode entupir ou rasgar a membrana. Assobio no motor e marcha lenta irregular são sinais comuns."),
+     ("Vazamentos e arrefecimento", "Juntas, mangueiras e reservatório sofrem com o calor do anda e para. Manchas no chão e nível de água baixando são alertas."),
+     _SUSP_AR, ("Câmbio com trocas duras", 'Trancos e trocas lentas costumam aparecer com o óleo velho. Veja <a href="/blog/cambio-automatico-dando-tranco/">o que pode causar o tranco</a>.'),
+     _SENS, _BAT],
+    ["Assobio no motor ou marcha lenta oscilando", "Manchas de óleo ou nível de água baixando", "Carro mais baixo de um lado (versões com suspensão a ar)",
+     "Trancos nas trocas de marcha", "Aviso de falha nas assistências de condução", "Vários avisos no painel ao mesmo tempo"],
+    [("Revisão no prazo.", 'Siga o plano da Volvo com peças genuínas. Veja a <a href="/oficina-volvo/revisao/">revisão Volvo</a>.'),
+     ("Câmbio também tem óleo.", 'O óleo do câmbio envelhece mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Suspensão a ar inspecionada.", "Confira bolsas e linhas na revisão, antes que o compressor sofra."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos."),
+     ("Leitura das centrais.", "Uma leitura com scanner mostra falhas antes de virarem defeito.")],
+    (["Não. O XC90 é um carro robusto. Os pontos de atenção mais citados estão no respiro do motor, na suspensão a ar e na "
+      "eletrônica, e quase sempre aparecem quando a revisão atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu XC90 e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um XC90 seminovo?",
+     ["Peça o histórico de revisões, confira a suspensão e as assistências e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Volvo XC90 dá muito problema?"),
+    ("O seu XC90 na Veloce", ["Na Veloce o seu XC90 passa por leitura completa das centrais, revisão pelo plano da Volvo com peças genuínas e "
+      "relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-volvo/">oficina Volvo da Veloce</a> e os guias do <a href="/blog/volvo-xc60-problemas-comuns/">XC60</a> e do <a href="/blog/volvo-xc40-problemas-comuns/">XC40</a>.']),
+    (L_XC60, L_XC40, L_INSP),
+    [("O Volvo XC90 é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no respiro do motor, na suspensão a ar e na eletrônica."),
+     ("Qual o problema mais comum do Volvo XC90?", "Entre os mais citados estão o separador de óleo do respiro, vazamentos com o tempo e, nas versões com suspensão a ar, vazamentos nas bolsas."),
+     ("O XC90 híbrido tem os mesmos problemas?", "A parte a combustão pede cuidados parecidos. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("Vale a pena comprar um XC90 seminovo?", "Pode valer, com histórico de revisões e uma avaliação antes da compra. A inspeção pré-compra mostra o estado real do carro."),
+     ("A Veloce atende Volvo XC90?", 'Sim, nas versões a combustão. Veja a <a href="/oficina-volvo/">oficina Volvo</a>.')],
+    "Tem um Volvo XC90?", "/oficina-volvo/", "Ver a oficina Volvo",
+    "Olá, li o artigo sobre problemas do Volvo XC90 e quero avaliar o meu. Ano/km:",
+    "O seu XC90 está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Volvo responde pelo WhatsApp.",
+    ("Oficina Volvo na Zona Norte de SP", "Revisão pelo plano da Volvo, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-volvo/", "Ver a oficina Volvo"))
+
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Porsche, BMW, Mercedes e Volvo":
+        _s["h2"] = "Guias por modelo"
+        _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_EVOQUE, L_GLC, L_XC90)]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS
