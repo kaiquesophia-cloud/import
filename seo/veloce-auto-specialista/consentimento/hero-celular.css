@@ -1,0 +1,9 @@
+@media (max-width:600px){
+ .vlc .hero .wrap{display:flex;flex-direction:column;align-items:flex-start}
+ .vlc .hero .kicker{order:1}
+ .vlc .hero h1{order:2}
+ .vlc .hero .btn:not(.alt){order:3;margin-top:4px}
+ .vlc .hero p:not(.addr){order:4;margin-top:18px}
+ .vlc .hero .btn.alt{order:5}
+ .vlc .hero .addr{order:6}
+}
