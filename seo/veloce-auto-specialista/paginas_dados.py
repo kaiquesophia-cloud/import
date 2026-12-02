@@ -643,3 +643,39 @@ _lp = next(s for s in _po["secoes"] if s["h2"] == "A linha Porsche atual")
 _lp["cards"] = [(t, d + (' Veja o <a href="/blog/porsche-macan-cayenne-problemas-comuns/">guia do Macan e Cayenne</a>.' if t.startswith(("Cayenne", "Macan")) else "")) for t, d in _lp["cards"]]
 _pp = next(s for s in _po["secoes"] if s["h2"].startswith("Problemas comuns"))
 _pp["chips"] = _pp.get("chips", []) + ['<a href="/blog/porsche-macan-cayenne-problemas-comuns/">Guia: Macan e Cayenne →</a>']
+
+# ------------------------------------------------------------------ REFORÇO LAND ROVER E LINKS DOS GUIAS NOVOS (02/12/2026)
+# "oficina land rover" 320/mês, "revisão land rover" 210/mês. Guias 691 (Evoque/Velar), 692 (GLC), 693 (XC90).
+_lr = next(p for p in PAGINAS if p["slug"] == "oficina-land-rover")
+_lr["title"] = "Oficina Land Rover e Range Rover em SP (Zona Norte) | Veloce"
+_lr["description"] = "Oficina Land Rover e Range Rover na Zona Norte de SP: Evoque, Velar, Defender e Discovery. Suspensão a ar, revisão e peças genuínas."
+_i = next(i for i, s in enumerate(_lr["secoes"]) if s["h2"].startswith("Serviços para"))
+_lr["secoes"].insert(_i, {"h2": "A linha Land Rover atual", "cards": [
+    ("Range Rover Evoque", 'Segunda geração (desde 2019), com motor 2.0 turbo e câmbio de 9 marchas. Veja o <a href="/blog/range-rover-evoque-velar-problemas-comuns/">guia do Evoque e Velar</a>.'),
+    ("Range Rover Velar", 'Desde 2018, com câmbio de 8 marchas e suspensão a ar em várias versões. Veja o <a href="/blog/range-rover-evoque-velar-problemas-comuns/">guia do Evoque e Velar</a>.'),
+    ("Range Rover e Range Rover Sport", "Os modelos mais sofisticados da marca, com suspensão a ar e muita eletrônica. Diagnóstico completo e peças genuínas."),
+    ("Defender", "O Defender atual (desde 2020), com plataforma nova, suspensão a ar e tração integral. Revisão pelo plano da Land Rover."),
+    ("Discovery e Discovery Sport", "Os SUVs familiares da marca, com sete lugares em várias versões e tração integral."),
+    ("Híbridos e elétricos", "Para as versões com sistema elétrico (PHEV e MHEV), fale com a equipe pelo WhatsApp antes de agendar."),
+]})
+_pl = next(s for s in _lr["secoes"] if s["h2"].startswith("Problemas comuns"))
+_pl["chips"] = _pl.get("chips", []) + ['<a href="/blog/range-rover-evoque-velar-problemas-comuns/">Guia: Evoque e Velar →</a>',
+                                       '<a href="/oficina-land-rover/revisao/">Revisão Land Rover →</a>']
+_lr["faq"] += [
+    ("Onde tem oficina Land Rover em São Paulo?", "A Veloce fica na Av. Casa Verde, 3010, na Zona Norte de São Paulo, perto da Marginal Tietê e de Santana. Atendemos Land Rover de toda a cidade."),
+    ("Vocês fazem a revisão da Land Rover pelo plano da montadora?", 'Sim, com peças genuínas, óleo na especificação correta e relatório técnico. Veja a <a href="/oficina-land-rover/revisao/">revisão Land Rover</a>.'),
+    ("Vocês atendem Evoque, Velar e o Defender novo?", 'Sim, nas versões a combustão. Para as versões híbridas, fale com a equipe. Veja o <a href="/blog/range-rover-evoque-velar-problemas-comuns/">guia do Evoque e Velar</a>.'),
+]
+
+_mb2 = next(p for p in PAGINAS if p["slug"] == "oficina-mercedes-benz")
+_lm = next(s for s in _mb2["secoes"] if s["h2"] == "A linha Mercedes-Benz atual")
+_lm["cards"] = [(t, d + (' Veja o <a href="/blog/mercedes-glc-problemas-comuns/">guia do GLC</a>.' if t.startswith("GLC") else "")) for t, d in _lm["cards"]]
+_pm = next(s for s in _mb2["secoes"] if s["h2"].startswith("Problemas comuns"))
+_pm["chips"] = _pm["chips"][:2] + ['<a href="/blog/mercedes-glc-problemas-comuns/">Guia: GLC →</a>'] + _pm["chips"][2:]
+
+_vo = next(p for p in PAGINAS if p["slug"] == "oficina-volvo")
+_pv = next(s for s in _vo["secoes"] if s["h2"].startswith("Problemas comuns"))
+_pv["chips"] = _pv.get("chips", []) + ['<a href="/blog/volvo-xc40-problemas-comuns/">Guia: problemas do Volvo XC40 →</a>',
+                                       '<a href="/blog/volvo-xc90-problemas-comuns/">Guia: problemas do Volvo XC90 →</a>']
+_vo["faq"].append(("Vocês atendem Volvo XC40 e XC90?", 'Sim, nas versões a combustão. Para as híbridas e elétricas, fale com a equipe. Veja os guias do '
+                   '<a href="/blog/volvo-xc40-problemas-comuns/">XC40</a> e do <a href="/blog/volvo-xc90-problemas-comuns/">XC90</a>.'))
