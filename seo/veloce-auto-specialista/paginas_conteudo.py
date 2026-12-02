@@ -2152,4 +2152,144 @@ _st = next(a for a in ARTIGOS if a["slug"] == "remap-stage-1-e-stage-2")
 _st["faq"] = [(q, 'Existe: é o nível com turbo maior e sistema de combustível reforçado. Veja <a href="/blog/stage-3/">o que é stage 3</a>.') if q == "Existe stage 3?" else (q, r) for q, r in _st["faq"]]
 _st["faq"] = [(q, r + ' Veja <a href="/blog/o-que-e-downpipe/">o que é downpipe</a>.') if q == "Stage 2 precisa de downpipe?" else (q, r) for q, r in _st["faq"]]
 
+# ------------------------------------------------------------------ MERCEDES CLASSE A/GLA E BMW X3 (preparado em 02/12/2026)
+# Estratégia de dezembro: guias de modelos recentes (C180 e XC40 entraram na posição ~5 e trouxeram 18 visitas/semana).
+# Só gerações atuais. Híbridos/elétricos: fale com a equipe. Sem conserto de câmbio nem ajuste/adaptação pelo scanner.
+L_GLA = ("Mercedes Classe A e GLA: problemas mais comuns", "/blog/mercedes-classe-a-gla-problemas-comuns/", "Os pontos de atenção do A200 e do GLA 200 atuais.")
+L_X3 = ("BMW X3: problemas mais comuns", "/blog/bmw-x3-problemas-comuns/", "Os pontos de atenção do X3 atual e como evitar cada um.")
+
+ARTIGOS.append(art(
+    "mercedes-classe-a-gla-problemas-comuns", "Mercedes Classe A e GLA: Problemas Mais Comuns",
+    "Mercedes A200 e GLA 200 dão problema? Veja os pontos de atenção mais comuns do Classe A e do GLA atuais, os sinais de alerta e como evitar.",
+    "Mercedes Classe A e GLA: problemas mais comuns e como evitar",
+    "O Classe A e o GLA são a porta de entrada da Mercedes-Benz no Brasil e dividem a mesma base mecânica. Neste guia você "
+    "vê os pontos de atenção mais comuns do A200 e do GLA 200 atuais, os sinais de alerta e como evitar cada um.",
+    "Blog · Mercedes-Benz", 6, FOTO_OFICINA,
+    [
+        {"h2": "O Classe A e o GLA dão muito problema?", "p": [
+            "Não. São carros recentes e bem construídos. Os pontos de atenção mais citados estão no câmbio de dupla "
+            "embreagem no anda e para, na eletrônica e em itens de desgaste, e quase sempre aparecem quando a revisão atrasa.",
+            "Conhecer esses pontos ajuda a cuidar do seu carro e também a avaliar um seminovo antes da compra.",
+        ]},
+        {"h2": "As versões atuais no Brasil", "table": [
+            ["Modelo", "Desde", "O que saber"],
+            ["Classe A (A200, hatch e sedã)", "2019", "Motor 1.3 turbo e câmbio de dupla embreagem de 7 marchas (7G-DCT)"],
+            ["GLA 200", "2020", "Mesma base do Classe A, em versão SUV"],
+            ["A 35 e GLA 35 AMG", "2020", "Motor 2.0 turbo, tração integral e câmbio de dupla embreagem de 8 marchas"],
+        ], "p_depois": ["Os mesmos cuidados valem para o CLA e o GLB, que usam a mesma base. Na avaliação confirmamos o motor e o câmbio do seu carro."]},
+        {"h2": "Os problemas mais comuns do Classe A e do GLA", "cards": [
+            ("Câmbio com trancos no anda e para", 'O 7G-DCT pode dar pequenos trancos e hesitar em baixa velocidade. Óleo no prazo e leitura da central são a base. Veja o <a href="/blog/cambio-dupla-embreagem/">guia da dupla embreagem</a>.'),
+            ("Multimídia e eletrônica", "Travamentos da central multimídia (MBUX) e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+            ("Bateria e start-stop", "Quando a bateria enfraquece, o start-stop para de funcionar e aparecem avisos em vários sistemas ao mesmo tempo."),
+            ("Vazamentos e arrefecimento", "Juntas, mangueiras e conexões merecem atenção com o calor do trânsito. Manchas no chão e nível de água baixando são sinais."),
+            ("Sensores e assistências", "Câmeras e radares precisam de calibração depois de troca de para-brisa, batida ou alinhamento."),
+            ("Suspensão e freios", "Ruas de São Paulo cansam buchas e bieletas. O desgaste de freios também pede acompanhamento a cada revisão."),
+        ]},
+        {"h2": "Sinais de alerta", "check": [
+            "Trancos ou hesitação ao sair com o carro parado",
+            "Central multimídia travando ou reiniciando",
+            "Start-stop deixando de funcionar ou vários avisos no painel",
+            "Manchas de óleo ou nível de água baixando",
+            "Aviso de falha nas assistências de condução",
+            "Ruído seco na suspensão ou chiado nos freios",
+        ]},
+        {"h2": "Como evitar os problemas", "steps": [
+            ("Revisão no prazo.", 'Siga o plano da Mercedes-Benz (Service A e B) com peças genuínas. Veja a <a href="/oficina-mercedes-benz/revisao/">revisão Mercedes</a>.'),
+            ("Óleo do câmbio no prazo.", 'O câmbio de dupla embreagem depende do óleo certo. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+            ("Bateria em dia.", "Teste a bateria na revisão. Bateria fraca é a causa de muitos avisos falsos."),
+            ("Cuidado no trânsito.", "Na subida, segure o carro no freio, e não no acelerador. Isso poupa as embreagens."),
+            ("Leitura das centrais.", "Uma leitura com scanner mostra falhas antes de virarem defeito."),
+        ]},
+        {"h2": "Vai comprar um Classe A ou GLA seminovo?", "p": [
+            "Peça o histórico de revisões, teste o câmbio em manobras e no trânsito e faça uma avaliação antes de fechar "
+            "negócio. A leitura das centrais mostra falhas que não aparecem no test drive.",
+            'A Veloce faz a <a href="/inspecao-pre-compra/">inspeção pré-compra</a> de carros importados, com relatório técnico.',
+        ]},
+        {"h2": "O seu Mercedes na Veloce", "p": [
+            "Na Veloce o seu Classe A ou GLA passa por leitura completa das centrais, revisão pelo plano da Mercedes-Benz com "
+            "peças genuínas e relatório técnico de tudo o que foi feito.",
+            'Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz da Veloce</a> e o guia do <a href="/blog/mercedes-c180-problemas-comuns/">C180</a>.',
+        ]},
+        leia(L_C180, L_DCT, L_INSP),
+    ],
+    [("O Mercedes A200 é um carro confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no câmbio de dupla embreagem no trânsito, na eletrônica e na bateria."),
+     ("Qual o problema mais comum do GLA 200?", "Os mais citados são trancos e hesitação do câmbio em baixa velocidade e avisos eletrônicos ligados à bateria ou ao software."),
+     ("O GLA e o Classe A têm os mesmos problemas?", "Sim, em grande parte. Os dois usam a mesma base mecânica, inclusive o motor e o câmbio."),
+     ("Precisa trocar o óleo do câmbio 7G-DCT?", 'Sim, no prazo do plano da Mercedes-Benz. É a principal manutenção desse câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("A Veloce atende Classe A e GLA?", 'Sim. Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz</a>.')],
+    "Tem um Classe A ou GLA?", "/oficina-mercedes-benz/", "Ver a oficina Mercedes",
+    "Olá, li o artigo sobre Classe A e GLA e quero avaliar o meu Mercedes. Modelo/ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-12-02"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "O seu Classe A ou GLA está dando algum desses sinais?", "texto": "Mande o modelo, o ano e o que está acontecendo. Um especialista Mercedes responde pelo WhatsApp.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre Classe A e GLA e quero avaliar o meu Mercedes. Modelo/ano/km e o que está acontecendo: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Oficina Mercedes-Benz na Zona Norte de SP", "Revisão pelo plano da Mercedes, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-mercedes-benz/", "Ver a oficina Mercedes")
+
+ARTIGOS.append(art(
+    "bmw-x3-problemas-comuns", "BMW X3: Problemas Mais Comuns e Como Evitar",
+    "BMW X3 dá problema? Veja os pontos de atenção mais comuns do X3 atual, os sinais de alerta e a manutenção que evita cada um.",
+    "BMW X3: problemas mais comuns e como evitar",
+    "O BMW X3 é um dos SUVs médios premium mais desejados do Brasil. Como todo carro, ele tem pontos que pedem atenção. "
+    "Neste guia você vê os mais comuns no X3 atual, os sinais de alerta e como evitar cada um.",
+    "Blog · BMW", 6, FOTO_OFICINA,
+    [
+        {"h2": "O BMW X3 dá muito problema?", "p": [
+            "Não. O X3 é um carro robusto e recente. Os pontos de atenção mais citados são vazamentos de óleo, peças do "
+            "arrefecimento e a eletrônica, e quase sempre aparecem quando a revisão atrasa.",
+            "Conhecer esses pontos ajuda a cuidar do seu X3 e também a avaliar um X3 seminovo antes da compra.",
+        ]},
+        {"h2": "As gerações recentes do X3", "table": [
+            ["Geração", "Período", "O que saber"],
+            ["G01", "2018 a 2024", "Motor 2.0 turbo (xDrive20i e 30i) ou 3.0 de seis cilindros (M40i), câmbio automático de 8 marchas e tração integral xDrive"],
+            ["G45", "Desde 2025", "Nova geração, com muita eletrônica e versões híbridas"],
+        ], "p_depois": ["O motor muda conforme a versão. Na avaliação confirmamos o do seu X3. Para as versões híbridas (como o 30e), fale com a equipe antes de agendar."]},
+        {"h2": "Os problemas mais comuns do X3", "cards": [
+            ("Vazamentos de óleo", "A junta da tampa de válvulas e o suporte do filtro de óleo ressecam com o calor. Cheiro de queimado e manchas no chão são os sinais."),
+            ("Arrefecimento", "Mangueiras, conexões e reservatório de plástico sofrem com o calor do anda e para. Nível de água baixando e aviso de temperatura são os alertas."),
+            ("Tração xDrive", "A caixa de transferência do xDrive tem fluido e componentes próprios. Ruídos ou trancos em manobras pedem avaliação."),
+            ("Câmbio com trocas duras", 'Trocas duras costumam aparecer com o óleo do câmbio velho. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+            ("Eletrônica e bateria", "O X3 tem dezenas de módulos. Bateria fraca gera avisos em vários sistemas ao mesmo tempo."),
+            ("Suspensão e freios", "Por ser pesado, o X3 cansa buchas, bieletas e freios mais rápido nas ruas de São Paulo."),
+        ]},
+        {"h2": "Sinais de alerta no seu X3", "check": [
+            "Manchas de óleo onde o carro fica parado ou cheiro de queimado",
+            "Nível de água baixando ou aviso de temperatura",
+            "Ruído ou tranco em manobras com o volante virado",
+            "Trocas de marcha duras ou demoradas",
+            "Vários avisos no painel ao mesmo tempo",
+            "Ruído seco na suspensão ou chiado nos freios",
+        ]},
+        {"h2": "Como evitar os problemas", "steps": [
+            ("Revisão pelo CBS.", 'Siga o plano da BMW com peças genuínas. Veja a <a href="/oficina-bmw/revisao/">revisão BMW</a>.'),
+            ("Óleo do câmbio e da transferência.", "Mesmo fora do CBS, esses fluidos envelhecem. Avaliamos pelo uso e pela quilometragem."),
+            ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque as peças de plástico ressecadas antes de quebrarem."),
+            ("Leitura das centrais.", "Uma leitura com scanner na revisão mostra falhas antes de virarem defeito."),
+            ("Pneus iguais nas 4 rodas.", "No xDrive, pneus com desgaste ou medida diferentes forçam a caixa de transferência."),
+        ]},
+        {"h2": "Vai comprar um X3 seminovo?", "p": [
+            "Peça o histórico de revisões, confira os pneus e faça uma avaliação antes de fechar negócio. A leitura das "
+            "centrais mostra falhas que não aparecem no test drive.",
+            'A Veloce faz a <a href="/inspecao-pre-compra/">inspeção pré-compra</a> de carros importados, com relatório técnico.',
+        ]},
+        {"h2": "O seu X3 na Veloce", "p": [
+            "Na Veloce o seu X3 passa por leitura completa das centrais, revisão pelo plano da BMW com peças genuínas e "
+            "relatório técnico de tudo o que foi feito.",
+            'Veja a <a href="/oficina-bmw/">oficina BMW da Veloce</a> e o guia do <a href="/blog/bmw-x1-problemas-comuns/">BMW X1</a>.',
+        ]},
+        leia(L_X1, L_QUANDO, L_INSP),
+    ],
+    [("O BMW X3 é um carro confiável?", "É, com a revisão no prazo. Os pontos mais citados são vazamentos de óleo, arrefecimento e eletrônica."),
+     ("Qual o problema mais comum do BMW X3?", "Entre os mais citados estão os vazamentos de óleo pela junta da tampa de válvulas e pelo filtro, e peças do arrefecimento."),
+     ("Precisa trocar o óleo da caixa de transferência do X3?", "Ele não costuma aparecer no CBS, mas envelhece. Avaliamos pelo uso e pela quilometragem."),
+     ("O X3 híbrido tem os mesmos problemas?", "A parte a combustão pede cuidados parecidos. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende BMW X3?", 'Sim. Veja a <a href="/oficina-bmw/">oficina BMW</a> e a <a href="/oficina-bmw/revisao/">revisão BMW</a>.')],
+    "Tem um BMW X3?", "/oficina-bmw/", "Ver a oficina BMW",
+    "Olá, li o artigo sobre problemas do BMW X3 e quero avaliar o meu. Ano/km: "))
+ARTIGOS[-1]["publicado"] = "2026-12-02"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "O seu X3 está dando algum desses sinais?", "texto": "Mande o ano, a quilometragem e o que está acontecendo. Um especialista BMW responde pelo WhatsApp.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre problemas do BMW X3 e quero avaliar o meu. Ano/km e o que está acontecendo: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Oficina BMW na Zona Norte de SP", "Revisão pelo plano da BMW, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-bmw/", "Ver a oficina BMW")
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "BMW, Mercedes e Volvo":
+        _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_GLA, L_X3)]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

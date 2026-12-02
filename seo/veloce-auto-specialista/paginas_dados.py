@@ -604,3 +604,24 @@ _rm["faq"] = [("O que é remap automotivo?", 'É a reprogramação da central do
     ("Vocês instalam downpipe?", "Sim, como parte do stage 2 e sempre com o remap feito para ele. Para rodar na rua, só com catalisador esportivo."),
     ("Vocês fazem pop and bang?", 'Sim, junto com o remap e com intensidade combinada com você. Veja <a href="/blog/pop-and-bang/">como funciona</a>.'),
 ]
+
+# ------------------------------------------------------------------ REFORÇO MERCEDES-BENZ (02/12/2026)
+# A /oficina-mercedes-benz/ recebe as visitas do guia do C180. Linha atual com links para os guias, câmbio e mais FAQs.
+_mb = next(p for p in PAGINAS if p["slug"] == "oficina-mercedes-benz")
+_i = next(i for i, s in enumerate(_mb["secoes"]) if s["h2"].startswith("Serviços para"))
+_mb["secoes"].insert(_i, {"h2": "A linha Mercedes-Benz atual", "cards": [
+    ("Classe A, CLA e GLA", 'A200, CLA 200 e GLA 200 com motor 1.3 turbo e câmbio de dupla embreagem 7G-DCT. Veja o <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">guia do Classe A e GLA</a>.'),
+    ("Classe C", 'C180 e C200 da geração 2015–2021 e a linha atual C200 e C300. Veja o <a href="/blog/mercedes-c180-problemas-comuns/">guia do C180</a>.'),
+    ("GLC e GLC Coupé", "O SUV médio da Mercedes, na geração atual com motores turbo eletrificados. Revisão pelo plano da montadora e leitura de todas as centrais."),
+    ("GLE e Classe E", "Mais conforto, suspensão a ar em várias versões e muita eletrônica. Diagnóstico completo e peças genuínas."),
+    ("AMG", "A 35, GLA 35, C 43 e as demais AMG, com o cuidado que motor e câmbio de alto desempenho pedem."),
+    ("Híbridos e elétricos", "Para as versões com sistema elétrico (EQ), fale com a equipe pelo WhatsApp antes de agendar."),
+]})
+_sec = next(s for s in _mb["secoes"] if s["h2"].startswith("Problemas comuns"))
+_sec["chips"] = _sec.get("chips", []) + ['<a href="/blog/mercedes-classe-a-gla-problemas-comuns/">Guia: Classe A e GLA →</a>',
+                                         '<a href="/blog/cambio-dupla-embreagem/">Guia: câmbio de dupla embreagem →</a>']
+_mb["faq"] += [
+    ("Vocês fazem o Service A e o Service B da Mercedes?", 'Sim, seguindo o plano da Mercedes-Benz, com peças genuínas e reset do aviso no painel. Veja a <a href="/oficina-mercedes-benz/revisao/">revisão Mercedes</a>.'),
+    ("Vocês trocam o óleo do câmbio 7G-DCT do Classe A e do GLA?", 'Sim, com o óleo da especificação da Mercedes-Benz e leitura da central do câmbio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+    ("Vocês atendem Mercedes GLA e GLC?", 'Sim, das gerações atuais. Veja o <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">guia do Classe A e GLA</a>.'),
+]
