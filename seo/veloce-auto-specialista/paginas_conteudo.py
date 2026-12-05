@@ -2592,4 +2592,67 @@ for _s in BLOG_HUB["secoes"]:
         _s["h2"] = "Guias por modelo"
         _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_EVOQUE, L_GLC, L_XC90)]
 
+# ------------------------------------------------------------------ LUZ DA INJEÇÃO ACESA (preparado em 05/12/2026)
+# Ubersuggest BR: "luz da injeção acesa" 14.800/mês (SD 25). Leva à nova página /diagnostico-automotivo/.
+L_INJ = ("Luz da injeção acesa: o que pode ser?", "/blog/luz-da-injecao-acesa/", "As causas mais comuns, se dá para rodar e o que fazer.")
+ARTIGOS.append(art(
+    "luz-da-injecao-acesa", "Luz da Injeção Acesa: O que Pode Ser e o que Fazer",
+    "Luz da injeção acesa no painel? Veja as causas mais comuns, a diferença entre luz fixa e piscando, se dá para rodar e o que fazer.",
+    "Luz da injeção acesa: o que pode ser e o que fazer",
+    "A luz da injeção (ou luz do motor) acende quando a central do motor registra uma falha. Às vezes é algo simples, "
+    "às vezes é um aviso para parar. Veja o que pode ser, se dá para continuar rodando e o que fazer.",
+    "Blog · Diagnóstico", 5, FOTO_MOTOR,
+    [
+        {"h2": "O que significa a luz da injeção acesa", "p": [
+            "A <strong>luz da injeção</strong>, também chamada de luz do motor ou check engine, acende quando a central "
+            "do motor detecta algo fora do normal em sensores, ignição, combustível ou emissões. Ela não diz qual é o "
+            "problema: a falha fica registrada na central e só aparece com um scanner.",
+        ]},
+        {"h2": "Luz fixa ou piscando: a diferença", "table": [
+            ["Como a luz está", "O que costuma indicar", "O que fazer"],
+            ["Acesa fixa", "Falha registrada, sem risco imediato na maioria dos casos", "Rodar com cuidado e fazer o diagnóstico em breve"],
+            ["Piscando", "Falha de ignição: combustível queimando no escapamento", "Reduzir a velocidade e parar assim que possível: pode danificar o catalisador"],
+            ["Acesa com perda de força", "O carro entrou em modo de proteção", "Evitar rodar e fazer o diagnóstico logo"],
+        ]},
+        {"h2": "As causas mais comuns", "cards": [
+            ("Bobinas e velas", "A causa mais comum de luz piscando e motor tremendo. Comuns nos motores turbo de injeção direta."),
+            ("Sensores", "Sonda lambda, sensor de fluxo de ar, sensores de temperatura e de rotação. Um sensor com defeito muda toda a mistura."),
+            ("Tampa do tanque", "Tampa mal fechada ou com a borracha gasta gera falha no sistema de evaporação. É a causa mais simples."),
+            ("Vazamento de ar", "Mangueiras ou juntas da admissão com vazamento deixam o motor com a mistura errada."),
+            ("Catalisador", "Catalisador desgastado ou danificado por falhas de ignição antigas acende a luz."),
+            ("Combustível", "Combustível de má qualidade ou problema na bomba e nos bicos injetores."),
+        ]},
+        {"h2": "Dá para continuar rodando?", "check": [
+            "Luz fixa e o carro andando normal: dá para rodar com cuidado até o diagnóstico",
+            "Luz piscando: reduza a velocidade e pare assim que possível",
+            "Luz acesa com aviso de temperatura ou pressão de óleo: pare o carro",
+            "Perda de força ou motor tremendo: evite rodar",
+        ], "p_depois": ["Na dúvida, não arrisque: um problema simples pode virar um reparo caro se o carro continuar rodando com falha."]},
+        {"h2": "Apagar a luz não resolve", "p": [
+            "Apagar a luz com um scanner barato só esconde o aviso: a falha continua lá e a luz volta. O certo é ler a "
+            "falha, entender a causa e corrigir. Às vezes o código aponta um sensor, mas o defeito está em outro lugar, "
+            "como um vazamento ou um chicote.",
+            'É isso que o <a href="/diagnostico-automotivo/">diagnóstico automotivo</a> faz: leitura de todas as centrais, testes e relatório antes do orçamento.',
+        ]},
+        {"h2": "Luz da injeção em carros importados", "p": [
+            "Nos importados e premium, a central do motor conversa com muitas outras. Uma bateria fraca, por exemplo, "
+            "pode acender várias luzes ao mesmo tempo. Por isso a leitura precisa ser de todas as centrais, e não só da "
+            "do motor.",
+            'Veja os pontos de atenção do seu modelo nos guias do <a href="/blog/bmw-x1-problemas-comuns/">BMW X1</a>, do <a href="/blog/mercedes-c180-problemas-comuns/">Mercedes C180</a> e do <a href="/blog/audi-q3-problemas-comuns/">Audi Q3</a>.',
+        ]},
+        leia(("Diagnóstico automotivo", "/diagnostico-automotivo/", "Como encontramos a causa do defeito antes do orçamento."), L_ESTRAGA, L_INSP),
+    ],
+    [("A luz da injeção acesa é grave?", "Depende. Luz fixa geralmente pede diagnóstico em breve; luz piscando indica falha de ignição e pede parar o carro."),
+     ("Posso rodar com a luz da injeção acesa?", "Com luz fixa e o carro andando normal, dá para rodar com cuidado até o diagnóstico. Com luz piscando ou perda de força, não."),
+     ("Tampa do tanque mal fechada acende a luz da injeção?", "Pode acender. Feche bem a tampa e observe: se a luz não apagar depois de alguns dias, faça o diagnóstico."),
+     ("Apagar a luz com scanner resolve?", "Não. Só esconde o aviso: a falha continua e a luz volta. É preciso encontrar e corrigir a causa."),
+     ("Onde fazer diagnóstico da injeção em São Paulo?", 'Na Veloce, na Zona Norte, com leitura de todas as centrais e relatório. Veja o <a href="/diagnostico-automotivo/">diagnóstico automotivo</a>.')],
+    "Luz da injeção acesa no seu carro?", "/diagnostico-automotivo/", "Ver o diagnóstico automotivo",
+    "Olá, li o artigo sobre a luz da injeção e quero fazer um diagnóstico. Carro (modelo/ano): "))
+ARTIGOS[-1]["publicado"] = "2026-12-05"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "A luz da injeção acendeu no seu carro?", "texto": "Mande o modelo, o ano e como a luz está (fixa ou piscando). Um especialista responde pelo WhatsApp.",
+    "botao": "Falar com um especialista", "msg": "Olá, li o artigo sobre a luz da injeção. Meu carro (modelo/ano) e como a luz está: "}
+ARTIGOS[-1]["secoes"][0]["servico"] = ("Diagnóstico automotivo na Zona Norte de SP", "Leitura de todas as centrais, testes e relatório antes do orçamento. Especialistas em importados.", "/diagnostico-automotivo/", "Ver o diagnóstico")
+BLOG_HUB["secoes"].insert(0, {"h2": "Diagnóstico", "cards": [(L_INJ[0], f'{L_INJ[2]} <a href="{L_INJ[1]}">Ler o artigo</a>.')]})
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

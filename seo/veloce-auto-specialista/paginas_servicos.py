@@ -548,3 +548,76 @@ SERVICOS.append({
     "cta_h2": "Agende a troca de óleo do câmbio",
     "cta_p": "Mande o modelo, o ano e a quilometragem. Um especialista responde pelo WhatsApp com o orçamento.",
 })
+
+# ------------------------------------------------------------------ DIAGNÓSTICO AUTOMOTIVO (preparado em 05/12/2026)
+# Planilha de clientes de novembro: diagnóstico foi o serviço mais fechado (15 de 53). "diagnóstico automotivo" 390/mês
+# (SD 11). Sem preço. Câmbio: só leitura da central (sem ajuste/adaptação pelo scanner, sem conserto de câmbio).
+SERVICOS.append({
+    "slug": "diagnostico-automotivo",
+    "title": "Diagnóstico Automotivo de Importados em SP | Veloce",
+    "description": "Diagnóstico automotivo de carros importados em São Paulo: leitura de todas as centrais, injeção, eletrônica e luz no painel. Relatório antes do orçamento.",
+    "h1": "Diagnóstico automotivo de importados em São Paulo",
+    "lead": "Luz de injeção acesa, aviso no painel ou um defeito que ninguém encontra? Na Veloce, na Zona Norte de São "
+            "Paulo, o diagnóstico começa pela leitura de todas as centrais do carro e termina com um relatório: você "
+            "sabe a causa antes de aprovar qualquer serviço.",
+    "botao": "Agendar diagnóstico no WhatsApp",
+    "whatsapp_msg": "Olá, quero agendar um diagnóstico. Carro (modelo/ano) e o que está acontecendo: ",
+    "breadcrumb": "Diagnóstico automotivo",
+    "servico": "Diagnóstico automotivo",
+    "servico_tipo": "Diagnóstico eletrônico e mecânico de carros importados e premium",
+    "secoes": [
+        {"h2": "Por que o diagnóstico vem antes de tudo", "p": [
+            "Os carros premium têm dezenas de centrais eletrônicas conversando entre si. Um mesmo sintoma, como uma "
+            "luz no painel ou um motor falhando, pode ter várias causas. Trocar peça no chute sai caro e muitas vezes "
+            "não resolve.",
+            "O diagnóstico separa o sintoma da causa: lê as falhas registradas, confere os sensores em funcionamento e "
+            "testa o carro rodando. Só depois disso vem o orçamento, peça por peça.",
+        ]},
+        {"h2": "O que o diagnóstico da Veloce verifica", "cards": [
+            ("Injeção eletrônica", 'Luz de injeção, falhas de ignição, perda de força e consumo alto. Veja <a href="/blog/luz-da-injecao-acesa/">o que pode ser a luz da injeção</a>.'),
+            ("Todas as centrais", "Motor, câmbio, freios, airbag, conforto, assistências e multimídia, com o histórico de falhas de cada uma."),
+            ("Elétrica e bateria", "Bateria, alternador e consumo com o carro desligado. Bateria fraca gera avisos em vários sistemas ao mesmo tempo."),
+            ("Arrefecimento", "Temperatura, vazamentos, termostato e bomba d'água, antes que o motor sofra."),
+            ("Freios e suspensão", "Avisos de freio, sensores, suspensão a ar e ruídos."),
+            ("Ar-condicionado e conforto", "Climatização, vidros, travas e módulos de conforto."),
+        ]},
+        {"h2": "Sinais de que o seu carro precisa de diagnóstico", "check": [
+            "Luz da injeção ou do motor acesa no painel",
+            "Vários avisos aparecendo ao mesmo tempo",
+            "Motor falhando, tremendo ou perdendo força",
+            "Consumo de combustível maior que o normal",
+            "Carro que já passou por outra oficina e o defeito voltou",
+            "Antes de comprar um importado usado",
+        ]},
+        {"h2": "Como funciona o diagnóstico", "steps": [
+            ("Conversa sobre o problema.", "Quando acontece, desde quando e o que já foi feito no carro."),
+            ("Leitura completa das centrais.", "Scanner profissional com acesso às centrais do seu modelo e ao histórico de falhas."),
+            ("Testes e conferência.", "Sensores em funcionamento, medições e teste de rodagem quando necessário."),
+            ("Relatório e orçamento.", "Você recebe a causa encontrada e o orçamento detalhado antes de aprovar qualquer serviço."),
+        ]},
+        {"h2": "Diagnóstico por marca", "p": ["Cada marca tem as suas centrais e os seus pontos conhecidos. Veja a página da sua:"],
+         "chips": list(MARCAS_LINKS)},
+        {"h2": "Quanto custa o diagnóstico automotivo", "p": [
+            "Depende do carro e do tipo de problema: uma leitura de falhas é rápida, um defeito intermitente pede mais "
+            "testes. Mande o modelo, o ano e o que está acontecendo pelo WhatsApp que explicamos como vai ser o diagnóstico "
+            "do seu carro antes de você trazer.",
+        ]},
+        {"h2": "Serviços relacionados", "cards": [
+            ("Revisão e manutenção", 'Depois do diagnóstico, o plano de manutenção certo para o seu carro. <a href="/manutencao-preventiva/">Ver revisão de importados</a>.'),
+            ("Inspeção pré-compra", 'O diagnóstico completo antes de comprar um importado usado. <a href="/inspecao-pre-compra/">Ver inspeção pré-compra</a>.'),
+            ("Troca de óleo do câmbio", 'Quando a leitura do câmbio pede a troca do óleo. <a href="/troca-de-oleo-cambio-automatico/">Ver troca de óleo do câmbio</a>.'),
+        ]},
+        ATENDIMENTO,
+    ],
+    "faq_h2": "Perguntas frequentes sobre diagnóstico automotivo",
+    "faq": [
+        ("O que é diagnóstico automotivo?", "É a investigação da causa de um defeito: leitura das centrais eletrônicas, testes dos sensores e do carro rodando, antes de qualquer troca de peça."),
+        ("O scanner resolve o problema sozinho?", "Não. O scanner mostra as falhas registradas, mas é a interpretação técnica e os testes que encontram a causa real."),
+        ("A luz da injeção acesa é grave?", 'Depende. Luz fixa pede diagnóstico em breve; luz piscando indica falha de ignição e pede parar o carro. Veja <a href="/blog/luz-da-injecao-acesa/">o que pode ser</a>.'),
+        ("Vocês fazem diagnóstico de todas as marcas?", "O foco é em importados e premium: BMW, Mercedes-Benz, Audi, Porsche, Volvo, Land Rover, MINI e outras. Mande o modelo pelo WhatsApp."),
+        ("Quanto tempo leva o diagnóstico?", "Depende do problema. Uma leitura de falhas é rápida; defeitos intermitentes podem pedir mais testes. Combinamos o prazo antes."),
+        ("Onde fica a oficina?", "Na Av. Casa Verde, 3010, na Zona Norte de São Paulo, perto da Marginal Tietê e de Santana."),
+    ],
+    "cta_h2": "Agende o diagnóstico do seu carro",
+    "cta_p": "Mande o modelo, o ano e o que está acontecendo. Um especialista responde pelo WhatsApp.",
+})

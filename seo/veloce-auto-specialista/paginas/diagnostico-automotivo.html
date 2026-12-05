@@ -1,0 +1,407 @@
+<!--
+  PÁGINA: /diagnostico-automotivo/  —  Veloce Auto Specialista (gerada por gerar_paginas.py; edite paginas_dados.py)
+  Title SEO: Diagnóstico Automotivo de Importados em SP | Veloce
+  Meta description: Diagnóstico automotivo de carros importados em São Paulo: leitura de todas as centrais, injeção, eletrônica e luz no painel. Relatório antes do orçamento.
+-->
+<style>
+/* Paleta e fontes do kit Elementor do site: laranja #D16527, escuros #121212/#161616/#242424, cinzas #EDEDED/#C6C6C6 */
+.vlc{--acc:#D16527;--bg1:#121212;--bg2:#161616;--card:#242424;--line:#333;--txt:#C6C6C6;--head:#FFFFFF;
+  font-family:"Mulish",sans-serif;color:var(--txt);line-height:1.65;font-size:17px;background:var(--bg1)}
+.vlc *{box-sizing:border-box}
+.vlc section{padding:64px 20px;background:var(--bg1)}
+.vlc section.alt-bg{background:var(--bg2)}
+.vlc .wrap{max-width:1140px;margin:0 auto}
+.vlc h1,.vlc h2,.vlc h3{font-family:"Chakra Petch",sans-serif!important;color:var(--head)!important;margin:0 0 14px!important}
+.vlc h1{font-size:clamp(30px,4.4vw,48px)!important;line-height:1.12!important}
+.vlc h2{font-size:clamp(24px,3vw,34px)!important;line-height:1.2!important}
+.vlc h3{font-size:19px!important;line-height:1.3!important;text-transform:none!important}
+.vlc h2:after{content:"";display:block;width:56px;height:3px;background:var(--acc);margin-top:12px}
+.vlc p,.vlc li,.vlc summary,.vlc td,.vlc th{color:var(--txt)!important}
+.vlc p{margin:0 0 14px}
+.vlc strong{color:var(--head)!important}
+.vlc a{color:var(--acc)!important}
+.vlc .hero{padding:88px 20px 80px;background:linear-gradient(180deg,#161616,#121212)}
+.vlc .hero p{font-size:19px;max-width:740px}
+.vlc .addr{font-size:15px;margin-top:18px}
+.vlc .btn{display:inline-block;background:var(--acc);color:#fff!important;font-family:"Chakra Petch",sans-serif;font-weight:700;
+  text-transform:uppercase;letter-spacing:.03em;padding:15px 26px;border-radius:4px;text-decoration:none;margin:10px 10px 0 0}
+.vlc .btn.alt{background:transparent;border:1px solid var(--acc)}
+.vlc .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.vlc .card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:6px;padding:24px}
+.vlc .card p{font-size:16px;margin:0}
+.vlc .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 16px;list-style:none}
+.vlc .grid+.chips{margin-top:24px}
+.vlc .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;margin:0}
+.vlc .chips li a{text-decoration:none}
+.vlc .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.vlc .steps li{counter-increment:s;position:relative;padding:4px 0 20px 54px;margin:0}
+.vlc .steps li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;
+  background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:"Chakra Petch",sans-serif}
+.vlc .check{list-style:none;padding:0;margin:0;columns:2 280px;column-gap:32px}
+.vlc .check li{position:relative;padding:0 0 10px 26px;break-inside:avoid;margin:0}
+.vlc .check li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
+.vlc table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:16px}
+.vlc th,.vlc td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+.vlc th{background:var(--card);color:var(--head)!important;font-family:"Chakra Petch",sans-serif}
+.vlc .tbl{overflow-x:auto}
+.vlc details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 20px;margin-bottom:12px}
+.vlc summary{font-weight:700;cursor:pointer;color:var(--head)!important}
+.vlc details p{margin:12px 0 0}
+.vlc .cta{background:var(--bg2)}
+.vlc .fotos{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:8px 0 16px}
+.vlc .fotos figure{margin:0}
+.vlc .fotos img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid var(--line);display:block}
+.vlc .fotos figcaption{font-size:14px;color:var(--txt);margin-top:8px}
+.vlc .map{width:100%;height:320px;border:0;border-radius:6px;margin-top:22px}
+.vlc .cta-meio{margin-top:28px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:20px 22px;display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.vlc .cta-meio div{flex:1 1 320px;min-width:0}
+.vlc .cta-meio strong{display:block;font-family:"Chakra Petch",sans-serif;color:var(--head)!important;font-size:19px;line-height:1.3;margin-bottom:4px}
+.vlc .cta-meio p{margin:0}
+.vlc .cta-meio .btn{margin:0;white-space:nowrap}
+@media (max-width:600px){.vlc section{padding:48px 16px}.vlc .btn{display:block;text-align:center;margin-right:0}}
+/* ---------- efeitos e interatividade ---------- */
+.vlc .hero{position:relative;overflow:hidden;isolation:isolate;min-height:560px;display:flex;align-items:center}
+.vlc .hero .wrap{position:relative;z-index:2;width:100%}
+.vlc .hero-bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center;
+  transform:scale(1.08);animation:vlcZoom 18s ease-out forwards}
+.vlc .hero:before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,rgba(18,18,18,.96) 0%,rgba(18,18,18,.82) 45%,rgba(18,18,18,.35) 100%),
+             linear-gradient(0deg,#121212 0%,rgba(18,18,18,0) 35%)}
+.vlc .hero h1,.vlc .hero p,.vlc .hero .btn{animation:vlcUp .8s cubic-bezier(.2,.7,.2,1) both}
+.vlc .hero p{animation-delay:.12s}.vlc .hero .btn{animation-delay:.24s}.vlc .hero .addr{animation-delay:.32s}
+.vlc .kicker{display:inline-block;font-family:"Chakra Petch",sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--acc)!important;border:1px solid rgba(209,101,39,.45);padding:6px 12px;border-radius:999px;margin-bottom:18px;
+  animation:vlcUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes vlcZoom{to{transform:scale(1)}}
+@keyframes vlcUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes vlcPulse{0%{box-shadow:0 0 0 0 rgba(209,101,39,.55)}70%{box-shadow:0 0 0 14px rgba(209,101,39,0)}100%{box-shadow:0 0 0 0 rgba(209,101,39,0)}}
+.vlc .btn{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,background .25s}
+.vlc .btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(209,101,39,.35)}
+.vlc .btn:after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.28),transparent);transition:left .6s}
+.vlc .btn:hover:after{left:130%}
+.vlc .hero .btn:not(.alt){animation:vlcUp .8s .24s cubic-bezier(.2,.7,.2,1) both,vlcPulse 2.4s 1.6s infinite}
+.vlc .btn.alt:hover{background:rgba(209,101,39,.12)}
+.vlc .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s;position:relative}
+.vlc .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(209,101,39,.35);border-color:rgba(209,101,39,.5)}
+.vlc .card:before{content:"";position:absolute;left:0;top:-3px;height:3px;width:0;background:#fff;transition:width .45s}
+.vlc .card:hover:before{width:100%;background:linear-gradient(90deg,var(--acc),#f0a46c)}
+.vlc .chips li,.vlc .models li{transition:background .25s,border-color .25s,transform .25s}
+.vlc .chips li:hover,.vlc .models li:hover{background:var(--acc);border-color:var(--acc);transform:translateY(-2px)}
+.vlc .chips li:hover a,.vlc .chips li:hover{color:#fff!important}
+.vlc .fotos figure{overflow:hidden;border-radius:6px}
+.vlc .fotos img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.vlc .fotos figure:hover img{transform:scale(1.05)}
+.vlc tbody tr{transition:background .2s}.vlc tbody tr:hover{background:rgba(209,101,39,.08)}
+.vlc details{transition:border-color .3s,background .3s}
+.vlc details[open]{border-color:rgba(209,101,39,.55);background:#272727}
+.vlc summary{list-style:none;position:relative;padding-right:34px}
+.vlc summary::-webkit-details-marker{display:none}
+.vlc summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;
+  border:1px solid var(--acc);color:var(--acc);display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;transition:transform .3s,background .3s,color .3s}
+.vlc details[open] summary:after{transform:translateY(-50%) rotate(45deg);background:var(--acc);color:#fff}
+.vlc details p{animation:vlcUp .35s ease both}
+.vlc .steps li:before{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.vlc h2:after{transition:width .7s cubic-bezier(.2,.7,.2,1)}
+/* aparecer ao rolar: só quando o script está ativo (sem script, tudo visível) */
+.vlc.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.vlc.js .rv.on{opacity:1;transform:none}
+.vlc.js h2.rv:after{width:0}.vlc.js h2.rv.on:after{width:56px}
+.vlc.js .steps li.rv:before{transform:scale(0)}.vlc.js .steps li.rv.on:before{transform:scale(1)}
+@media (max-width:600px){.vlc .hero{min-height:0}.vlc .hero:before{background:linear-gradient(0deg,rgba(18,18,18,.97) 30%,rgba(18,18,18,.75) 100%)}}
+@media (prefers-reduced-motion:reduce){.vlc *,.vlc *:before,.vlc *:after{animation:none!important;transition:none!important}
+  .vlc.js .rv{opacity:1;transform:none}.vlc .hero-bg{transform:none}}
+</style>
+
+<div class="vlc">
+
+<section class="hero">
+  <img class="hero-bg" src="https://veloceautospecialista.com.br/wp-content/uploads/2026/10/oficina-veloce-carros-premium-zona-norte-sp.webp" alt="Oficina Veloce com Porsche Cayenne e carros premium nos elevadores, na Zona Norte de São Paulo" width="1448" height="1086" fetchpriority="high" decoding="async">
+  <div class="wrap">
+    <span class="kicker">Especialistas em carros premium · Zona Norte SP</span>
+    <h1>Diagnóstico automotivo de importados em São Paulo</h1>
+    <p>Luz de injeção acesa, aviso no painel ou um defeito que ninguém encontra? Na Veloce, na Zona Norte de São Paulo, o diagnóstico começa pela leitura de todas as centrais do carro e termina com um relatório: você sabe a causa antes de aprovar qualquer serviço.</p>
+    <a class="btn" href="https://wa.me/5511995552969?text=Ol%C3%A1%2C%20quero%20agendar%20um%20diagn%C3%B3stico.%20Carro%20%28modelo/ano%29%20e%20o%20que%20est%C3%A1%20acontecendo%3A%20" rel="nofollow">Agendar diagnóstico no WhatsApp</a>
+    <a class="btn alt" href="#como-chegar">Como chegar</a>
+    <p class="addr">📍 Av. Casa Verde, 3010 – Casa Verde, Zona Norte de São Paulo</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Por que o diagnóstico vem antes de tudo</h2>
+    <p>Os carros premium têm dezenas de centrais eletrônicas conversando entre si. Um mesmo sintoma, como uma luz no painel ou um motor falhando, pode ter várias causas. Trocar peça no chute sai caro e muitas vezes não resolve.</p>
+    <p>O diagnóstico separa o sintoma da causa: lê as falhas registradas, confere os sensores em funcionamento e testa o carro rodando. Só depois disso vem o orçamento, peça por peça.</p>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <h2>O que o diagnóstico da Veloce verifica</h2>
+    <div class="grid">
+      <div class="card"><h3>Injeção eletrônica</h3>
+        <p>Luz de injeção, falhas de ignição, perda de força e consumo alto. Veja <a href="/blog/luz-da-injecao-acesa/">o que pode ser a luz da injeção</a>.</p></div>
+      <div class="card"><h3>Todas as centrais</h3>
+        <p>Motor, câmbio, freios, airbag, conforto, assistências e multimídia, com o histórico de falhas de cada uma.</p></div>
+      <div class="card"><h3>Elétrica e bateria</h3>
+        <p>Bateria, alternador e consumo com o carro desligado. Bateria fraca gera avisos em vários sistemas ao mesmo tempo.</p></div>
+      <div class="card"><h3>Arrefecimento</h3>
+        <p>Temperatura, vazamentos, termostato e bomba d'água, antes que o motor sofra.</p></div>
+      <div class="card"><h3>Freios e suspensão</h3>
+        <p>Avisos de freio, sensores, suspensão a ar e ruídos.</p></div>
+      <div class="card"><h3>Ar-condicionado e conforto</h3>
+        <p>Climatização, vidros, travas e módulos de conforto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sinais de que o seu carro precisa de diagnóstico</h2>
+    <ul class="check"><li>Luz da injeção ou do motor acesa no painel</li><li>Vários avisos aparecendo ao mesmo tempo</li><li>Motor falhando, tremendo ou perdendo força</li><li>Consumo de combustível maior que o normal</li><li>Carro que já passou por outra oficina e o defeito voltou</li><li>Antes de comprar um importado usado</li></ul>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <h2>Como funciona o diagnóstico</h2>
+    <ol class="steps">
+      <li><strong>Conversa sobre o problema.</strong> Quando acontece, desde quando e o que já foi feito no carro.</li>
+      <li><strong>Leitura completa das centrais.</strong> Scanner profissional com acesso às centrais do seu modelo e ao histórico de falhas.</li>
+      <li><strong>Testes e conferência.</strong> Sensores em funcionamento, medições e teste de rodagem quando necessário.</li>
+      <li><strong>Relatório e orçamento.</strong> Você recebe a causa encontrada e o orçamento detalhado antes de aprovar qualquer serviço.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Diagnóstico por marca</h2>
+    <p>Cada marca tem as suas centrais e os seus pontos conhecidos. Veja a página da sua:</p>
+    <ul class="chips"><li><a href="/oficina-bmw/">BMW</a></li><li><a href="/oficina-mini/">MINI</a></li><li><a href="/oficina-audi/">Audi</a></li><li><a href="/oficina-mercedes-benz/">Mercedes-Benz</a></li><li><a href="/oficina-porsche/">Porsche</a></li><li><a href="/oficina-land-rover/">Land Rover</a></li><li><a href="/oficina-jaguar/">Jaguar</a></li><li><a href="/oficina-volvo/">Volvo</a></li><li><a href="/oficina-lamborghini/">Lamborghini</a></li></ul>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <h2>Quanto custa o diagnóstico automotivo</h2>
+    <p>Depende do carro e do tipo de problema: uma leitura de falhas é rápida, um defeito intermitente pede mais testes. Mande o modelo, o ano e o que está acontecendo pelo WhatsApp que explicamos como vai ser o diagnóstico do seu carro antes de você trazer.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Serviços relacionados</h2>
+    <div class="grid">
+      <div class="card"><h3>Revisão e manutenção</h3>
+        <p>Depois do diagnóstico, o plano de manutenção certo para o seu carro. <a href="/manutencao-preventiva/">Ver revisão de importados</a>.</p></div>
+      <div class="card"><h3>Inspeção pré-compra</h3>
+        <p>O diagnóstico completo antes de comprar um importado usado. <a href="/inspecao-pre-compra/">Ver inspeção pré-compra</a>.</p></div>
+      <div class="card"><h3>Troca de óleo do câmbio</h3>
+        <p>Quando a leitura do câmbio pede a troca do óleo. <a href="/troca-de-oleo-cambio-automatico/">Ver troca de óleo do câmbio</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <h2>Como funciona o atendimento</h2>
+    <ol class="steps">
+      <li><strong>Contato pelo WhatsApp.</strong> Você manda o modelo, o ano e o que precisa.</li>
+      <li><strong>Avaliação na oficina.</strong> Leitura completa das centrais eletrônicas e inspeção física do carro.</li>
+      <li><strong>Orçamento detalhado.</strong> Peça por peça, mão de obra separada. Você aprova item por item.</li>
+      <li><strong>Execução com peças genuínas.</strong> Se aparecer algo fora do orçamento, avisamos antes de fazer.</li>
+      <li><strong>Entrega com relatório técnico.</strong> O que foi feito, o que foi trocado e o que observar daqui em diante.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes sobre diagnóstico automotivo</h2>
+    <details><summary>O que é diagnóstico automotivo?</summary>
+      <p>É a investigação da causa de um defeito: leitura das centrais eletrônicas, testes dos sensores e do carro rodando, antes de qualquer troca de peça.</p></details>
+    <details><summary>O scanner resolve o problema sozinho?</summary>
+      <p>Não. O scanner mostra as falhas registradas, mas é a interpretação técnica e os testes que encontram a causa real.</p></details>
+    <details><summary>A luz da injeção acesa é grave?</summary>
+      <p>Depende. Luz fixa pede diagnóstico em breve; luz piscando indica falha de ignição e pede parar o carro. Veja <a href="/blog/luz-da-injecao-acesa/">o que pode ser</a>.</p></details>
+    <details><summary>Vocês fazem diagnóstico de todas as marcas?</summary>
+      <p>O foco é em importados e premium: BMW, Mercedes-Benz, Audi, Porsche, Volvo, Land Rover, MINI e outras. Mande o modelo pelo WhatsApp.</p></details>
+    <details><summary>Quanto tempo leva o diagnóstico?</summary>
+      <p>Depende do problema. Uma leitura de falhas é rápida; defeitos intermitentes podem pedir mais testes. Combinamos o prazo antes.</p></details>
+    <details><summary>Onde fica a oficina?</summary>
+      <p>Na Av. Casa Verde, 3010, na Zona Norte de São Paulo, perto da Marginal Tietê e de Santana.</p></details>
+  </div>
+</section>
+
+<section class="cta" id="como-chegar">
+  <div class="wrap">
+    <h2>Agende o diagnóstico do seu carro</h2>
+    <p>Mande o modelo, o ano e o que está acontecendo. Um especialista responde pelo WhatsApp.</p>
+    <a class="btn" href="https://wa.me/5511995552969?text=Ol%C3%A1%2C%20quero%20agendar%20um%20diagn%C3%B3stico.%20Carro%20%28modelo/ano%29%20e%20o%20que%20est%C3%A1%20acontecendo%3A%20" rel="nofollow">Chamar no WhatsApp</a>
+    <a class="btn alt" href="tel:+5511995552969">Ligar (11) 99555-2969</a>
+    <p class="addr">📍 Av. Casa Verde, 3010 – Casa Verde, São Paulo – SP, 02520-300<br>🕒 Seg–Sex 8h às 18h · Sáb 8h às 12h</p>
+    <iframe class="map" loading="lazy" title="Mapa da Veloce Auto Specialista"
+      src="https://www.google.com/maps?q=Av.+Casa+Verde,+3010+-+Casa+Verde,+S%C3%A3o+Paulo+-+SP,+02520-300&output=embed"></iframe>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function(){var r=document.querySelectorAll('.vlc');if(!r.length||!('IntersectionObserver' in window))return;
+r.forEach(function(root){root.classList.add('js');
+var els=root.querySelectorAll('section:not(.hero) h2, section:not(.hero) .wrap > p, .card, .chips, .check, .steps li, .tbl, details, .fotos figure, .map');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(el){var p=el.parentElement,i=Array.prototype.indexOf.call(p.children,el);
+el.classList.add('rv');el.style.transitionDelay=Math.min(i,6)*70+'ms';io.observe(el);});});})();
+</script>
+<!-- DADOS ESTRUTURADOS (o Google lê; o visitante não vê) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AutoRepair",
+      "@id": "https://veloceautospecialista.com.br/#organization",
+      "name": "Veloce Auto Specialista",
+      "url": "https://veloceautospecialista.com.br/",
+      "telephone": "+55-11-99555-2969",
+      "openingHours": [
+        "Mo-Fr 08:00-18:00",
+        "Sa 08:00-12:00"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Casa Verde, 3010",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "02520-300",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        "São Paulo",
+        "Zona Norte de São Paulo"
+      ],
+      "brand": [
+        {
+          "@type": "Brand",
+          "name": "BMW"
+        },
+        {
+          "@type": "Brand",
+          "name": "MINI"
+        },
+        {
+          "@type": "Brand",
+          "name": "Audi"
+        },
+        {
+          "@type": "Brand",
+          "name": "Mercedes-Benz"
+        },
+        {
+          "@type": "Brand",
+          "name": "Porsche"
+        },
+        {
+          "@type": "Brand",
+          "name": "Land Rover"
+        },
+        {
+          "@type": "Brand",
+          "name": "Jaguar"
+        },
+        {
+          "@type": "Brand",
+          "name": "Volvo"
+        },
+        {
+          "@type": "Brand",
+          "name": "Lamborghini"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Diagnóstico automotivo",
+      "serviceType": "Diagnóstico eletrônico e mecânico de carros importados e premium",
+      "provider": {
+        "@id": "https://veloceautospecialista.com.br/#organization"
+      },
+      "areaServed": "São Paulo",
+      "url": "https://veloceautospecialista.com.br/diagnostico-automotivo/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://veloceautospecialista.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Diagnóstico automotivo",
+          "item": "https://veloceautospecialista.com.br/diagnostico-automotivo/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é diagnóstico automotivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a investigação da causa de um defeito: leitura das centrais eletrônicas, testes dos sensores e do carro rodando, antes de qualquer troca de peça."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O scanner resolve o problema sozinho?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O scanner mostra as falhas registradas, mas é a interpretação técnica e os testes que encontram a causa real."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A luz da injeção acesa é grave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende. Luz fixa pede diagnóstico em breve; luz piscando indica falha de ignição e pede parar o carro. Veja o que pode ser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês fazem diagnóstico de todas as marcas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O foco é em importados e premium: BMW, Mercedes-Benz, Audi, Porsche, Volvo, Land Rover, MINI e outras. Mande o modelo pelo WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva o diagnóstico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do problema. Uma leitura de falhas é rápida; defeitos intermitentes podem pedir mais testes. Combinamos o prazo antes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica a oficina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Av. Casa Verde, 3010, na Zona Norte de São Paulo, perto da Marginal Tietê e de Santana."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
