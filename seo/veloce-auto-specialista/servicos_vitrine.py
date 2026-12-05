@@ -14,6 +14,7 @@ WHATSAPP = "5511995552969"
 MSG = "Olá, vim pela página de serviços e quero um orçamento. Carro (modelo/ano) e serviço: "
 
 SERVICOS = [
+    ("Diagnóstico automotivo", "Leitura de todas as centrais, testes e relatório: você sabe a causa antes de aprovar qualquer serviço.", "/diagnostico-automotivo/"),
     ("Remap de motor", "Reprogramação feita na própria oficina, com backup do software original e ganho medido no dinamômetro.", "/remap/"),
     ("Remap de câmbio", "Reprogramação da central do câmbio para trocas mais rápidas e para acompanhar um motor com mais torque.", "/remap/cambio/"),
     ("Dinamômetro", "Medição de potência e torque no nosso dinamômetro, com ou sem remap. Fazemos a medição avulsa.", "/dinamometro/"),
@@ -24,7 +25,7 @@ SERVICOS = [
 REVISOES = [("Revisão BMW", "/oficina-bmw/revisao/"), ("Revisão Land Rover", "/oficina-land-rover/revisao/"),
             ("Revisão Volvo", "/oficina-volvo/revisao/"), ("Revisão Audi", "/oficina-audi/revisao/"),
             ("Revisão Mercedes-Benz", "/oficina-mercedes-benz/revisao/")]
-ARTIGOS = [("O que é remap?", "/blog/o-que-e-remap/"), ("Stage 1 e stage 2", "/blog/remap-stage-1-e-stage-2/"),
+ARTIGOS = [("Luz da injeção acesa", "/blog/luz-da-injecao-acesa/"), ("O que é remap?", "/blog/o-que-e-remap/"), ("Stage 1 e stage 2", "/blog/remap-stage-1-e-stage-2/"),
            ("Quando trocar o óleo do câmbio", "/blog/quando-trocar-oleo-cambio-automatico/"),
            ("Câmbio dando tranco", "/blog/cambio-automatico-dando-tranco/"), ("Todos os artigos", "/blog/")]
 
@@ -61,6 +62,7 @@ CSS = """<style>
   transition:transform .25s,box-shadow .25s}
 .vsv .btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(209,101,39,.35)}
 @media (max-width:760px){.vsv{padding:52px 16px}.vsv .two{grid-template-columns:1fr;gap:28px}.vsv .btn{display:block;text-align:center;width:100%;white-space:normal}}
+@media (min-width:1000px){.vsv .g .c:first-child{grid-column:span 2;border-left:4px solid var(--acc)}.vsv .g .c:last-child{grid-column:span 2}}
 @media (prefers-reduced-motion:reduce){.vsv .c,.vsv .btn,.vsv .chips a{transition:none}}
 </style>"""
 
@@ -85,7 +87,7 @@ def html():
             '</div></section>')
 
 
-NOVOS_SCHEMA = [("Troca de óleo do câmbio automático", "/troca-de-oleo-cambio-automatico/"),
+NOVOS_SCHEMA = [("Diagnóstico automotivo", "/diagnostico-automotivo/"), ("Troca de óleo do câmbio automático", "/troca-de-oleo-cambio-automatico/"),
                 ("Revisão Volvo", "/oficina-volvo/revisao/"), ("Revisão Audi", "/oficina-audi/revisao/"),
                 ("Revisão Mercedes-Benz", "/oficina-mercedes-benz/revisao/")]
 
@@ -105,13 +107,15 @@ def publicar():
     pg = json.loads(req("GET", "wp/v2/pages/205?context=edit&_fields=meta"))
     els = json.loads(pg["meta"]["_elementor_data"])
     root = els[0]["elements"]
-    if any(c.get("id") == "vsv0001" for c in root):
-        sys.exit("A seção já existe")
+    existente = next((c for c in root if c.get("id") == "vsv0001"), None)
+    if existente:
+        existente["elements"][0]["settings"]["html"] = html()
     novo = {"id": "vsv0001", "elType": "container", "isInner": False,
             "settings": {"content_width": "full", "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": True}},
             "elements": [{"id": "vsv0002", "elType": "widget", "widgetType": "html", "isInner": False,
                           "settings": {"html": html()}, "elements": []}]}
-    root.insert(1, novo)
+    if not existente:
+        root.insert(1, novo)
     # dados estruturados: inclui os serviços novos no ItemList da CollectionPage
     for c in root:
         if c.get("widgetType") == "html" and "CollectionPage" in c["settings"].get("html", ""):
