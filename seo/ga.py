@@ -30,6 +30,12 @@ def _token():
     except ImportError:
         sys.exit("Falta a biblioteca: pip3 install google-auth requests")
     caminho = os.environ.get("GA_KEY_FILE") or os.environ.get("GSC_KEY_FILE")
+    if (not caminho or not os.path.exists(caminho)) and os.environ.get("GSC_KEY_JSON"):
+        # chave guardada como variável de ambiente (conteúdo do JSON), para sobreviver a reinícios do ambiente
+        import tempfile
+        fd, caminho = tempfile.mkstemp(suffix=".json")
+        with os.fdopen(fd, "w") as f:
+            f.write(os.environ["GSC_KEY_JSON"])
     if not caminho or not os.path.exists(caminho):
         sys.exit("Defina GA_KEY_FILE com o caminho do JSON da conta de serviço.")
     cred = service_account.Credentials.from_service_account_file(caminho, scopes=[ESCOPO])
