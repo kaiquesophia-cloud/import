@@ -1568,16 +1568,16 @@ _oq["faq"] += [
 # Search Console: milhares de impressões na posição ~8 e quase nenhum clique. Título começa pela busca real.
 _TITULOS_REMAP = {
  "remap-stage-1-e-stage-2": [
-  "Stage 1 e Stage 2: O que É no Carro e Qual a Diferença",
-  "Stage 1 é só software. Stage 2 pede peças como admissão e escapamento. Veja o ganho de cada um, os riscos e qual faz sentido no seu carro."
+  "Stage 2 e Stage 1 no Carro: O que É e Qual a Diferença",
+  "Stage 1 é só software; stage 2 soma peças como admissão e downpipe. Veja quanto cada um ganha de potência, os riscos e qual combina com seu carro."
  ],
  "o-que-e-remap": [
-  "Remap: O que É, Como Funciona e Quando Vale a Pena",
-  "Remap é a reprogramação da central do motor. Entenda em poucos minutos o que muda no carro, o ganho de potência, os riscos e quando vale a pena."
+  "O que É Remap no Carro? Como Funciona e se Vale a Pena",
+  "Remap é a reprogramação da central do motor para ganhar potência e torque. Veja o que muda no carro, quanto ganha, os riscos e quando vale a pena."
  ],
  "quanto-custa-um-remap": [
-  "Quanto Custa um Remap? O que Define o Preço (Stage 1 e 2)",
-  "O preço do remap muda com o motor, o stage e o câmbio. Veja o que entra no valor, por que remap barato sai caro e como pedir o orçamento."
+  "Quanto Custa um Remap no Carro? Stage 1 e Stage 2",
+  "O valor do remap depende do motor, do stage e do câmbio. Veja o que entra no preço, por que remap barato sai caro e como pedir orçamento pelo WhatsApp."
  ],
  "remap-estraga-o-motor": [
   "Remap Estraga o Motor? O que É Mito e o que É Risco Real",
@@ -1586,6 +1586,11 @@ _TITULOS_REMAP = {
  "remap-perde-garantia": [
   "Fazer Remap Perde a Garantia? O que a Montadora Pode Recusar",
   "Fazer remap pode afetar a garantia. Veja o que a montadora pode recusar, por que esconder a reprogramação não resolve e o melhor momento para fazer."
+ ],
+ # 08/12/2026: buscas reais são "problemas crônicos" e "manutenção"
+ "mercedes-c180-problemas-comuns": [
+  "Mercedes C180: Problemas Crônicos e Manutenção",
+  "Os problemas crônicos do Mercedes C180 e C200 que mais aparecem na oficina, os sinais de alerta e a manutenção que evita cada um."
  ]
 }
 for _a in ARTIGOS:

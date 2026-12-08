@@ -142,3 +142,12 @@ palavra-chave preenchidos no Rank Math. Publicadas em 06/10/2026.
 - 05/12/2026: publicados 699 (/diagnostico-automotivo/) e 700 (/blog/luz-da-injecao-acesa/), blog 554 atualizado; Rank Math e Bing. Sitemap ainda sem as duas (truque pendente com o dono).
 - 05/12/2026: servicos_vitrine.py com modo atualizar (troca o HTML da seção vsv0001), card "Diagnóstico automotivo" em destaque (2 colunas no computador), link "Luz da injeção acesa" em Dúvidas comuns e diagnóstico no schema. Backup: backup-elementor/205-antes-diagnostico.json. Publicado em 05/12/2026.
 - 05/12/2026 status de indexação (URL Inspection): indexadas — Classe A/GLA, Macan/Cayenne, Evoque/Velar, GLC, XC90, stage 3 (rastreadas 05/12), intercooler, C180, XC40, óleo de câmbio, troca de óleo, revisões, /remap/, /servicos/, /blog/. Rastreadas mas não indexadas — X3, downpipe. Detectadas mas não indexadas — Q5, pop and bang, PDK, dupla embreagem, XC60, Q3, S tronic, quando trocar, tranco, dinamômetro. Desconhecidas — X1, 320i, /diagnostico-automotivo/, luz da injeção (as duas últimas fora do sitemap).
+
+## 08/12/2026 — títulos e descrições no Google (CTR)
+Páginas com muita aparição e quase nenhum clique (Search Console, 10/11–07/12). Título passou a usar a busca real.
+- C180 (646): "Mercedes C180: Problemas Crônicos e Manutenção" — buscas "problemas crônicos" e "manutenção".
+- Stage 1 e 2 (558): começa por "Stage 2" — busca "stage 2" com 650 aparições.
+- O que é remap (555): "O que É Remap no Carro?".
+- Quanto custa um remap (557): "Quanto Custa um Remap no Carro? Stage 1 e Stage 2" (sem preço, regra do cliente).
+Aplicado via Rank Math (updateMeta) e enviado ao Bing. Medir clique/aparição dessas 4 a partir de ~22/12.
+Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
