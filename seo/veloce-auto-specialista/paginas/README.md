@@ -157,3 +157,8 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - 320i (634): título "BMW 320i e 330i: Problemas Crônicos e Manutenção", H1 e lead com 330i, seção "E o 330i?" (mesmo 2.0 turbo; 330e → fale com a equipe) + 2 FAQs.
 - Motivo: "mercedes c300" 27 mil/mês e "bmw 330i" 12 mil/mês (Ubersuggest BR). Publicado, Rank Math atualizado, Bing avisado.
 - Próximo (aprovado como ideia, não iniciado): guias novos Mini Cooper/Countryman, Audi A4/A5, Volvo S60, BMW X5, Mercedes GLE.
+
+## 12/12/2026 — guia MINI Cooper e Countryman (página 705)
+- /blog/mini-cooper-countryman-problemas-comuns/ — só gerações recentes (2014+); elétricos → fale com a equipe.
+- Links: atalho + FAQ na /oficina-mini/ (469) e card no /blog/ (554). Rank Math (título, descrição, foco, imagem) e Bing feitos.
+- Próximo da leva: Audi A4/A5, Volvo S60, BMW X5, Mercedes GLE.
