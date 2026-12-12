@@ -162,3 +162,8 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - /blog/mini-cooper-countryman-problemas-comuns/ — só gerações recentes (2014+); elétricos → fale com a equipe.
 - Links: atalho + FAQ na /oficina-mini/ (469) e card no /blog/ (554). Rank Math (título, descrição, foco, imagem) e Bing feitos.
 - Próximo da leva: Audi A4/A5, Volvo S60, BMW X5, Mercedes GLE.
+
+## 12/12/2026 — guia Audi A4 e A5 (página 708)
+- /blog/audi-a4-a5-problemas-comuns/ — B9 (2016–2024), A5 F5 (2017–2024), A5 novo (2025+, sistema elétrico → fale com a equipe), S4/S5.
+- /oficina-audi/ (466): atalho + FAQ; card "A4, A5 e A6" sem "consumo de óleo" (motor antigo). Card no /blog/. Rank Math e Bing feitos.
+- Faltam na leva: Volvo S60, BMW X5, Mercedes GLE.
