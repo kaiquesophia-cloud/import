@@ -1716,6 +1716,54 @@ for _s in next(x for x in ARTIGOS if x["slug"] == "audi-q3-problemas-comuns")["s
     if _s.get("h2", "").startswith("Como evitar"):
         _s["steps"][0] = ("Óleo certo, no prazo.", "Use o óleo com a especificação VW/Audi para o seu motor e não deixe a troca atrasar.")
 
+# ------------------------------------------------------------------ C200/C300 E 330i NOS GUIAS (12/12/2026)
+# Ubersuggest BR: "mercedes c300" 27 mil/mês, "bmw 330i" 12 mil/mês. Mesma família de motor dos guias que já ranqueiam:
+# amplia o guia em vez de criar página nova. Título do C180 fica como está (trocado em 08/12, ainda em medição).
+def _depois_da_tabela(a, sec):
+    # entra antes de "O seu … na Veloce": mantém a caixa de WhatsApp do meio logo depois dos sinais de alerta
+    i = next(n for n, x in enumerate(a["secoes"]) if x.get("h2", "").startswith("O seu") and "Veloce" in x["h2"])
+    a["secoes"].insert(i, sec)
+
+_c = next(x for x in ARTIGOS if x["slug"] == "mercedes-c180-problemas-comuns")
+_depois_da_tabela(_c, {"h2": "E o C200 e o C300?", "p": [
+    "Os cuidados são praticamente os mesmos. No Classe C W205, o <strong>C200</strong> e o <strong>C300</strong> usam o motor "
+    "2.0 turbo, da mesma família do 1.6 do C180. Por isso aparecem os mesmos pontos: óleo nos ímãs do comando variável, "
+    "vazamentos de óleo e peças do arrefecimento. No 2.0 ainda vale prestar atenção a um ruído metálico na partida a frio, "
+    "que pode vir do variador do comando e pede avaliação cedo.",
+    "No Classe C atual (W206), o C200 e o C300 têm sistema elétrico de 48 volts ajudando o motor. A parte a combustão pede os "
+    "mesmos cuidados deste guia. Para o sistema elétrico, fale com a equipe antes de agendar.",
+    "Quem faz remap no C300 precisa de um carro saudável antes: veja <a href=\"/remap/\">como fazemos o remap</a>, "
+    "com o ganho conferido no dinamômetro.",
+]})
+_c["faq"] += [
+    ("O Mercedes C200 tem os mesmos problemas do C180?", "Muito parecidos. O motor 2.0 do C200 é da mesma família do 1.6 do C180, então valem os mesmos cuidados com óleo, comando variável e arrefecimento."),
+    ("O Mercedes C300 dá muito problema?", "Não, desde que a manutenção esteja em dia. Os pontos de atenção são os mesmos do C200: vazamentos de óleo, comando variável e arrefecimento. No C300 atual, o sistema de 48 volts tem cuidados próprios."),
+]
+_c["description"] = ("Os problemas crônicos do Mercedes C180, C200 e C300 que mais aparecem na oficina, os sinais de alerta "
+                     "e a manutenção que evita cada um.")
+
+_b = next(x for x in ARTIGOS if x["slug"] == "bmw-320i-problemas-comuns")
+_b["title"] = "BMW 320i e 330i: Problemas Crônicos e Manutenção"
+_b["description"] = ("BMW 320i e 330i dão problema? Veja os problemas crônicos das gerações recentes, os sinais de alerta "
+                     "e a manutenção que evita cada um.")
+_b["h1"] = "BMW 320i e 330i: problemas mais comuns e como evitar"
+_b["breadcrumb"] = "BMW 320i e 330i: problemas mais comuns e como evitar"
+_b["lead"] = ("O BMW 320i é o sedã esportivo mais conhecido da marca no Brasil, e o 330i é a versão mais forte dele. Neste guia "
+              "você vê os problemas mais comuns dos dois nas gerações recentes, os sinais de alerta e como evitar cada um.")
+_depois_da_tabela(_b, {"h2": "E o 330i?", "p": [
+    "Nas gerações recentes, o <strong>330i</strong> usa o mesmo motor 2.0 turbo do 320i, com mais potência. Por isso os pontos "
+    "de atenção são os mesmos: vazamentos pela junta da tampa de válvulas e pelo suporte do filtro de óleo, peças plásticas "
+    "do arrefecimento e bobinas e velas.",
+    "Com mais força, o 330i exige um pouco mais do arrefecimento, dos freios e dos pneus. Respeitar a troca de óleo e de "
+    "velas no prazo faz ainda mais diferença. Na versão híbrida (330e), fale com a equipe antes de agendar.",
+    "Muitos donos de 330i fazem remap. Antes de qualquer ganho de potência, o carro precisa estar saudável: veja "
+    "<a href=\"/remap/\">como fazemos o remap</a>, com o ganho conferido no dinamômetro.",
+]})
+_b["faq"] += [
+    ("O BMW 330i tem os mesmos problemas do 320i?", "Sim, nas gerações recentes o motor 2.0 turbo é o mesmo, com mais potência. Valem os mesmos cuidados com vazamentos de óleo, arrefecimento e ignição."),
+    ("O BMW 330i dá muito problema?", "Não, se a manutenção estiver em dia. Por ser mais forte, ele pede atenção ao arrefecimento, aos freios e às trocas de óleo e velas no prazo."),
+]
+
 # ------------------------------------------------------------------ VOLVO XC40 (preparado em 24/11/2026)
 # Ubersuggest BR: "volvo xc40 problemas" 30–50/mês (SD 13). Modelo atual (desde 2018). Elétricos/híbridos: falar com a equipe.
 L_XC40 = ("Volvo XC40: problemas mais comuns", "/blog/volvo-xc40-problemas-comuns/", "Os pontos de atenção do XC40 e como evitar cada um.")
