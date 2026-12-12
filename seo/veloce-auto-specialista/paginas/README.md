@@ -151,3 +151,9 @@ Páginas com muita aparição e quase nenhum clique (Search Console, 10/11–07/
 - Quanto custa um remap (557): "Quanto Custa um Remap no Carro? Stage 1 e Stage 2" (sem preço, regra do cliente).
 Aplicado via Rank Math (updateMeta) e enviado ao Bing. Medir clique/aparição dessas 4 a partir de ~22/12.
 Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
+
+## 12/12/2026 — guias C180 e 320i ampliados
+- C180 (646): seção "E o C200 e o C300?" (W205 2.0 mesma família; W206 48 V → fale com a equipe) + 2 FAQs; descrição cita C180, C200 e C300. Título mantido (em medição desde 08/12).
+- 320i (634): título "BMW 320i e 330i: Problemas Crônicos e Manutenção", H1 e lead com 330i, seção "E o 330i?" (mesmo 2.0 turbo; 330e → fale com a equipe) + 2 FAQs.
+- Motivo: "mercedes c300" 27 mil/mês e "bmw 330i" 12 mil/mês (Ubersuggest BR). Publicado, Rank Math atualizado, Bing avisado.
+- Próximo (aprovado como ideia, não iniciado): guias novos Mini Cooper/Countryman, Audi A4/A5, Volvo S60, BMW X5, Mercedes GLE.
