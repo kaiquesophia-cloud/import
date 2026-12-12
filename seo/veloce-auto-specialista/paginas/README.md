@@ -167,3 +167,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - /blog/audi-a4-a5-problemas-comuns/ — B9 (2016–2024), A5 F5 (2017–2024), A5 novo (2025+, sistema elétrico → fale com a equipe), S4/S5.
 - /oficina-audi/ (466): atalho + FAQ; card "A4, A5 e A6" sem "consumo de óleo" (motor antigo). Card no /blog/. Rank Math e Bing feitos.
 - Faltam na leva: Volvo S60, BMW X5, Mercedes GLE.
+
+## 12/12/2026 — guias Volvo S60 (711), BMW X5 (712) e Mercedes GLE (713)
+- Só gerações atuais (2019+); híbridos e sistemas elétricos → fale com a equipe; sem diesel.
+- Links: /oficina-volvo/ (464) atalho + FAQ; /oficina-mercedes-benz/ (465) atalho + FAQ + card "GLE e Classe E";
+  /oficina-bmw/ (461, HTML feito à mão) atalho do X5 e "320i e 330i"; cards no /blog/. Rank Math e Bing feitos.
+- Leva fechada: MINI, A4/A5, S60, X5, GLE. Dono precisa refazer o truque do sitemap e pedir indexação das 5.
