@@ -638,6 +638,14 @@ _mb["faq"] += [
 _au = next(p for p in PAGINAS if p["slug"] == "oficina-audi")
 _ln = next(s for s in _au["secoes"] if s["h2"] == "A linha Audi atual")
 _ln["cards"] = [(t, d + (' Veja o <a href="/blog/audi-q5-problemas-comuns/">guia do Q5</a>.' if t.startswith("Q5") else "")) for t, d in _ln["cards"]]
+# Liga a /oficina-audi/ ao guia do A4 e A5 — 12/12/2026. Tira o "consumo de óleo" (problema do motor antigo) do card.
+_ln["cards"] = [(t, 'Sedãs, Avant e Sportback com S tronic ou tiptronic, conforme a versão. Atenção ao arrefecimento e ao câmbio. '
+                    'Veja o <a href="/blog/audi-a4-a5-problemas-comuns/">guia do A4 e A5</a>.') if t.startswith("A4, A5") else (t, d) for t, d in _ln["cards"]]
+_sec = next(s for s in _au["secoes"] if s["h2"].startswith("Problemas comuns"))
+_sec.setdefault("chips", []).append('<a href="/blog/audi-a4-a5-problemas-comuns/">Guia: problemas do A4 e A5 →</a>')
+_au["faq"].append(("Quais os problemas mais comuns do Audi A4 e do A5?",
+    'Nas gerações recentes, vazamentos na carcaça da bomba d\'água e do termostato, trancos no S tronic e buchas da suspensão dianteira. Veja o '
+    '<a href="/blog/audi-a4-a5-problemas-comuns/">guia do A4 e A5</a>.'))
 _pr = next(s for s in _au["secoes"] if s["h2"].startswith("Problemas comuns"))
 _pr["chips"] = _pr.get("chips", []) + ['<a href="/blog/audi-q3-problemas-comuns/">Guia: problemas do Q3 →</a>',
     '<a href="/blog/audi-q5-problemas-comuns/">Guia: problemas do Q5 →</a>', '<a href="/blog/cambio-s-tronic/">Guia: câmbio S tronic →</a>']

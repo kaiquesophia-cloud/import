@@ -2762,4 +2762,58 @@ for _s in BLOG_HUB["secoes"]:
     if _s["h2"] == "Guias por modelo":
         _s["cards"].append((L_MINI[0], f'{L_MINI[2]} <a href="{L_MINI[1]}">Ler o artigo</a>.'))
 
+# ------------------------------------------------------------------ AUDI A4 E A5 (preparado em 12/12/2026)
+# Ubersuggest BR: "audi a5" 49,5 mil/mês, "audi a4" 40,5 mil. O A5 novo (2025) substituiu o A4 sedã: um guia cobre os dois.
+# Só gerações recentes (regra do dono). Sistemas eletrificados: falar com a equipe.
+L_A4 = ("Audi A4 e A5: problemas mais comuns", "/blog/audi-a4-a5-problemas-comuns/", "Os pontos de atenção do A4 e do A5 recentes e como evitar cada um.")
+_guia("audi-a4-a5-problemas-comuns", "Audi A4 e A5: Problemas Crônicos e Manutenção",
+    "Audi A4 e A5 dão problema? Veja os problemas mais comuns das gerações recentes, os sinais de alerta e a manutenção que evita cada um.",
+    "Audi A4 e A5: problemas mais comuns e como evitar",
+    "O A4 e o A5 são os sedãs e Sportback médios da Audi, e o A5 novo passou a ocupar o lugar do A4. Neste guia você vê os "
+    "pontos de atenção das gerações recentes dos dois, os sinais de alerta e como evitar cada um.",
+    "Blog · Audi", FOTO_OFICINA,
+    ("As gerações recentes do A4 e do A5", [["Modelo", "Período", "O que saber"],
+        ["A4 sedã e Avant (5ª geração)", "2016 a 2024", "Motor 2.0 TFSI turbo e câmbio S tronic de 7 marchas; versões quattro"],
+        ["A5 Coupé, Sportback e Cabriolet", "2017 a 2024", "Mesma mecânica do A4, com carrocerias mais esportivas"],
+        ["A5 novo (sedã e Avant)", "Desde 2025", "Substituiu o A4. Motor 2.0 TFSI com sistema elétrico de apoio e muita eletrônica"],
+        ["S4 e S5", "Desde 2017", "Motor 3.0 V6 turbo e câmbio automático de 8 marchas. Pedem freios e arrefecimento à altura"]]),
+    "O motor e o câmbio mudam conforme o ano e a versão. Na avaliação confirmamos os do seu Audi. Para o sistema elétrico do A5 novo, fale com a equipe antes de agendar.",
+    [("Vazamento de água", "A carcaça plástica da bomba d'água e do termostato pode trincar com o calor. Cheiro adocicado e nível de água baixando são os sinais."),
+     ("Câmbio com trancos", 'No S tronic, solavancos em baixa velocidade e trocas hesitantes aparecem no trânsito pesado e com o óleo vencido. Veja o <a href="/blog/cambio-s-tronic/">guia do S tronic</a>.'),
+     ("Respiro do motor", "A válvula do respiro (separador de óleo) pode falhar. Assobio no motor, marcha lenta irregular e luz de injeção são sinais comuns."),
+     ("Falhas de ignição", 'Motor tremendo e luz de injeção acesa costumam ser bobinas ou velas. Veja <a href="/blog/luz-da-injecao-acesa/">o que a luz da injeção pode indicar</a>.'),
+     ("Suspensão dianteira", "Os braços da suspensão dianteira têm buchas que cansam nas ruas de São Paulo. Ruído seco em lombada e direção menos precisa são os avisos."),
+     _ELETRO],
+    ["Nível do reservatório de água baixando ou cheiro adocicado depois de rodar", "Trancos ao sair com o carro parado ou nas trocas da 1ª para a 2ª",
+     "Assobio no motor ou marcha lenta irregular", "Motor tremendo ou luz de injeção acesa",
+     "Ruído seco na suspensão dianteira ao passar em lombadas", "Vários avisos no painel ao mesmo tempo"],
+    [("Revisão no prazo.", 'Siga o plano da Audi com óleo na especificação VW/Audi e peças genuínas. Veja a <a href="/oficina-audi/revisao/">revisão Audi</a>.'),
+     ("Óleo do S tronic.", 'O S tronic tem troca de óleo com prazo próprio. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e trate qualquer vazamento cedo."),
+     ("Velas e bobinas.", "Respeite a troca de velas. No motor turbo, vela gasta força a bobina e causa falhas."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. Nas gerações recentes, o A4 e o A5 são carros bem construídos. Os pontos de atenção mais citados estão no "
+      "arrefecimento, no câmbio S tronic e na suspensão dianteira, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu Audi e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um A4 ou A5 seminovo?",
+     ["Peça o histórico de revisões, confira se o óleo do S tronic foi trocado, teste o câmbio no trânsito e faça uma avaliação "
+      "antes de fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Audi A4 e o A5 dão muito problema?"),
+    ("O seu A4 ou A5 na Veloce", ["Na Veloce o seu Audi passa por leitura completa das centrais, revisão pelo plano da Audi com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-audi/">oficina Audi da Veloce</a>. Muitos donos de A4 e A5 2.0 TFSI também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+    (L_STRONIC, L_Q5, L_INSP),
+    [("O Audi A4 é confiável?", "É, nas gerações recentes e com a revisão no prazo. Os pontos mais citados são vazamentos no arrefecimento, o câmbio S tronic e a suspensão dianteira."),
+     ("Qual o problema mais comum do Audi A5?", "Os mesmos do A4, porque a mecânica é a mesma: carcaça da bomba d'água e do termostato, trancos no S tronic e buchas da suspensão dianteira."),
+     ("O A5 Sportback tem os mesmos problemas do A4?", "Sim. O A5 Sportback, o Coupé e o Cabriolet usam a mesma mecânica do A4, então os cuidados são os mesmos."),
+     ("O A5 novo (2025) tem os mesmos problemas?", "É uma geração nova, com sistema elétrico de apoio ao motor. O principal é manter a revisão no prazo e ler as centrais a cada visita. Para o sistema elétrico, fale com a equipe."),
+     ("A Veloce atende Audi A4 e A5?", 'Sim. Veja a <a href="/oficina-audi/">oficina Audi</a>.')],
+    "Tem um Audi A4 ou A5?", "/oficina-audi/", "Ver a oficina Audi",
+    "Olá, li o artigo sobre problemas do Audi A4/A5 e quero avaliar o meu. Modelo/ano/km:",
+    "O seu A4 ou A5 está dando algum desses sinais?", "Mande o modelo, o ano e o que está acontecendo. Um especialista Audi responde pelo WhatsApp.",
+    ("Oficina Audi na Zona Norte de SP", "Revisão pelo plano da Audi, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-audi/", "Ver a oficina Audi"))
+ARTIGOS[-1]["publicado"] = "2026-12-12"
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Guias por modelo":
+        _s["cards"].append((L_A4[0], f'{L_A4[2]} <a href="{L_A4[1]}">Ler o artigo</a>.'))
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS
