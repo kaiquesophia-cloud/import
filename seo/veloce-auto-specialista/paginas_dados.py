@@ -565,6 +565,20 @@ _pg["faq"].insert(len(_pg["faq"]) - 1, ("Quais os problemas mais comuns do MINI 
     'Nas gerações de 2014 em diante, vazamentos de óleo, peças do arrefecimento e bobinas e velas. Veja o '
     '<a href="/blog/mini-cooper-countryman-problemas-comuns/">guia do MINI Cooper e Countryman</a>.'))
 
+# Liga a /oficina-volvo/ ao guia do S60 e a /oficina-mercedes-benz/ ao do GLE — 12/12/2026.
+_pg = next(p for p in PAGINAS if p["slug"] == "oficina-volvo")
+_sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
+_sec.setdefault("chips", []).append('<a href="/blog/volvo-s60-problemas-comuns/">Guia: problemas do Volvo S60 →</a>')
+_pg["faq"].append(("Quais os problemas mais comuns do Volvo S60?",
+    'No S60 recente, o separador de óleo do respiro, vazamentos de óleo e peças do arrefecimento. Veja o '
+    '<a href="/blog/volvo-s60-problemas-comuns/">guia do S60</a>.'))
+_pg = next(p for p in PAGINAS if p["slug"] == "oficina-mercedes-benz")
+_sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
+_sec.setdefault("chips", []).append('<a href="/blog/mercedes-gle-problemas-comuns/">Guia: GLE →</a>')
+_pg["faq"].append(("Quais os problemas mais comuns do Mercedes GLE?",
+    'No GLE atual, vazamentos na suspensão a ar, avisos eletrônicos ligados à bateria e trancos no câmbio com o óleo vencido. Veja o '
+    '<a href="/blog/mercedes-gle-problemas-comuns/">guia do GLE</a>.'))
+
 # Liga a /oficina-porsche/ ao artigo 671 (PDK) e tira o card de carro antigo (IMS) — 29/11/2026.
 _pg = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
 _sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
@@ -621,7 +635,7 @@ _mb["secoes"].insert(_i, {"h2": "A linha Mercedes-Benz atual", "cards": [
     ("Classe A, CLA e GLA", 'A200, CLA 200 e GLA 200 com motor 1.3 turbo e câmbio de dupla embreagem 7G-DCT. Veja o <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">guia do Classe A e GLA</a>.'),
     ("Classe C", 'C180 e C200 da geração 2015–2021 e a linha atual C200 e C300. Veja o <a href="/blog/mercedes-c180-problemas-comuns/">guia do C180</a>.'),
     ("GLC e GLC Coupé", "O SUV médio da Mercedes, na geração atual com motores turbo eletrificados. Revisão pelo plano da montadora e leitura de todas as centrais."),
-    ("GLE e Classe E", "Mais conforto, suspensão a ar em várias versões e muita eletrônica. Diagnóstico completo e peças genuínas."),
+    ("GLE e Classe E", "Mais conforto, suspensão a ar em várias versões e muita eletrônica. Diagnóstico completo e peças genuínas. Veja o <a href=\"/blog/mercedes-gle-problemas-comuns/\">guia do GLE</a>."),
     ("AMG", "A 35, GLA 35, C 43 e as demais AMG, com o cuidado que motor e câmbio de alto desempenho pedem."),
     ("Híbridos e elétricos", "Para as versões com sistema elétrico (EQ), fale com a equipe pelo WhatsApp antes de agendar."),
 ]})

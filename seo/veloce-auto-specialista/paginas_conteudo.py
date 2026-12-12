@@ -2816,4 +2816,150 @@ for _s in BLOG_HUB["secoes"]:
     if _s["h2"] == "Guias por modelo":
         _s["cards"].append((L_A4[0], f'{L_A4[2]} <a href="{L_A4[1]}">Ler o artigo</a>.'))
 
+# ------------------------------------------------------------------ VOLVO S60, BMW X5 E MERCEDES GLE (preparados em 12/12/2026)
+# Ubersuggest BR: "volvo s60" 40,5 mil/mês, "bmw x5" 33 mil, "mercedes gle" 22 mil. Só gerações recentes (regra do dono).
+# Híbridos e sistemas eletrificados: falar com a equipe. Sem detalhe de diesel (não fazem remap diesel).
+L_S60 = ("Volvo S60: problemas mais comuns", "/blog/volvo-s60-problemas-comuns/", "Os pontos de atenção do S60 atual e como evitar cada um.")
+L_X5 = ("BMW X5: problemas mais comuns", "/blog/bmw-x5-problemas-comuns/", "Os pontos de atenção do X5 atual e como evitar cada um.")
+L_GLE = ("Mercedes GLE: problemas mais comuns", "/blog/mercedes-gle-problemas-comuns/", "Os pontos de atenção do GLE atual e como evitar cada um.")
+
+_guia("volvo-s60-problemas-comuns", "Volvo S60: Problemas Crônicos e Manutenção",
+    "Volvo S60 dá problema? Veja os problemas mais comuns do S60 recente, os sinais de alerta e a manutenção que evita cada um.",
+    "Volvo S60: problemas mais comuns e como evitar",
+    "O S60 é o sedã médio da Volvo, com a mesma base mecânica do XC60. Como todo carro, ele tem pontos que pedem atenção. "
+    "Neste guia você vê os mais comuns no S60 recente, os sinais de alerta e como evitar cada um.",
+    "Blog · Volvo", FOTO_OFICINA,
+    ("O S60 recente", [["Versão", "Período", "O que saber"],
+        ["S60 atual (3ª geração), T5 e B5", "Desde 2019", "Motor 2.0 turbo, câmbio automático de 8 marchas e muita eletrônica e assistência de condução"],
+        ["S60 T8 Recharge (híbrido)", "Desde 2019", "Motor a combustão com sistema elétrico. Fale com a equipe antes de agendar"]]),
+    "O motor e o câmbio mudam conforme o ano e a versão. Na avaliação confirmamos os do seu S60.",
+    [("Respiro do motor", "O separador de óleo (sistema de respiro) pode entupir ou rasgar a membrana. Assobio no motor e marcha lenta irregular são sinais comuns."),
+     ("Vazamentos de óleo", "Juntas e retentores ressecam com o tempo e o calor. Manchas no chão e cheiro de queimado depois de rodar são os alertas."),
+     ("Arrefecimento", "Mangueiras, reservatório e bomba d'água sofrem com o calor do anda e para. Nível de água baixando pede avaliação."),
+     ("Câmbio com trocas duras", _CAMBIO),
+     ("Sensores e assistências", "Câmeras e radares das assistências de condução precisam de calibração depois de troca de para-brisa, batida ou alinhamento."),
+     _ELETRO],
+    ["Assobio no motor ou marcha lenta irregular", "Manchas de óleo onde o carro fica parado ou cheiro de queimado",
+     "Nível de água baixando ou aviso de temperatura", "Trancos ou demora nas trocas de marcha",
+     "Avisos das assistências de condução (câmera ou radar)", "Vários avisos no painel ao mesmo tempo"],
+    [("Revisão no prazo.", 'Siga o plano da Volvo com peças genuínas. Veja a <a href="/oficina-volvo/revisao/">revisão Volvo</a>.'),
+     ("Óleo do câmbio.", 'O óleo do câmbio envelhece mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e trate qualquer vazamento cedo."),
+     ("Calibração depois de reparos.", "Depois de trocar o para-brisa ou mexer na suspensão, calibre câmeras e radares."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O S60 recente é um carro robusto. Os pontos de atenção mais citados são os mesmos do XC60, que usa a mesma "
+      "mecânica: respiro do motor, vazamentos e arrefecimento, quase sempre quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu S60 e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um S60 seminovo?",
+     ["Peça o histórico de revisões, teste as assistências de condução e o câmbio e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Volvo S60 dá muito problema?"),
+    ("O seu S60 na Veloce", ["Na Veloce o seu S60 passa por leitura completa das centrais, revisão pelo plano da Volvo com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-volvo/">oficina Volvo da Veloce</a> e o guia do <a href="/blog/volvo-xc60-problemas-comuns/">XC60</a>, que tem a mesma mecânica.']),
+    (L_XC60, L_TRANCO, L_INSP),
+    [("O Volvo S60 é confiável?", "É, com a revisão no prazo. Os pontos mais citados são o respiro do motor, vazamentos de óleo e o arrefecimento."),
+     ("Qual o problema mais comum do Volvo S60?", "No S60 recente, os mais citados são o separador de óleo do respiro, vazamentos com o tempo e peças do arrefecimento."),
+     ("O S60 tem os mesmos problemas do XC60?", "Sim, em boa parte. Os dois usam a mesma base e os mesmos motores, então os cuidados são parecidos."),
+     ("O S60 T8 híbrido tem os mesmos problemas?", "A parte a combustão pede os mesmos cuidados. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende Volvo S60?", 'Sim, nas versões a combustão. Veja a <a href="/oficina-volvo/">oficina Volvo</a>.')],
+    "Tem um Volvo S60?", "/oficina-volvo/", "Ver a oficina Volvo",
+    "Olá, li o artigo sobre problemas do Volvo S60 e quero avaliar o meu. Ano/km:",
+    "O seu S60 está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Volvo responde pelo WhatsApp.",
+    ("Oficina Volvo na Zona Norte de SP", "Revisão pelo plano da Volvo, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-volvo/", "Ver a oficina Volvo"))
+ARTIGOS[-1]["publicado"] = "2026-12-12"
+
+_guia("bmw-x5-problemas-comuns", "BMW X5: Problemas Crônicos e Manutenção",
+    "BMW X5 dá problema? Veja os problemas mais comuns do X5 atual, os sinais de alerta e a manutenção que evita cada um.",
+    "BMW X5: problemas mais comuns e como evitar",
+    "O X5 é o SUV grande da BMW, com motor de 6 cilindros, tração integral e muita tecnologia. Como todo carro, ele tem "
+    "pontos que pedem atenção. Neste guia você vê os mais comuns no X5 atual, os sinais de alerta e como evitar cada um.",
+    "Blog · BMW", FOTO_MOTOR,
+    ("O X5 atual", [["Versão", "Desde", "O que saber"],
+        ["X5 xDrive40i (4ª geração)", "2019", "Motor 3.0 turbo de 6 cilindros, câmbio automático de 8 marchas e tração xDrive"],
+        ["X5 M50i, M60i e X5 M", "2020", "Motores V8, mais exigentes com freios, pneus e arrefecimento"],
+        ["X5 híbrido (xDrive45e e xDrive50e)", "2019", "Motor a combustão com sistema elétrico. Fale com a equipe antes de agendar"]]),
+    "O motor muda conforme a versão. Na avaliação confirmamos o do seu X5.",
+    [("Vazamentos de óleo", "A junta do suporte do filtro de óleo e a da tampa de válvulas ressecam com o calor. Óleo pingando no escapamento gera cheiro de queimado."),
+     ("Arrefecimento", "Reservatório, mangueiras e conexões plásticas sofrem com o calor do motor de 6 cilindros. Nível de água baixando pede avaliação."),
+     _SUSP_AR,
+     ("Câmbio com trancos", _CAMBIO),
+     ("Tração xDrive", "A caixa de transferência tem óleo e um atuador próprios. Ruído ou trepidação em curvas fechadas pedem diagnóstico."),
+     ("Freios, pneus e eletrônica", "Por ser pesado, o X5 gasta freios e pneus mais rápido. E bateria fraca gera avisos em vários sistemas ao mesmo tempo.")],
+    ["Cheiro de óleo queimado depois de rodar ou manchas no chão", "Nível de água baixando ou aviso de temperatura",
+     "Carro mais baixo de um lado ou aviso da suspensão", "Trancos nas trocas de marcha",
+     "Trepidação em curvas fechadas e em baixa velocidade", "Vários avisos no painel ao mesmo tempo"],
+    [("Revisão no prazo.", 'Siga o plano da BMW com óleo na especificação BMW Longlife e peças genuínas. Veja a <a href="/oficina-bmw/revisao/">revisão BMW</a>.'),
+     ("Óleo do câmbio e da tração.", 'O óleo do câmbio e o da caixa de transferência envelhecem mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque conexões ressecadas antes de quebrarem."),
+     ("Suspensão a ar.", "Tratar um vazamento cedo protege o compressor, que é a peça mais cara do sistema."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O X5 atual é um carro robusto. Os pontos de atenção mais citados estão nos vazamentos de óleo, no arrefecimento "
+      "e, nas versões com suspensão a ar, nas bolsas, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu X5 e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um X5 seminovo?",
+     ["Peça o histórico de revisões, confira a suspensão e a tração em manobras e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O BMW X5 dá muito problema?"),
+    ("O seu X5 na Veloce", ["Na Veloce o seu X5 passa por leitura completa das centrais, revisão pelo plano da BMW com peças genuínas "
+      "e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-bmw/">oficina BMW da Veloce</a>. Muitos donos de X5 40i também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+    (L_X3, L_TRANCO, L_INSP),
+    [("O BMW X5 é confiável?", "É, com a revisão no prazo. Os pontos mais citados são vazamentos de óleo, o arrefecimento e, nas versões com suspensão a ar, as bolsas."),
+     ("Qual o problema mais comum do BMW X5?", "No X5 atual, os mais citados são vazamentos pela junta do suporte do filtro de óleo e da tampa de válvulas e peças do arrefecimento."),
+     ("A suspensão a ar do X5 dá problema?", "Com o tempo, as bolsas e as linhas podem vazar. Tratar cedo evita sobrecarregar o compressor."),
+     ("O X5 híbrido tem os mesmos problemas?", "A parte a combustão pede os mesmos cuidados. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende BMW X5?", 'Sim, nas versões a combustão. Veja a <a href="/oficina-bmw/">oficina BMW</a>.')],
+    "Tem um BMW X5?", "/oficina-bmw/", "Ver a oficina BMW",
+    "Olá, li o artigo sobre problemas do BMW X5 e quero avaliar o meu. Ano/km:",
+    "O seu X5 está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista BMW responde pelo WhatsApp.",
+    ("Oficina BMW na Zona Norte de SP", "Revisão pelo plano da BMW, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-bmw/", "Ver a oficina BMW"))
+ARTIGOS[-1]["publicado"] = "2026-12-12"
+
+_guia("mercedes-gle-problemas-comuns", "Mercedes GLE: Problemas Crônicos e Manutenção",
+    "Mercedes GLE dá problema? Veja os problemas mais comuns do GLE e do GLE Coupé atuais, os sinais de alerta e a manutenção que evita cada um.",
+    "Mercedes GLE: problemas mais comuns e como evitar",
+    "O GLE é o SUV grande da Mercedes-Benz, com muito conforto, suspensão a ar em várias versões e muita eletrônica. Neste "
+    "guia você vê os pontos de atenção do GLE atual, os sinais de alerta e como evitar cada um.",
+    "Blog · Mercedes-Benz", FOTO_OFICINA,
+    ("O GLE atual", [["Versão", "Desde", "O que saber"],
+        ["GLE e GLE Coupé (2ª geração)", "2019", "Motores de 6 cilindros, câmbio automático de 9 marchas (9G-Tronic) e tração 4MATIC"],
+        ["GLE 53 e GLE 63 AMG", "2020", "Mais potência, mais exigentes com freios, pneus e arrefecimento"],
+        ["Sistema elétrico (EQ Boost) e híbridos", "Recentes", "Várias versões têm sistema elétrico de apoio ao motor. Fale com a equipe antes de agendar"]]),
+    "O motor muda conforme a versão. Na avaliação confirmamos o do seu GLE.",
+    [_SUSP_AR,
+     ("Câmbio com trancos", 'Trocas duras ou trancos em baixa velocidade costumam piorar com o óleo do câmbio velho. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Vazamentos e arrefecimento", "Juntas, termostato e mangueiras sofrem com o calor. Manchas no chão e nível de água baixando são alertas."),
+     ("Multimídia e eletrônica", "Travamentos do MBUX e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Bateria e start-stop", "Com muitos módulos, o GLE é sensível a bateria fraca. O start-stop para e aparecem avisos em vários sistemas ao mesmo tempo."),
+     ("Freios e pneus", "Por ser pesado, o GLE gasta freios e pneus mais rápido. Chiado e trepidação na frenagem são os avisos.")],
+    ["Carro mais baixo de um lado ou aviso da suspensão", "Trancos nas trocas de marcha", "Manchas de óleo ou nível de água baixando",
+     "Multimídia travando ou reiniciando", "Start-stop deixando de funcionar ou vários avisos no painel", "Chiado ou trepidação nos freios"],
+    [("Revisão no prazo.", 'Siga o plano da Mercedes-Benz (Service A e B) com peças genuínas. Veja a <a href="/oficina-mercedes-benz/revisao/">revisão Mercedes</a>.'),
+     ("Óleo do câmbio.", 'O óleo do 9G-Tronic envelhece mesmo quando o manual não pede troca. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("Suspensão a ar.", "Tratar um vazamento cedo protege o compressor, que é a peça mais cara do sistema."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O GLE atual é um carro robusto. Os pontos de atenção mais citados estão na suspensão a ar, na eletrônica e na "
+      "bateria, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu GLE e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um GLE seminovo?",
+     ["Peça o histórico de revisões, confira a suspensão e a multimídia e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Mercedes GLE dá muito problema?"),
+    ("O seu GLE na Veloce", ["Na Veloce o seu GLE passa por leitura completa das centrais, revisão pelo plano da Mercedes-Benz com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz da Veloce</a> e o guia do <a href="/blog/mercedes-glc-problemas-comuns/">GLC</a>.']),
+    (L_GLC, L_TRANCO, L_INSP),
+    [("O Mercedes GLE é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão na suspensão a ar, na eletrônica e na bateria."),
+     ("Qual o problema mais comum do GLE?", "Entre os mais citados estão vazamentos na suspensão a ar, avisos eletrônicos ligados à bateria e trancos no câmbio com o óleo vencido."),
+     ("O GLE Coupé tem os mesmos problemas?", "Sim, os cuidados são os mesmos, porque a mecânica é a mesma do GLE."),
+     ("O GLE com EQ Boost tem cuidados diferentes?", "A parte a combustão pede os mesmos cuidados. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende Mercedes GLE?", 'Sim. Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz</a>.')],
+    "Tem um Mercedes GLE?", "/oficina-mercedes-benz/", "Ver a oficina Mercedes",
+    "Olá, li o artigo sobre problemas do Mercedes GLE e quero avaliar o meu. Ano/km:",
+    "O seu GLE está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Mercedes responde pelo WhatsApp.",
+    ("Oficina Mercedes-Benz na Zona Norte de SP", "Revisão pelo plano da Mercedes-Benz, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-mercedes-benz/", "Ver a oficina Mercedes"))
+ARTIGOS[-1]["publicado"] = "2026-12-12"
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Guias por modelo":
+        _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_S60, L_X5, L_GLE)]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS
