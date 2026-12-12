@@ -2708,4 +2708,58 @@ ARTIGOS[-1]["cta_meio"] = {"titulo": "A luz da injeção acendeu no seu carro?",
 ARTIGOS[-1]["secoes"][0]["servico"] = ("Diagnóstico automotivo na Zona Norte de SP", "Leitura de todas as centrais, testes e relatório antes do orçamento. Especialistas em importados.", "/diagnostico-automotivo/", "Ver o diagnóstico")
 BLOG_HUB["secoes"].insert(0, {"h2": "Diagnóstico", "cards": [(L_INJ[0], f'{L_INJ[2]} <a href="{L_INJ[1]}">Ler o artigo</a>.')]})
 
+# ------------------------------------------------------------------ MINI COOPER E COUNTRYMAN (preparado em 12/12/2026)
+# Ubersuggest BR: "mini cooper" 135 mil/mês, "mini countryman" 3,6 mil. Só gerações recentes (regra do dono).
+# A página /oficina-mini/ continua falando da R56 (opção A); o guia trata da 3ª geração e da atual. Elétricos: falar com a equipe.
+L_MINI = ("MINI Cooper e Countryman: problemas mais comuns", "/blog/mini-cooper-countryman-problemas-comuns/", "Os pontos de atenção do MINI recente e como evitar cada um.")
+_guia("mini-cooper-countryman-problemas-comuns", "MINI Cooper e Countryman: Problemas Crônicos e Manutenção",
+    "MINI Cooper e Countryman dão problema? Veja os problemas mais comuns das gerações recentes, os sinais de alerta e a manutenção que evita cada um.",
+    "MINI Cooper e Countryman: problemas mais comuns e como evitar",
+    "O MINI Cooper e o Countryman são os modelos mais procurados da marca no Brasil. São carros divertidos, com motor turbo "
+    "e muita eletrônica. Neste guia você vê os pontos de atenção das gerações recentes, os sinais de alerta e como evitar cada um.",
+    "Blog · MINI", FOTO_MINI,
+    ("As gerações recentes do MINI", [["Geração", "Período", "O que saber"],
+        ["3ª geração (Cooper e Cooper S)", "2014 a 2024", "Cooper com motor 1.5 turbo de 3 cilindros, Cooper S e JCW com 2.0 turbo. Mesma família de motores da BMW"],
+        ["Countryman (2ª geração)", "2017 a 2024", "Mesmos motores 1.5 e 2.0 turbo, com versões de tração integral (ALL4)"],
+        ["Linha atual (Cooper C, Cooper S e Countryman)", "Desde 2024", "Motores turbo com câmbio de dupla embreagem de 7 marchas e muita eletrônica"],
+        ["Versões elétricas e híbridas", "Recentes", "Sistema elétrico com manutenção própria. Fale com a equipe antes de agendar"]]),
+    "O câmbio muda conforme o ano e a versão: automático convencional ou de dupla embreagem. Na avaliação confirmamos o motor e o câmbio do seu MINI.",
+    [("Vazamentos de óleo", "A junta da tampa de válvulas e a do suporte do filtro de óleo ressecam com o calor. Óleo pingando no escapamento gera cheiro de queimado."),
+     ("Arrefecimento", "Mangueiras, conexões plásticas e termostato sofrem com o calor do anda e para. Nível de água baixando e aviso de temperatura são os alertas."),
+     ("Falhas de ignição", 'Motor tremendo e luz de injeção acesa costumam ser bobinas ou velas. Na injeção direta, a carbonização também entra no diagnóstico. Veja <a href="/blog/luz-da-injecao-acesa/">o que a luz da injeção pode indicar</a>.'),
+     ("Câmbio com trancos", 'Nas versões com dupla embreagem, solavancos em baixa velocidade e trocas hesitantes são comuns no trânsito pesado. Veja <a href="/blog/cambio-dupla-embreagem/">como funciona o câmbio de dupla embreagem</a>.'),
+     ("Vibração e coxins", "O motor de 3 cilindros do Cooper vibra um pouco mais por natureza. Coxins cansados aumentam a vibração em marcha lenta e nas trocas."),
+     ("Suspensão e eletrônica", "Bieletas e buchas cansam nas ruas de São Paulo, e bateria fraca gera avisos em vários sistemas ao mesmo tempo.")],
+    ["Cheiro de óleo queimado depois de rodar ou manchas no chão", "Nível de água baixando ou aviso de temperatura",
+     "Motor tremendo em marcha lenta ou luz de injeção acesa", "Trancos ao sair com o carro parado",
+     "Vibração forte no volante ou no banco com o carro parado", "Estalos na suspensão ou vários avisos no painel"],
+    [("Revisão no prazo.", 'Siga o plano da MINI com óleo na especificação BMW Longlife e peças genuínas. Veja a <a href="/oficina-mini/">oficina MINI</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque conexões ressecadas antes de quebrarem."),
+     ("Velas e bobinas.", "Respeite a troca de velas. No motor turbo, vela gasta força a bobina e causa falhas."),
+     ("Óleo do câmbio.", 'O óleo do câmbio envelhece mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. A fama de problema do MINI vem das gerações antigas, com outro motor. Nas gerações recentes, os pontos de atenção "
+      "são parecidos com os dos BMW da mesma época e aparecem, na maioria, quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu MINI e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um MINI seminovo?",
+     ["Peça o histórico de revisões, ouça o motor na partida a frio, teste o câmbio no trânsito e faça uma avaliação antes de "
+      "fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O MINI Cooper dá muito problema?"),
+    ("O seu MINI na Veloce", ["Na Veloce o seu MINI passa por leitura completa das centrais, revisão pelo plano da montadora com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-mini/">oficina MINI da Veloce</a>. Muitos donos de Cooper S e JCW também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+    (L_DCT, L_INJ, L_INSP),
+    [("O MINI Cooper é confiável?", "É, nas gerações recentes e com a revisão no prazo. Os pontos mais citados são vazamentos de óleo, arrefecimento e ignição."),
+     ("Qual o problema mais comum do MINI Cooper?", "Nas gerações recentes, os mais citados são vazamentos pela junta da tampa de válvulas e pelo filtro de óleo, peças do arrefecimento e bobinas e velas."),
+     ("O MINI Countryman tem os mesmos problemas?", "Sim, os motores são os mesmos do Cooper, então os cuidados também. Nas versões ALL4, a tração integral tem manutenção própria."),
+     ("O motor de 3 cilindros do MINI é bom?", "É. Ele vibra um pouco mais que um 4 cilindros por natureza, mas é econômico e robusto com a manutenção em dia."),
+     ("A Veloce atende MINI elétrico?", 'Para as versões elétricas e híbridas, fale com a equipe antes de agendar. As versões a combustão atendemos na <a href="/oficina-mini/">oficina MINI</a>.')],
+    "Tem um MINI?", "/oficina-mini/", "Ver a oficina MINI",
+    "Olá, li o artigo sobre problemas do MINI e quero avaliar o meu. Modelo/ano/km:",
+    "O seu MINI está dando algum desses sinais?", "Mande o modelo, o ano e o que está acontecendo. Um especialista MINI responde pelo WhatsApp.",
+    ("Oficina MINI na Zona Norte de SP", "Revisão pelo plano da montadora, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-mini/", "Ver a oficina MINI"))
+ARTIGOS[-1]["publicado"] = "2026-12-12"
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Guias por modelo":
+        _s["cards"].append((L_MINI[0], f'{L_MINI[2]} <a href="{L_MINI[1]}">Ler o artigo</a>.'))
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

@@ -557,6 +557,14 @@ _pg["faq"].append(("Quais os problemas mais comuns do Mercedes C180?",
     'No 1.6 turbo, o óleo nos ímãs do comando variável, vazamentos de óleo e peças do arrefecimento. Veja o '
     '<a href="/blog/mercedes-c180-problemas-comuns/">guia do C180</a>.'))
 
+# Liga a /oficina-mini/ ao guia do MINI recente — 12/12/2026.
+_pg = next(p for p in PAGINAS if p["slug"] == "oficina-mini")
+_sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
+_sec["chips"] = _sec.get("chips", []) + ['<a href="/blog/mini-cooper-countryman-problemas-comuns/">Guia: problemas do MINI Cooper e Countryman recentes →</a>']
+_pg["faq"].insert(len(_pg["faq"]) - 1, ("Quais os problemas mais comuns do MINI Cooper recente?",
+    'Nas gerações de 2014 em diante, vazamentos de óleo, peças do arrefecimento e bobinas e velas. Veja o '
+    '<a href="/blog/mini-cooper-countryman-problemas-comuns/">guia do MINI Cooper e Countryman</a>.'))
+
 # Liga a /oficina-porsche/ ao artigo 671 (PDK) e tira o card de carro antigo (IMS) — 29/11/2026.
 _pg = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
 _sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
