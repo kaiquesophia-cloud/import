@@ -173,3 +173,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - Links: /oficina-volvo/ (464) atalho + FAQ; /oficina-mercedes-benz/ (465) atalho + FAQ + card "GLE e Classe E";
   /oficina-bmw/ (461, HTML feito à mão) atalho do X5 e "320i e 330i"; cards no /blog/. Rank Math e Bing feitos.
 - Leva fechada: MINI, A4/A5, S60, X5, GLE. Dono precisa refazer o truque do sitemap e pedir indexação das 5.
+
+## 13/12/2026 — downpipe "rastreada, não indexada"
+- URL Inspection: /blog/o-que-e-downpipe/ rastreada em 05/12 e não indexada. Técnica ok (index, canonical, 930 palavras).
+  Provável causa: "downpipe" SD 55, texto genérico. Q3 e PDK seguem "descoberta, não indexada".
+- Publicado: link para o downpipe em 7 páginas (stage 1/2, o que é remap, dinamômetro, remap de câmbio, guias MINI, A4/A5, X5). Agora 12 páginas linkam.
+- Pendente com o dono: pedir indexação de novo; fotos reais de downpipe instalado e 1 resultado de dinamômetro (antes/depois) para seção "casos da Veloce".
