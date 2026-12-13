@@ -573,7 +573,8 @@ SUBPAGINAS = [
                 "Quando o câmbio corta potência em aceleração forte",
                 "Quando as trocas ficam lentas para o novo desempenho do motor",
                 "Em projetos de performance que pedem um conjunto ajustado",
-            ], "p_depois": ['Veja a diferença entre os níveis no artigo <a href="/blog/remap-stage-1-e-stage-2/">stage 1 x stage 2</a>.']},
+            ], "p_depois": ['Veja a diferença entre os níveis no artigo <a href="/blog/remap-stage-1-e-stage-2/">stage 1 x stage 2</a> e '
+                'o que muda com o <a href="/blog/o-que-e-downpipe/">downpipe</a>.']},
             {"h2": "Cuidados antes do remap de câmbio", "cards": [
                 ("Diagnóstico", "Leitura das centrais do motor e do câmbio antes de qualquer alteração."),
                 ("Fluido em dia", "Câmbio com fluido vencido ou com defeito é corrigido antes de ser reprogramado."),
@@ -1517,7 +1518,7 @@ _st = next(a for a in ARTIGOS if a["slug"] == "remap-stage-1-e-stage-2")
 _st["h1"] = "Stage 1 e stage 2: o que é e qual a diferença"
 _st["secoes"].insert(0, {"h2": "O que é stage 2 no carro? (e o stage 1)", "p": [
     "<strong>Stage 2</strong> é o segundo nível de preparação de um carro turbo: a reprogramação da central (remap) feita "
-    "junto com peças de apoio, como downpipe, admissão e intercooler. As peças deixam o motor respirar melhor, e o software "
+    "junto com peças de apoio, como <a href=\"/blog/o-que-e-downpipe/\">downpipe</a>, admissão e intercooler. As peças deixam o motor respirar melhor, e o software "
     "é ajustado para elas.",
     "<strong>Stage 1</strong> é o primeiro nível: só a reprogramação do software, com o carro original por fora e por baixo. "
     "É o mais indicado para o uso no dia a dia.",
@@ -1555,7 +1556,7 @@ _oq["secoes"].insert(_i, {"h2": "Vantagens e desvantagens do remap", "table": [
 ], "p_depois": ['Veja <a href="/blog/remap-perde-garantia/">o que acontece com a garantia</a> e <a href="/blog/remap-estraga-o-motor/">se o remap estraga o motor</a>.']})
 _oq["secoes"].insert(_i + 1, {"h2": "Remap stage 1 e stage 2", "p": [
     "O remap é dividido em níveis. No <strong>stage 1</strong> muda só o software, e o carro continua original. No "
-    "<strong>stage 2</strong> o software é feito junto com peças de apoio, como downpipe e admissão, para ir além.",
+    "<strong>stage 2</strong> o software é feito junto com peças de apoio, como <a href=\"/blog/o-que-e-downpipe/\">downpipe</a> e admissão, para ir além.",
     '<a href="/blog/remap-stage-1-e-stage-2/">Veja a diferença entre stage 1 e stage 2</a>.',
 ]})
 _oq["faq"] += [
@@ -2746,7 +2747,7 @@ _guia("mini-cooper-countryman-problemas-comuns", "MINI Cooper e Countryman: Prob
       "fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O MINI Cooper dá muito problema?"),
     ("O seu MINI na Veloce", ["Na Veloce o seu MINI passa por leitura completa das centrais, revisão pelo plano da montadora com peças "
       "genuínas e relatório técnico de tudo o que foi feito.",
-      'Veja a <a href="/oficina-mini/">oficina MINI da Veloce</a>. Muitos donos de Cooper S e JCW também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+      'Veja a <a href="/oficina-mini/">oficina MINI da Veloce</a>. Muitos donos de Cooper S e JCW também fazem <a href="/remap/">remap</a>, às vezes com <a href="/blog/o-que-e-downpipe/">downpipe</a> no stage 2, com o ganho conferido no dinamômetro.']),
     (L_DCT, L_INJ, L_INSP),
     [("O MINI Cooper é confiável?", "É, nas gerações recentes e com a revisão no prazo. Os pontos mais citados são vazamentos de óleo, arrefecimento e ignição."),
      ("Qual o problema mais comum do MINI Cooper?", "Nas gerações recentes, os mais citados são vazamentos pela junta da tampa de válvulas e pelo filtro de óleo, peças do arrefecimento e bobinas e velas."),
@@ -2800,7 +2801,7 @@ _guia("audi-a4-a5-problemas-comuns", "Audi A4 e A5: Problemas Crônicos e Manute
       "antes de fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Audi A4 e o A5 dão muito problema?"),
     ("O seu A4 ou A5 na Veloce", ["Na Veloce o seu Audi passa por leitura completa das centrais, revisão pelo plano da Audi com peças "
       "genuínas e relatório técnico de tudo o que foi feito.",
-      'Veja a <a href="/oficina-audi/">oficina Audi da Veloce</a>. Muitos donos de A4 e A5 2.0 TFSI também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+      'Veja a <a href="/oficina-audi/">oficina Audi da Veloce</a>. Muitos donos de A4 e A5 2.0 TFSI também fazem <a href="/remap/">remap</a>, às vezes com <a href="/blog/o-que-e-downpipe/">downpipe</a> no stage 2, com o ganho conferido no dinamômetro.']),
     (L_STRONIC, L_Q5, L_INSP),
     [("O Audi A4 é confiável?", "É, nas gerações recentes e com a revisão no prazo. Os pontos mais citados são vazamentos no arrefecimento, o câmbio S tronic e a suspensão dianteira."),
      ("Qual o problema mais comum do Audi A5?", "Os mesmos do A4, porque a mecânica é a mesma: carcaça da bomba d'água e do termostato, trancos no S tronic e buchas da suspensão dianteira."),
@@ -2901,7 +2902,7 @@ _guia("bmw-x5-problemas-comuns", "BMW X5: Problemas Crônicos e Manutenção",
       "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O BMW X5 dá muito problema?"),
     ("O seu X5 na Veloce", ["Na Veloce o seu X5 passa por leitura completa das centrais, revisão pelo plano da BMW com peças genuínas "
       "e relatório técnico de tudo o que foi feito.",
-      'Veja a <a href="/oficina-bmw/">oficina BMW da Veloce</a>. Muitos donos de X5 40i também fazem <a href="/remap/">remap</a>, com o ganho conferido no dinamômetro.']),
+      'Veja a <a href="/oficina-bmw/">oficina BMW da Veloce</a>. Muitos donos de X5 40i também fazem <a href="/remap/">remap</a>, às vezes com <a href="/blog/o-que-e-downpipe/">downpipe</a> no stage 2, com o ganho conferido no dinamômetro.']),
     (L_X3, L_TRANCO, L_INSP),
     [("O BMW X5 é confiável?", "É, com a revisão no prazo. Os pontos mais citados são vazamentos de óleo, o arrefecimento e, nas versões com suspensão a ar, as bolsas."),
      ("Qual o problema mais comum do BMW X5?", "No X5 atual, os mais citados são vazamentos pela junta do suporte do filtro de óleo e da tampa de válvulas e peças do arrefecimento."),

@@ -150,8 +150,8 @@ SERVICOS = [
                  "e não o número prometido por um arquivo pronto."),
                 ("Carro perdeu força", "Se o carro parece mais \"fraco\" que antes, a medição mostra se a potência "
                  "caiu e em que faixa de rotação, o que orienta o diagnóstico."),
-                ("Depois de modificações", "Escapamento, admissão, intercooler ou turbo novos: o dinamômetro confirma se "
-                 "a mudança trouxe ganho ou só barulho."),
+                ("Depois de modificações", 'Escapamento, <a href="/blog/o-que-e-downpipe/">downpipe</a>, admissão, intercooler ou turbo novos: o dinamômetro confirma se '
+                 'a mudança trouxe ganho ou só barulho.'),
                 ("Comprar um carro preparado", 'Antes de pagar por um carro "com remap" ou preparado, meça o que ele '
                  'entrega. Combine com a <a href="/inspecao-pre-compra/">inspeção pré-compra</a>.'),
             ]},
