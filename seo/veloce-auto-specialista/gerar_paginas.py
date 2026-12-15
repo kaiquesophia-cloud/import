@@ -79,6 +79,7 @@ CSS = """<style>
 .vlc .cta-meio strong{display:block;font-family:"Chakra Petch",sans-serif;color:var(--head)!important;font-size:19px;line-height:1.3;margin-bottom:4px}
 .vlc .cta-meio p{margin:0}
 .vlc .cta-meio .btn{margin:0;white-space:nowrap}
+.vlc .cta-meio .acoes{display:flex;flex-wrap:wrap;gap:10px}
 @media (max-width:600px){.vlc section{padding:48px 16px}.vlc .btn{display:block;text-align:center;margin-right:0}}
 /* ---------- efeitos e interatividade ---------- */
 .vlc .hero{position:relative;overflow:hidden;isolation:isolate;min-height:560px;display:flex;align-items:center}
@@ -204,8 +205,13 @@ def bloco(sec, i):
         out.append(f"    <p>{texto(p)}</p>")
     if "servico" in sec:  # caixa que leva do artigo para a página de serviço/marca (26/11/2026)
         t, d, href, botao = sec["servico"]
-        out.append(f'    <div class="cta-meio servico"><div><strong>{t}</strong><p>{texto(d)}</p></div>'
-                   f'<a class="btn" href="{href}">{botao}</a></div>')
+        if sec.get("servico_zap"):  # 15/12/2026: leitor do guia já pode chamar no WhatsApp aqui, sem esperar o meio do texto
+            out.append(f'    <div class="cta-meio servico"><div><strong>{t}</strong><p>{texto(d)}</p></div>'
+                       f'<div class="acoes"><a class="btn" href="{html.escape(wa(sec["servico_zap"]))}" rel="nofollow">Falar no WhatsApp</a>'
+                       f'<a class="btn alt" href="{href}">{botao}</a></div></div>')
+        else:
+            out.append(f'    <div class="cta-meio servico"><div><strong>{t}</strong><p>{texto(d)}</p></div>'
+                       f'<a class="btn" href="{href}">{botao}</a></div>')
     out += ["  </div>", "</section>", ""]
     return "\n".join(out)
 
@@ -298,6 +304,8 @@ def gerar(pg):
     meio = pg.get("cta_meio")
     k = max(1, len(pg["secoes"]) // 2 - 1)
     for i, sec in enumerate(pg["secoes"]):
+        if pg.get("tipo") == "artigo" and "servico" in sec and pg.get("whatsapp_msg"):
+            sec = {**sec, "servico_zap": pg["whatsapp_msg"]}
         b = bloco(sec, i)
         if meio and i == k:
             caixa = (f'    <div class="cta-meio"><div><strong>{meio["titulo"]}</strong><p>{meio["texto"]}</p></div>'
