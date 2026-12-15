@@ -179,3 +179,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
   Provável causa: "downpipe" SD 55, texto genérico. Q3 e PDK seguem "descoberta, não indexada".
 - Publicado: link para o downpipe em 7 páginas (stage 1/2, o que é remap, dinamômetro, remap de câmbio, guias MINI, A4/A5, X5). Agora 12 páginas linkam.
 - Pendente com o dono: pedir indexação de novo; fotos reais de downpipe instalado e 1 resultado de dinamômetro (antes/depois) para seção "casos da Veloce".
+
+## 15/12/2026 — WhatsApp no começo dos guias (30 artigos)
+- Análise GA 23/11–15/12 (orgânico): guias 87 sessões, 72% celular, ~1 min, 2 contatos (2%); páginas de serviço 49 sessões, 10 contatos (20%).
+  ~12% chegam ao fim do guia; ~10 de 87 seguem para outra página.
+- Mudança: a caixa "Oficina X na Zona Norte de SP" (logo após a 1ª seção) ganhou botão principal "Falar no WhatsApp" (mesma mensagem do topo, "Olá, li o artigo sobre…") e "Ver a oficina" como secundário. `gerar_paginas.py` (servico_zap). Publicado nos 30 artigos.
+- Medir: contatos vindos de /blog/ em 01–14/12 x 16–29/12 (antes ≈ 2 por mês).
