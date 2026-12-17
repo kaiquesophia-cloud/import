@@ -185,3 +185,8 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
   ~12% chegam ao fim do guia; ~10 de 87 seguem para outra página.
 - Mudança: a caixa "Oficina X na Zona Norte de SP" (logo após a 1ª seção) ganhou botão principal "Falar no WhatsApp" (mesma mensagem do topo, "Olá, li o artigo sobre…") e "Ver a oficina" como secundário. `gerar_paginas.py` (servico_zap). Publicado nos 30 artigos.
 - Medir: contatos vindos de /blog/ em 01–14/12 x 16–29/12 (antes ≈ 2 por mês).
+
+## 17/12/2026 — artigo "O que verificar no carro antes de viajar" (página 755)
+- /blog/revisao-antes-de-viajar/ — sazonal (dez/jan). Ubersuggest: "o que verificar/revisar no carro antes de viajar" 140–170 cada, SD ~27.
+- Bateria, alinhamento e ar-condicionado só como "conferir" (sem prometer serviço; sem registro de bateria).
+- Links: FAQ nova na /manutencao-preventiva/ (473) e seção "Manutenção" no /blog/. Rank Math e Bing feitos. Falta: truque do sitemap + pedir indexação.
