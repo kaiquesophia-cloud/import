@@ -2963,4 +2963,74 @@ for _s in BLOG_HUB["secoes"]:
     if _s["h2"] == "Guias por modelo":
         _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_S60, L_X5, L_GLE)]
 
+# ------------------------------------------------------------------ REVISÃO ANTES DE VIAJAR (preparado em 17/12/2026)
+# Ubersuggest BR: "o que verificar no carro antes de viajar" 140–170, "o que revisar no carro antes de viajar" 170,
+# "revisão antes de viajar" 30 (SD 15–27). Pico em dezembro/janeiro. Sem promessa de serviço que a Veloce não faz
+# (registro de bateria, alinhamento, ar-condicionado): esses itens aparecem só como o que checar.
+L_VIAGEM = ("O que verificar no carro antes de viajar", "/blog/revisao-antes-de-viajar/", "O checklist da revisão antes de pegar a estrada.")
+ARTIGOS.append(art(
+    "revisao-antes-de-viajar", "O que Verificar no Carro Antes de Viajar: Checklist",
+    "Vai pegar a estrada? Veja o que verificar no carro antes de viajar: o checklist da revisão, o que você mesmo confere e quando levar à oficina.",
+    "O que verificar no carro antes de viajar: o checklist da revisão",
+    "Viagem longa, carro carregado, calor e serra exigem muito mais do carro do que o dia a dia na cidade. Uma revisão "
+    "antes de viajar evita a maioria das paradas na estrada. Veja o que verificar, o que você mesmo pode conferir e o que "
+    "pede uma oficina.",
+    "Blog · Manutenção", 6, FOTO_OFICINA,
+    [
+        {"h2": "Quando fazer a revisão antes de viajar", "p": [
+            "O ideal é de <strong>1 a 2 semanas antes</strong> da viagem. Assim sobra tempo para trocar alguma peça, "
+            "principalmente em carro importado, em que a peça genuína às vezes precisa ser encomendada.",
+            "Se a revisão do plano da montadora estiver perto do prazo, vale antecipar e fazer antes de pegar a estrada.",
+        ], "servico": ("Revisão antes de viajar na Zona Norte de SP", "Check-up com leitura completa das centrais, peças genuínas e relatório técnico. No fim de ano a agenda enche: chame com antecedência.", "/manutencao-preventiva/", "Ver a revisão")},
+        {"h2": "Checklist: o que verificar no carro antes de viajar", "cards": [
+            ("Óleo do motor", "Nível certo e troca no prazo, com o óleo da especificação da montadora. Motor turbo na estrada trabalha quente e não perdoa óleo vencido."),
+            ("Arrefecimento", "Nível do reservatório com o motor frio, mangueiras e conexões sem vazamento. Superaquecimento é uma das causas mais comuns de carro parado na estrada."),
+            ("Freios", "Pastilhas, discos e fluido de freio. Na descida de serra, com o carro cheio, o freio é muito mais exigido."),
+            ("Pneus e estepe", "Calibragem para carro carregado (está no manual ou na porta), desgaste e bolhas. Confira o estepe ou, nos carros sem estepe, o kit de reparo."),
+            ("Bateria", "Bateria fraca gera avisos no painel e pode deixar o carro sem partida longe de casa. Um teste rápido mostra a carga real."),
+            ("Câmbio automático", 'Trancos ou demora nas trocas pioram com calor e peso. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar o óleo do câmbio</a>.'),
+            ("Suspensão e direção", "Ruídos, carro puxando para um lado ou volante vibrando pedem avaliação antes de rodar centenas de quilômetros."),
+            ("Luzes e palhetas", "Faróis, lanternas, setas e luz de freio funcionando, e palhetas que limpam sem deixar riscos."),
+        ]},
+        {"h2": "O que você mesmo pode conferir", "steps": [
+            ("Painel sem avisos.", 'Ligue o carro e confira se nenhuma luz fica acesa. Luz de injeção acesa pede avaliação antes da viagem: veja <a href="/blog/luz-da-injecao-acesa/">o que ela pode indicar</a>.'),
+            ("Nível de óleo e de água.", "Pelo painel ou pela vareta, sempre com o motor frio e o carro no plano."),
+            ("Calibragem dos pneus.", "Calibre com os pneus frios e use a pressão indicada para carro carregado."),
+            ("Luzes e palhetas.", "Peça para alguém conferir as luzes de freio e as setas por fora do carro."),
+            ("Itens obrigatórios.", "Triângulo, macaco, chave de roda e estepe ou kit de reparo no lugar, além do documento do carro."),
+        ]},
+        {"h2": "O que pede uma oficina", "check": [
+            "Leitura completa das centrais eletrônicas, que mostra falhas guardadas antes de virarem defeito",
+            "Inspeção dos freios, incluindo a troca do fluido no prazo",
+            "Inspeção do arrefecimento, com teste de vazamento",
+            "Teste de carga da bateria",
+            "Avaliação de suspensão, buchas e amortecedores",
+            "Conferência do óleo do câmbio automático e do prazo de troca",
+        ], "p_depois": ["Em carro importado, essa leitura das centrais faz diferença: muitas falhas ficam registradas sem acender luz no painel."]},
+        {"h2": "Carro importado na estrada: cuidados extras", "cards": [
+            ("Motor turbo", "Depois de um trecho forte, como uma subida de serra, deixe o motor alguns segundos em marcha lenta antes de desligar."),
+            ("Pneus sem estepe", "Muitos BMW e MINI usam pneus que rodam vazios (run-flat) e não têm estepe. Confira se os pneus estão bons e qual a pressão certa."),
+            ("Suspensão a ar", "Com o carro carregado, a suspensão a ar trabalha mais. Carro baixando de um lado ou aviso no painel precisam de avaliação antes da viagem."),
+            ("Combustível de qualidade", "Na estrada, prefira postos de confiança. Combustível ruim em motor turbo causa falhas e perda de força."),
+        ]},
+        {"h2": "Revisão antes de viajar na Veloce", "p": [
+            "Na Veloce o seu carro passa por leitura completa das centrais, inspeção dos itens desta lista e relatório técnico do que "
+            "foi encontrado. Se algo precisar de troca, você recebe o orçamento peça por peça antes de qualquer serviço, com peças genuínas.",
+            'Veja a <a href="/manutencao-preventiva/">manutenção preventiva</a> e o <a href="/diagnostico-automotivo/">diagnóstico automotivo</a>. '
+            "No fim de ano a procura aumenta: se a viagem está marcada, chame com antecedência.",
+        ]},
+        leia(L_INJ, L_TRANCO, L_QUANDO),
+    ],
+    [("Quanto tempo antes de viajar devo fazer a revisão?", "De 1 a 2 semanas antes. Assim sobra tempo para trocar alguma peça, inclusive as que precisam ser encomendadas."),
+     ("Se a revisão está em dia, preciso revisar antes de viajar?", "Vale pelo menos conferir os itens do checklist e fazer uma leitura das centrais. Em viagem longa, um problema pequeno vira grande longe de casa."),
+     ("Vale trocar o óleo antes de viajar?", "Se a troca estiver perto do prazo, sim. Motor turbo na estrada trabalha quente, e óleo vencido protege menos."),
+     ("Posso viajar com a luz da injeção acesa?", 'Não é recomendado. Luz piscando pede parar. Luz fixa pede avaliação antes da viagem. Veja <a href="/blog/luz-da-injecao-acesa/">o que pode ser</a>.'),
+     ("A Veloce faz a revisão antes de viajar?", 'Sim, em carros importados, com leitura das centrais e peças genuínas. Veja a <a href="/manutencao-preventiva/">manutenção preventiva</a>.')],
+    "Vai viajar? Revise o carro antes", "/manutencao-preventiva/", "Ver a manutenção preventiva",
+    "Olá, li o artigo sobre revisão antes de viajar e quero revisar o meu carro. Modelo/ano/km e data da viagem: "))
+ARTIGOS[-1]["publicado"] = "2026-12-17"
+ARTIGOS[-1]["cta_meio"] = {"titulo": "Vai pegar a estrada nas férias?", "texto": "Mande o modelo, o ano e a data da viagem. Agendamos a revisão a tempo de trocar o que for preciso.",
+    "botao": "Agendar a revisão", "msg": "Olá, li o artigo sobre revisão antes de viajar e quero revisar o meu carro. Modelo/ano/km e data da viagem: "}
+BLOG_HUB["secoes"].insert(1, {"h2": "Manutenção", "cards": [(L_VIAGEM[0], f'{L_VIAGEM[2]} <a href="{L_VIAGEM[1]}">Ler o artigo</a>.')]})
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

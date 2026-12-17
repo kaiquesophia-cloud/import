@@ -579,6 +579,12 @@ _pg["faq"].append(("Quais os problemas mais comuns do Mercedes GLE?",
     'No GLE atual, vazamentos na suspensão a ar, avisos eletrônicos ligados à bateria e trancos no câmbio com o óleo vencido. Veja o '
     '<a href="/blog/mercedes-gle-problemas-comuns/">guia do GLE</a>.'))
 
+# Liga a /manutencao-preventiva/ ao artigo "revisão antes de viajar" — 17/12/2026.
+_pg = next(p for p in PAGINAS if p["slug"] == "manutencao-preventiva")
+_pg["faq"].insert(2, ("Vou viajar. Preciso fazer revisão antes?",
+    'Vale fazer de 1 a 2 semanas antes, com leitura das centrais e conferência de óleo, arrefecimento, freios, pneus e bateria. Veja '
+    '<a href="/blog/revisao-antes-de-viajar/">o que verificar no carro antes de viajar</a>.'))
+
 # Liga a /oficina-porsche/ ao artigo 671 (PDK) e tira o card de carro antigo (IMS) — 29/11/2026.
 _pg = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
 _sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
