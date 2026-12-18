@@ -190,3 +190,8 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - /blog/revisao-antes-de-viajar/ — sazonal (dez/jan). Ubersuggest: "o que verificar/revisar no carro antes de viajar" 140–170 cada, SD ~27.
 - Bateria, alinhamento e ar-condicionado só como "conferir" (sem prometer serviço; sem registro de bateria).
 - Links: FAQ nova na /manutencao-preventiva/ (473) e seção "Manutenção" no /blog/. Rank Math e Bing feitos. Falta: truque do sitemap + pedir indexação.
+
+## 18/12/2026 — 2ª leva: Range Rover Sport (759), Jaguar F-Pace (760), Audi Q7 (761), Mercedes CLA (762)
+- Mesma fórmula dos guias; híbridos/sistemas elétricos → fale com a equipe; sem diesel.
+- Links (atalho + FAQ): /oficina-land-rover/ (463), /oficina-jaguar/ (468, primeiro guia da marca), /oficina-audi/ (466), /oficina-mercedes-benz/ (465); cards no /blog/.
+- Rank Math e Bing feitos. Falta: truque do sitemap + pedir indexação das 4.
