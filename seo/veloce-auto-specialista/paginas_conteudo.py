@@ -3033,4 +3033,199 @@ ARTIGOS[-1]["cta_meio"] = {"titulo": "Vai pegar a estrada nas férias?", "texto"
     "botao": "Agendar a revisão", "msg": "Olá, li o artigo sobre revisão antes de viajar e quero revisar o meu carro. Modelo/ano/km e data da viagem: "}
 BLOG_HUB["secoes"].insert(1, {"h2": "Manutenção", "cards": [(L_VIAGEM[0], f'{L_VIAGEM[2]} <a href="{L_VIAGEM[1]}">Ler o artigo</a>.')]})
 
+# ------------------------------------------------------------------ 2ª LEVA: RANGE ROVER SPORT, F-PACE, Q7, CLA (preparados em 18/12/2026)
+# Ubersuggest BR: "range rover sport" 12–15 mil/mês, "jaguar f pace" 12 mil, "audi q7" 15 mil, "mercedes cla" ~20 mil (com "cla 200").
+# Só gerações recentes; híbridos e sistemas elétricos → fale com a equipe; sem diesel.
+L_RRS = ("Range Rover Sport: problemas mais comuns", "/blog/range-rover-sport-problemas-comuns/", "Os pontos de atenção do Range Rover Sport recente e como evitar cada um.")
+L_FPACE = ("Jaguar F-Pace: problemas mais comuns", "/blog/jaguar-f-pace-problemas-comuns/", "Os pontos de atenção do F-Pace e como evitar cada um.")
+L_Q7 = ("Audi Q7: problemas mais comuns", "/blog/audi-q7-problemas-comuns/", "Os pontos de atenção do Q7 atual e como evitar cada um.")
+L_CLA = ("Mercedes CLA: problemas mais comuns", "/blog/mercedes-cla-problemas-comuns/", "Os pontos de atenção do CLA recente e como evitar cada um.")
+
+_guia("range-rover-sport-problemas-comuns", "Range Rover Sport: Problemas Crônicos e Manutenção",
+    "Range Rover Sport dá problema? Veja os problemas mais comuns das gerações recentes, os sinais de alerta e a manutenção que evita cada um.",
+    "Range Rover Sport: problemas mais comuns e como evitar",
+    "O Range Rover Sport é o SUV esportivo da Land Rover, com suspensão a ar, motores potentes e muita eletrônica. Neste guia "
+    "você vê os pontos de atenção das gerações recentes, os sinais de alerta e como evitar cada um.",
+    "Blog · Land Rover", FOTO_EVOQUE,
+    ("As gerações recentes do Range Rover Sport", [["Geração", "Período", "O que saber"],
+        ["2ª geração (fase final)", "2018 a 2022", "Motores a gasolina de 6 cilindros e V8, câmbio automático de 8 marchas e suspensão a ar"],
+        ["3ª geração", "Desde 2023", "Motores de 6 cilindros e V8, suspensão a ar e muita eletrônica"],
+        ["Versões híbridas (PHEV)", "Recentes", "Motor a combustão com sistema elétrico. Fale com a equipe antes de agendar"]]),
+    "O motor muda conforme o ano e a versão. Na avaliação confirmamos o do seu Range Rover Sport.",
+    [_SUSP_AR,
+     ("Arrefecimento", "Mangueiras, conexões plásticas e reservatório sofrem com o calor dos motores potentes. Nível de água baixando e aviso de temperatura são os alertas."),
+     ("Multimídia e eletrônica", "Travamentos das telas da central e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Bateria e start-stop", "Com tantos módulos, o carro é sensível a bateria fraca. O start-stop para e aparecem avisos em vários sistemas ao mesmo tempo."),
+     ("Câmbio com trancos", 'Trocas duras e trancos em baixa velocidade costumam piorar com o óleo do câmbio velho. Veja <a href="/blog/cambio-automatico-dando-tranco/">o que pode causar o tranco</a>.'),
+     ("Freios e pneus", "Pesado e potente, o Range Rover Sport gasta freios e pneus mais rápido. Chiado e trepidação na frenagem são os avisos.")],
+    ["Carro mais baixo de um lado ou aviso da suspensão", "Nível de água baixando ou aviso de temperatura",
+     "Telas da central travando ou reiniciando", "Start-stop deixando de funcionar ou vários avisos no painel",
+     "Trancos ao sair com o carro parado", "Chiado ou trepidação nos freios"],
+    [("Revisão no prazo.", 'Siga o plano da Land Rover com peças genuínas. Veja a <a href="/oficina-land-rover/revisao/">revisão Land Rover</a>.'),
+     ("Suspensão a ar.", "Tratar um vazamento cedo protege o compressor, que é a peça mais cara do sistema."),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque conexões ressecadas antes de quebrarem."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos nos Range Rover."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O Range Rover Sport recente é um carro robusto, mas com muita tecnologia. Os pontos de atenção mais citados estão "
+      "na suspensão a ar, no arrefecimento e na eletrônica, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu Range Rover e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um Range Rover Sport seminovo?",
+     ["Peça o histórico de revisões, confira a suspensão nas várias alturas e a central multimídia e faça uma avaliação antes de "
+      "fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Range Rover Sport dá muito problema?"),
+    ("O seu Range Rover Sport na Veloce", ["Na Veloce o seu Range Rover Sport passa por leitura completa das centrais, revisão pelo plano da Land Rover "
+      "com peças genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-land-rover/">oficina Land Rover da Veloce</a> e o guia do <a href="/blog/range-rover-evoque-velar-problemas-comuns/">Evoque e Velar</a>.']),
+    (L_EVOQUE, L_TRANCO, L_INSP),
+    [("O Range Rover Sport é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão na suspensão a ar, no arrefecimento e na eletrônica."),
+     ("Qual o problema mais comum do Range Rover Sport?", "Entre os mais citados estão vazamentos na suspensão a ar, peças do arrefecimento e avisos eletrônicos ligados à bateria."),
+     ("A suspensão a ar do Range Rover Sport dá problema?", "Com o tempo, as bolsas e as linhas podem vazar. Tratar cedo evita sobrecarregar o compressor."),
+     ("O Range Rover Sport híbrido tem os mesmos problemas?", "A parte a combustão pede cuidados parecidos. O sistema elétrico tem manutenção própria: fale com a equipe antes de agendar."),
+     ("A Veloce atende Range Rover Sport?", 'Sim, nas versões a gasolina. Veja a <a href="/oficina-land-rover/">oficina Land Rover</a>.')],
+    "Tem um Range Rover Sport?", "/oficina-land-rover/", "Ver a oficina Land Rover",
+    "Olá, li o artigo sobre problemas do Range Rover Sport e quero avaliar o meu. Ano/km:",
+    "O seu Range Rover Sport está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Land Rover responde pelo WhatsApp.",
+    ("Oficina Land Rover na Zona Norte de SP", "Revisão pelo plano da Land Rover, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-land-rover/", "Ver a oficina Land Rover"))
+ARTIGOS[-1]["publicado"] = "2026-12-18"
+
+_guia("jaguar-f-pace-problemas-comuns", "Jaguar F-Pace: Problemas Crônicos e Manutenção",
+    "Jaguar F-Pace dá problema? Veja os problemas mais comuns do F-Pace, os sinais de alerta e a manutenção que evita cada um.",
+    "Jaguar F-Pace: problemas mais comuns e como evitar",
+    "O F-Pace é o SUV da Jaguar, com pegada esportiva, motores turbo e muita eletrônica. Como todo carro, ele tem pontos que "
+    "pedem atenção. Neste guia você vê os mais comuns no F-Pace, os sinais de alerta e como evitar cada um.",
+    "Blog · Jaguar", FOTO_OFICINA,
+    ("O F-Pace no Brasil", [["Versão", "Período", "O que saber"],
+        ["F-Pace (1ª fase)", "2017 a 2020", "Motores 2.0 turbo e V6, câmbio automático de 8 marchas e tração integral"],
+        ["F-Pace atualizado", "Desde 2021", "Nova central multimídia, motores turbo e versões com sistema elétrico de apoio"],
+        ["F-Pace SVR", "2019", "Motor V8, mais exigente com freios, pneus e arrefecimento"]]),
+    "O motor muda conforme o ano e a versão. Na avaliação confirmamos o do seu F-Pace. Para as versões híbridas e com sistema elétrico de apoio, fale com a equipe antes de agendar.",
+    [("Arrefecimento", "Mangueiras, conexões plásticas e reservatório sofrem com o calor do trânsito. Nível de água baixando e cheiro adocicado são os alertas."),
+     ("Multimídia e eletrônica", "Travamentos da central e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Bateria e start-stop", "Quando a bateria enfraquece, o start-stop para e aparecem avisos em vários sistemas ao mesmo tempo. Carro parado muito tempo descarrega mais."),
+     ("Câmbio com trancos", 'Trocas duras e trancos em baixa velocidade costumam piorar com o óleo do câmbio velho. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Suspensão dianteira", "Buchas e braços cansam nas ruas de São Paulo. Ruído seco em lombada e direção menos precisa são os avisos."),
+     ("Freios e pneus", "Por ser pesado e potente, o F-Pace gasta freios e pneus mais rápido. Chiado e trepidação na frenagem pedem avaliação.")],
+    ["Nível de água baixando ou cheiro adocicado depois de rodar", "Central multimídia travando ou reiniciando",
+     "Start-stop deixando de funcionar ou vários avisos no painel", "Trancos ao sair com o carro parado",
+     "Ruído seco na suspensão dianteira ao passar em lombadas", "Chiado ou trepidação nos freios"],
+    [("Revisão no prazo.", 'Siga o plano da Jaguar com peças genuínas. Veja a <a href="/oficina-jaguar/">oficina Jaguar</a>.'),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e troque conexões ressecadas antes de quebrarem."),
+     ("Bateria testada.", "Bateria fraca é a causa de muitos avisos falsos. Se o carro fica parado, vale um carregador de manutenção."),
+     ("Óleo do câmbio.", 'O óleo do câmbio envelhece mesmo quando o manual não pede troca. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O F-Pace é um carro bem construído. Os pontos de atenção mais citados estão no arrefecimento, na eletrônica e na "
+      "bateria, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu F-Pace e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um F-Pace seminovo?",
+     ["Peça o histórico de revisões, teste a central multimídia e o câmbio no trânsito e faça uma avaliação antes de fechar "
+      "negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Jaguar F-Pace dá muito problema?"),
+    ("O seu F-Pace na Veloce", ["Na Veloce o seu F-Pace passa por leitura completa das centrais, revisão pelo plano da Jaguar com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-jaguar/">oficina Jaguar da Veloce</a>. A mecânica é parecida com a dos Land Rover: veja também o guia do <a href="/blog/range-rover-evoque-velar-problemas-comuns/">Evoque e Velar</a>.']),
+    (L_EVOQUE, L_TRANCO, L_INSP),
+    [("O Jaguar F-Pace é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no arrefecimento, na eletrônica e na bateria."),
+     ("Qual o problema mais comum do F-Pace?", "Entre os mais citados estão vazamentos no arrefecimento, travamentos da central multimídia e avisos ligados à bateria."),
+     ("O F-Pace 2021 em diante tem os mesmos problemas?", "A base mecânica é parecida, com central multimídia nova e mais eletrônica. O principal é manter a revisão no prazo e ler as centrais a cada visita."),
+     ("A manutenção do F-Pace é cara?", "Seguir a revisão no prazo e tratar os sinais cedo é o que mais evita conta alta. Problema pequeno ignorado vira problema grande."),
+     ("A Veloce atende Jaguar F-Pace?", 'Sim, nas versões a gasolina. Veja a <a href="/oficina-jaguar/">oficina Jaguar</a>.')],
+    "Tem um Jaguar F-Pace?", "/oficina-jaguar/", "Ver a oficina Jaguar",
+    "Olá, li o artigo sobre problemas do Jaguar F-Pace e quero avaliar o meu. Ano/km:",
+    "O seu F-Pace está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Jaguar responde pelo WhatsApp.",
+    ("Oficina Jaguar na Zona Norte de SP", "Revisão pelo plano da Jaguar, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-jaguar/", "Ver a oficina Jaguar"))
+ARTIGOS[-1]["publicado"] = "2026-12-18"
+
+_guia("audi-q7-problemas-comuns", "Audi Q7: Problemas Crônicos e Manutenção",
+    "Audi Q7 dá problema? Veja os problemas mais comuns do Q7 atual, os sinais de alerta e a manutenção que evita cada um.",
+    "Audi Q7: problemas mais comuns e como evitar",
+    "O Q7 é o SUV grande da Audi, com 7 lugares, tração quattro e muita tecnologia. Como todo carro, ele tem pontos que pedem "
+    "atenção. Neste guia você vê os mais comuns no Q7 atual, os sinais de alerta e como evitar cada um.",
+    "Blog · Audi", FOTO_OFICINA,
+    ("O Q7 atual", [["Versão", "Período", "O que saber"],
+        ["Q7 (2ª geração)", "2016 a 2019", "Motor 3.0 TFSI V6, câmbio tiptronic de 8 marchas e tração quattro"],
+        ["Q7 atualizado (55 TFSI)", "Desde 2020", "Motor 3.0 V6 com sistema elétrico de apoio, suspensão a ar em várias versões e muita eletrônica"],
+        ["SQ7", "2020", "Motor V8, mais exigente com freios, pneus e arrefecimento"]]),
+    "O motor muda conforme o ano e a versão. Na avaliação confirmamos o do seu Q7. Para o sistema elétrico de apoio, fale com a equipe antes de agendar.",
+    [_SUSP_AR,
+     ("Vazamento de água", "Bomba d'água, termostato e conexões plásticas podem vazar com o calor do V6. Cheiro adocicado e nível de água baixando são os sinais."),
+     ("Vazamentos de óleo", "Juntas das tampas de válvulas e retentores ressecam com o tempo. Manchas no chão e cheiro de queimado são os alertas."),
+     ("Câmbio com trancos", _CAMBIO),
+     ("Multimídia e eletrônica", "Travamentos do MMI e do painel digital e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Freios e pneus", "Por ser pesado, o Q7 gasta freios e pneus mais rápido. Chiado e trepidação na frenagem pedem avaliação.")],
+    ["Carro mais baixo de um lado ou aviso da suspensão", "Nível de água baixando ou cheiro adocicado depois de rodar",
+     "Manchas de óleo onde o carro fica parado", "Trancos nas trocas de marcha",
+     "Telas travando ou vários avisos no painel", "Chiado ou trepidação nos freios"],
+    [("Revisão no prazo.", 'Siga o plano da Audi com óleo na especificação VW/Audi e peças genuínas. Veja a <a href="/oficina-audi/revisao/">revisão Audi</a>.'),
+     ("Óleo do câmbio.", 'O óleo do tiptronic envelhece mesmo quando o manual não pede troca. Veja <a href="/blog/quando-trocar-oleo-cambio-automatico/">quando trocar</a>.'),
+     ("Suspensão a ar.", "Tratar um vazamento cedo protege o compressor, que é a peça mais cara do sistema."),
+     ("Arrefecimento em dia.", "Confira o nível de água com o motor frio e trate qualquer vazamento cedo."),
+     ("Leitura das centrais.", "Uma leitura completa mostra falhas antes de virarem defeito.")],
+    (["Não. O Q7 atual é um carro robusto. Os pontos de atenção mais citados estão na suspensão a ar, no arrefecimento e na "
+      "eletrônica, e aparecem principalmente quando a manutenção atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu Q7 e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um Q7 seminovo?",
+     ["Peça o histórico de revisões, confira a suspensão nas várias alturas e o câmbio no trânsito e faça uma avaliação antes de "
+      "fechar negócio. A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Audi Q7 dá muito problema?"),
+    ("O seu Q7 na Veloce", ["Na Veloce o seu Q7 passa por leitura completa das centrais, revisão pelo plano da Audi com peças genuínas "
+      "e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-audi/">oficina Audi da Veloce</a> e o guia do <a href="/blog/audi-q5-problemas-comuns/">Q5</a>.']),
+    (L_Q5, L_TRANCO, L_INSP),
+    [("O Audi Q7 é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão na suspensão a ar, no arrefecimento e na eletrônica."),
+     ("Qual o problema mais comum do Audi Q7?", "Entre os mais citados estão vazamentos na suspensão a ar, peças do arrefecimento do V6 e vazamentos de óleo com o tempo."),
+     ("A suspensão a ar do Q7 dá problema?", "Com o tempo, as bolsas e as linhas podem vazar. Tratar cedo evita sobrecarregar o compressor."),
+     ("O Q7 2020 em diante tem os mesmos problemas?", "A parte a combustão pede cuidados parecidos. O sistema elétrico de apoio tem manutenção própria: fale com a equipe."),
+     ("A Veloce atende Audi Q7?", 'Sim, nas versões a gasolina. Veja a <a href="/oficina-audi/">oficina Audi</a>.')],
+    "Tem um Audi Q7?", "/oficina-audi/", "Ver a oficina Audi",
+    "Olá, li o artigo sobre problemas do Audi Q7 e quero avaliar o meu. Ano/km:",
+    "O seu Q7 está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Audi responde pelo WhatsApp.",
+    ("Oficina Audi na Zona Norte de SP", "Revisão pelo plano da Audi, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-audi/", "Ver a oficina Audi"))
+ARTIGOS[-1]["publicado"] = "2026-12-18"
+
+_guia("mercedes-cla-problemas-comuns", "Mercedes CLA: Problemas Crônicos e Manutenção",
+    "Mercedes CLA dá problema? Veja os problemas mais comuns do CLA 200 e do CLA 250 recentes, os sinais de alerta e a manutenção que evita cada um.",
+    "Mercedes CLA: problemas mais comuns e como evitar",
+    "O CLA é o sedã cupê compacto da Mercedes-Benz, com a mesma base do Classe A e do GLA. Neste guia você vê os pontos de "
+    "atenção do CLA recente, os sinais de alerta e como evitar cada um.",
+    "Blog · Mercedes-Benz", FOTO_OFICINA,
+    ("As gerações recentes do CLA", [["Geração", "Período", "O que saber"],
+        ["1ª geração (fase final)", "2017 a 2019", "CLA 200 com motor 1.6 turbo e câmbio de dupla embreagem de 7 marchas"],
+        ["2ª geração (CLA 200 e CLA 250)", "Desde 2020", "Motores turbo e câmbio de dupla embreagem, com a mesma base do Classe A e do GLA"],
+        ["CLA 35 e CLA 45 AMG", "2020", "Motor 2.0 turbo, tração integral e câmbio de dupla embreagem de 8 marchas"]]),
+    "O motor e o câmbio mudam conforme o ano e a versão. Na avaliação confirmamos os do seu CLA.",
+    [("Câmbio com trancos no anda e para", 'O câmbio de dupla embreagem pode dar pequenos trancos e hesitar em baixa velocidade. Óleo no prazo e leitura da central são a base. Veja o <a href="/blog/cambio-dupla-embreagem/">guia da dupla embreagem</a>.'),
+     ("Óleo nos ímãs do comando", "No 1.6 turbo da 1ª geração, o óleo pode vazar pelos ímãs do comando variável e chegar ao chicote elétrico. Luz de injeção e óleo no conector são os sinais."),
+     ("Multimídia e eletrônica", "Travamentos do MBUX e avisos sem motivo aparente costumam ter relação com software ou com a bateria."),
+     ("Bateria e start-stop", "Quando a bateria enfraquece, o start-stop para de funcionar e aparecem avisos em vários sistemas ao mesmo tempo."),
+     ("Vazamentos e arrefecimento", "Juntas, mangueiras e conexões merecem atenção com o calor do trânsito. Manchas no chão e nível de água baixando são sinais."),
+     ("Suspensão e freios", "Ruas de São Paulo cansam buchas e bieletas, principalmente com rodas grandes e pneus de perfil baixo.")],
+    ["Trancos ou hesitação ao sair com o carro parado", "Luz de injeção acesa ou óleo em conectores do motor",
+     "Central multimídia travando ou reiniciando", "Start-stop deixando de funcionar ou vários avisos no painel",
+     "Manchas de óleo ou nível de água baixando", "Ruído seco na suspensão ao passar em lombadas"],
+    [("Revisão no prazo.", 'Siga o plano da Mercedes-Benz (Service A e B) com peças genuínas. Veja a <a href="/oficina-mercedes-benz/revisao/">revisão Mercedes</a>.'),
+     ("Óleo do câmbio no prazo.", 'O câmbio de dupla embreagem depende do óleo certo. Veja a <a href="/troca-de-oleo-cambio-automatico/">troca de óleo do câmbio</a>.'),
+     ("Cuidado no trânsito.", "Na subida, segure o carro no freio, e não no acelerador. Isso poupa as embreagens."),
+     ("Bateria em dia.", "Teste a bateria na revisão. Bateria fraca é a causa de muitos avisos falsos."),
+     ("Leitura das centrais.", "Uma leitura com scanner mostra falhas antes de virarem defeito.")],
+    (["Não. O CLA recente é um carro bem construído. Os pontos de atenção mais citados estão no câmbio de dupla embreagem "
+      "no anda e para, na eletrônica e na bateria, e quase sempre aparecem quando a revisão atrasa.",
+      "Conhecer esses pontos ajuda a cuidar do seu CLA e também a avaliar um seminovo antes da compra."],
+     "Vai comprar um CLA seminovo?",
+     ["Peça o histórico de revisões, teste o câmbio em manobras e no trânsito e faça uma avaliação antes de fechar negócio. "
+      "A leitura das centrais mostra falhas que não aparecem no test drive.", _INSP_P], "O Mercedes CLA dá muito problema?"),
+    ("O seu CLA na Veloce", ["Na Veloce o seu CLA passa por leitura completa das centrais, revisão pelo plano da Mercedes-Benz com peças "
+      "genuínas e relatório técnico de tudo o que foi feito.",
+      'Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz da Veloce</a> e o guia do <a href="/blog/mercedes-classe-a-gla-problemas-comuns/">Classe A e GLA</a>, que usam a mesma base.']),
+    (L_GLA, L_DCT, L_INSP),
+    [("O Mercedes CLA é confiável?", "É, com a revisão no prazo. Os pontos mais citados estão no câmbio de dupla embreagem no anda e para, na eletrônica e na bateria."),
+     ("Qual o problema mais comum do CLA 200?", "Os mais citados são trancos do câmbio de dupla embreagem em baixa velocidade e avisos eletrônicos ligados à bateria."),
+     ("O CLA tem os mesmos problemas do Classe A?", "Sim, em boa parte. O CLA usa a mesma base e os mesmos motores do Classe A e do GLA."),
+     ("O câmbio do CLA dá problema?", "Ele pede óleo no prazo e cuidado no anda e para. Trancos que aparecem cedo costumam ter solução simples quando tratados logo."),
+     ("A Veloce atende Mercedes CLA?", 'Sim. Veja a <a href="/oficina-mercedes-benz/">oficina Mercedes-Benz</a>.')],
+    "Tem um Mercedes CLA?", "/oficina-mercedes-benz/", "Ver a oficina Mercedes",
+    "Olá, li o artigo sobre problemas do Mercedes CLA e quero avaliar o meu. Ano/km:",
+    "O seu CLA está dando algum desses sinais?", "Mande o ano, a quilometragem e o que está acontecendo. Um especialista Mercedes responde pelo WhatsApp.",
+    ("Oficina Mercedes-Benz na Zona Norte de SP", "Revisão pelo plano da Mercedes-Benz, peças genuínas, leitura completa das centrais e relatório técnico.", "/oficina-mercedes-benz/", "Ver a oficina Mercedes"))
+ARTIGOS[-1]["publicado"] = "2026-12-18"
+for _s in BLOG_HUB["secoes"]:
+    if _s["h2"] == "Guias por modelo":
+        _s["cards"] += [(t, f'{d} <a href="{h}">Ler o artigo</a>.') for t, h, d in (L_RRS, L_FPACE, L_Q7, L_CLA)]
+
 CONTEUDO = ARTIGOS + [BLOG_HUB] + SUBPAGINAS

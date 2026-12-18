@@ -585,6 +585,26 @@ _pg["faq"].insert(2, ("Vou viajar. Preciso fazer revisão antes?",
     'Vale fazer de 1 a 2 semanas antes, com leitura das centrais e conferência de óleo, arrefecimento, freios, pneus e bateria. Veja '
     '<a href="/blog/revisao-antes-de-viajar/">o que verificar no carro antes de viajar</a>.'))
 
+# 2ª leva de guias — 18/12/2026: Range Rover Sport, F-Pace, Q7 e CLA nas páginas de marca.
+for _slug, _chip, _q, _r in [
+    ("oficina-land-rover", '<a href="/blog/range-rover-sport-problemas-comuns/">Guia: Range Rover Sport →</a>',
+     "Quais os problemas mais comuns do Range Rover Sport?",
+     'Nas gerações recentes, vazamentos na suspensão a ar, peças do arrefecimento e avisos eletrônicos ligados à bateria. Veja o <a href="/blog/range-rover-sport-problemas-comuns/">guia do Range Rover Sport</a>.'),
+    ("oficina-jaguar", '<a href="/blog/jaguar-f-pace-problemas-comuns/">Guia: problemas do Jaguar F-Pace →</a>',
+     "Quais os problemas mais comuns do Jaguar F-Pace?",
+     'Vazamentos no arrefecimento, travamentos da central multimídia e avisos ligados à bateria. Veja o <a href="/blog/jaguar-f-pace-problemas-comuns/">guia do F-Pace</a>.'),
+    ("oficina-audi", '<a href="/blog/audi-q7-problemas-comuns/">Guia: problemas do Q7 →</a>',
+     "Quais os problemas mais comuns do Audi Q7?",
+     'No Q7 atual, vazamentos na suspensão a ar, peças do arrefecimento do V6 e vazamentos de óleo com o tempo. Veja o <a href="/blog/audi-q7-problemas-comuns/">guia do Q7</a>.'),
+    ("oficina-mercedes-benz", '<a href="/blog/mercedes-cla-problemas-comuns/">Guia: CLA →</a>',
+     "Quais os problemas mais comuns do Mercedes CLA?",
+     'Trancos do câmbio de dupla embreagem em baixa velocidade e avisos eletrônicos ligados à bateria. Veja o <a href="/blog/mercedes-cla-problemas-comuns/">guia do CLA</a>.'),
+]:
+    _pg = next(p for p in PAGINAS if p["slug"] == _slug)
+    _sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
+    _sec.setdefault("chips", []).append(_chip)
+    _pg["faq"].append((_q, _r))
+
 # Liga a /oficina-porsche/ ao artigo 671 (PDK) e tira o card de carro antigo (IMS) — 29/11/2026.
 _pg = next(p for p in PAGINAS if p["slug"] == "oficina-porsche")
 _sec = next(s for s in _pg["secoes"] if s["h2"].startswith("Problemas comuns"))
