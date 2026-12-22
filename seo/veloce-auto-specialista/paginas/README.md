@@ -201,3 +201,11 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - Instalado o plugin gratuito "Ultimate Addons para Elementor" (header-footer-elementor). Criados os modelos 777 "Cabeçalho sem Pro" e 778 "Rodapé sem Pro": cópias dos originais com o menu do Pro trocado pelo menu do plugin e o botão "Agendar diagnóstico" refeito com o botão padrão.
 - O dono aplicou os dois no plugin (Todo o site). O rodapé (778) leva um CSS que corrige o menu do celular, que abria fora da tela.
 - "Menu Principal" também foi ligado à posição de cabeçalho do tema, como reserva.
+
+### 22/12 — CSS personalizado dos elementos restaurado sem o Pro
+- Sem o Pro, o "CSS personalizado" de cada elemento parou de carregar. Isso quebrou a faixa de marcas da Home, os cartões, os brilhos e a galeria.
+- Páginas afetadas: Home (123), Serviços (205), Sobre (256), Contato (383) e pvads (433).
+- Em cada uma, o CSS de todos os elementos (com "selector" trocado pelo id do elemento) foi para um bloco HTML oculto no fim da página: container `vlccss1`, classe `vlc-css-pro`.
+- Backup do `_elementor_data` anterior ficou na pasta temporária da sessão. Para desfazer, basta remover o container `vlccss1`.
+- A hospedagem tem cache de página próprio (servidor "tupan"). Depois de mudar uma página pelo REST, é preciso limpar esse cache no painel.
+- Atenção: se alguém editar o CSS personalizado de um elemento no Elementor, a mudança não aparece. Edite o bloco `vlc-css-pro`.
