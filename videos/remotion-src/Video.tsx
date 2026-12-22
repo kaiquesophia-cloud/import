@@ -29,7 +29,7 @@ const fmt = (n: number) => Math.round(n).toLocaleString('pt-BR');
 
 // scene durations in frames (@30fps) — refined to narration clips b1..b9
 // [0]=Intro(logo, sem áudio), [1..9]=Hook/Method/Pages/Serp/Visibilidade/Trafego/Conversao/Dor/Cta (b1..b9)
-export const DURATIONS = [88, 283, 389, 360, 387, 399, 294, 409, 312, 281];
+export const DURATIONS = [88, 283, 389, 358, 387, 401, 294, 409, 312, 274];
 export const TOTAL = DURATIONS.reduce((a, b) => a + b, 0);
 
 // ============ data (reais) ============
