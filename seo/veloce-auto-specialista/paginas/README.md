@@ -195,3 +195,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - Mesma fórmula dos guias; híbridos/sistemas elétricos → fale com a equipe; sem diesel.
 - Links (atalho + FAQ): /oficina-land-rover/ (463), /oficina-jaguar/ (468, primeiro guia da marca), /oficina-audi/ (466), /oficina-mercedes-benz/ (465); cards no /blog/.
 - Rank Math e Bing feitos. Falta: truque do sitemap + pedir indexação das 4.
+
+### 22/12 — cabeçalho e rodapé refeitos sem o Elementor Pro
+- O cPGuard da hospedagem apaga `elementor-pro/elementor-pro.php` (mesmo na lista de permitidos), então o Pro sumiu e com ele o cabeçalho (modelo 46) e o rodapé (modelo 52).
+- Instalado o plugin gratuito "Ultimate Addons para Elementor" (header-footer-elementor). Criados os modelos 777 "Cabeçalho sem Pro" e 778 "Rodapé sem Pro": cópias dos originais com o menu do Pro trocado pelo menu do plugin e o botão "Agendar diagnóstico" refeito com o botão padrão.
+- O dono aplicou os dois no plugin (Todo o site). O rodapé (778) leva um CSS que corrige o menu do celular, que abria fora da tela.
+- "Menu Principal" também foi ligado à posição de cabeçalho do tema, como reserva.
