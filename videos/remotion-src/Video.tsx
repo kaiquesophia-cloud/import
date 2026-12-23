@@ -74,7 +74,6 @@ const AnimatedBg: React.FC = () => {
               marginTop: -b.s / 2,
               borderRadius: '50%',
               background: `radial-gradient(circle, ${b.c} 0%, transparent 70%)`,
-              filter: 'blur(30px)',
             }}
           />
         );
@@ -123,7 +122,6 @@ const Rise: React.FC<{ children: React.ReactNode; delay?: number; dy?: number }>
         opacity: s,
         transform: `translateY(${(1 - s) * dy}px)`,
         filter: `blur(${(1 - s) * 5}px)`,
-        willChange: 'transform, filter, opacity',
       }}
     >
       {children}
