@@ -209,3 +209,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - Backup do `_elementor_data` anterior ficou na pasta temporária da sessão. Para desfazer, basta remover o container `vlccss1`.
 - A hospedagem tem cache de página próprio (servidor "tupan"). Depois de mudar uma página pelo REST, é preciso limpar esse cache no painel.
 - Atenção: se alguém editar o CSS personalizado de um elemento no Elementor, a mudança não aparece. Edite o bloco `vlc-css-pro`.
+
+### 27/12: Consent Mode e CSS do celular movidos para o WPCode
+- Os códigos personalizados 630 (Consent Mode), 631 (aviso de cookies no celular) e 698 (WhatsApp no topo no celular) eram do Elementor Pro. Sumiram com ele por volta de 19/12, e a partir daí o GA4 passou a marcar quase tudo como "sem origem".
+- Agora os três ficam num só snippet do WPCode: `consentimento/wpcode-sem-elementor-pro.php`. O dono colou e ativou em 27/12.
+- Testado: `consent default` (negado) entra antes das tags do Google; depois do aceite os hits vão com gcs=G111, mantendo a UTM.
+- De 19 a 27/12 os dados do GA4 ficam sem origem, e isso não dá para recuperar.
