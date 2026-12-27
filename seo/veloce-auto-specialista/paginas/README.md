@@ -215,3 +215,9 @@ Evoque/Velar ficou de fora (35 aparições no mês, pouco dado).
 - Agora os três ficam num só snippet do WPCode: `consentimento/wpcode-sem-elementor-pro.php`. O dono colou e ativou em 27/12.
 - Testado: `consent default` (negado) entra antes das tags do Google; depois do aceite os hits vão com gcs=G111, mantendo a UTM.
 - De 19 a 27/12 os dados do GA4 ficam sem origem, e isso não dá para recuperar.
+
+### 27/12: itens 1, 3 e 6 da auditoria
+- /pvads/ (433): os links do menu SoftLite foram trocados de /services, /about e /contact (404) para /servicos/, /sobre/ e /contato/. Só aparecem depois de limpar o cache do Elementor e o da hospedagem.
+- Menu principal (22): item "Guias" → /blog/ entre Serviços e Contato (item 802). Aparece no cabeçalho e no rodapé.
+- Canibalização remap/dinamômetro: os textos-âncora internos de "remap" já apontavam para /remap/ (58 links). O ponto fraco era o "Ler o artigo" genérico dos cards (~40 links), que agora usam o título do card ("Ler: O que é remap?"). `gerar_paginas.py` faz isso sozinho em `_ancora_descritiva`. 58 páginas republicadas.
+- /blog/o-que-e-dinamometro/ só recebia link do /blog/. Agora também recebe do /dinamometro/ e do /remap/.

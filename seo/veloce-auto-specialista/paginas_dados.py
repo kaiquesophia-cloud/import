@@ -735,3 +735,17 @@ _pv["chips"] = _pv.get("chips", []) + ['<a href="/blog/volvo-xc40-problemas-comu
                                        '<a href="/blog/volvo-xc90-problemas-comuns/">Guia: problemas do Volvo XC90 →</a>']
 _vo["faq"].append(("Vocês atendem Volvo XC40 e XC90?", 'Sim, nas versões a combustão. Para as híbridas e elétricas, fale com a equipe. Veja os guias do '
                    '<a href="/blog/volvo-xc40-problemas-comuns/">XC40</a> e do <a href="/blog/volvo-xc90-problemas-comuns/">XC90</a>.'))
+
+# 27/12: o artigo "o que é dinamômetro" só recebia link do blog; liga a página de serviço e a de remap a ele.
+for _pg in PAGINAS:
+    if _pg["slug"] == "dinamometro":
+        _s = _pg["secoes"][0]
+        _txt = ' Para entender em detalhe, leia <a href="/blog/o-que-e-dinamometro/">o que é dinamômetro automotivo e para que serve</a>.'
+        if isinstance(_s.get("p"), list):
+            _s["p"][-1] += _txt
+        else:
+            _s["p"] = _s["p"] + _txt
+    if _pg["slug"] == "remap":
+        for _s in _pg["secoes"]:
+            if _s.get("h2") == "Leia também" and not any("o-que-e-dinamometro" in c[1] for c in _s["cards"]):
+                _s["cards"].append(("O que é dinamômetro?", 'O que ele mede e como o ganho do remap é conferido. <a href="/blog/o-que-e-dinamometro/">Ler o artigo</a>.'))

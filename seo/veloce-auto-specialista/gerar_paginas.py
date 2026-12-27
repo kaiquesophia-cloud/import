@@ -273,7 +273,23 @@ def schema(pg):
     }
 
 
+def _ancora_descritiva(pg):
+    """Troca o "Ler o artigo" genérico dos cards pelo título do card, para o Google entender o assunto do link."""
+    for sec in pg.get("secoes", []):
+        cards = sec.get("cards")
+        if not cards:
+            continue
+        novos = []
+        for c in cards:
+            if isinstance(c, (tuple, list)) and len(c) >= 2 and isinstance(c[1], str) and "Ler o artigo</a>" in c[1]:
+                t = sem_tags(c[0]).strip()
+                c = (c[0], c[1].replace("Ler o artigo</a>", f"Ler: {html.escape(t, quote=False)}</a>"), *c[2:])
+            novos.append(c)
+        sec["cards"] = novos
+
+
 def gerar(pg):
+    _ancora_descritiva(pg)
     zap = wa(pg["whatsapp_msg"])
     foto = pg.get("foto") or FOTOS_HERO.get(pg["slug"], FOTO_PADRAO)
     alt_txt, alt_href = pg.get("botao_alt", ("Como chegar", "#como-chegar"))
